@@ -1,0 +1,3146 @@
+[
+  {
+    "path": "gamedata/configs/environment/weathers/night.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "40a6cd4a5f180d1d3907e80269edbc3df98494f54dd22aff80bb54bdec234a5a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_clear1.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "c562bc838fb7f534ae7e48156bff7511a6202687326c1e1be6a376123def3491",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_clear2.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "a24899d38eccbb2c698c4171a8b26af94f2bb4a5600b0cbe1325041d41789cc8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_clear3.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "bdca0f519fc2c6202bc0a67427a90a70963966b610c07d09097e4b16a3e7d547",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_cloudy1.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "4e313d0fce0125d60223baa3b4b3bc3e01c51f4c98041c27afb61a8e39696b40",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_cloudy2.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "23483e4d88a672b43a0f6bed60413197cb55553e58a7cf7c8ddd1acb4702e299",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_cloudy2_dark.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "eeb8d4fefb344b39ea8286ba93e2265fe21e7092c671bd9718d9d4c878f62f05",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_cloudy3.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "293067b085b8452c7ac40d6d13a1fde6f3c73c2c50ef3b1dd9d7b13ea41e4547",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_cloudy3_dark.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "49dcbfcc0a6ce491518710f580392fd56eb5bf73905cfda281d2ccc54569f619",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_cloudy4.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "b3ee0b8ebb444c431903f22e13b4afbb6c1cf23f7ee6a06f66a642f184d29a1a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_foggy1.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "6b45bb549db0a5d7fef713b90ce1bfc4b5e8ca725f57c3aaa6fe281cf4648c31",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_foggy2.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "c9e1756b79f244a324e0e9b93589777e27a376dbc34c38af61e19e41b6175e08",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_foggy3.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "8b2c95a8625b87913144efefff8eabded63216d5be6f6c0de9513828d0c37018",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_indoor_agr_underground.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "f2d851612c822a6efe9c108f61e01c7266780fc55d65f444fcd14d869d711da0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_indoor_ambient.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "f8776f6a0a1c36212ebeb65930712b56507d0f8feff71f65d4de9db1954b70ba",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_indoor_default.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "230c629e62d6ed9987de4edd57bf528eadbaca4f1eb6aa2f1435d53d52637de2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_indoor_jupiter_underground.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "982101e416e95970d5bcb040cb1d06c099e6cdb81e4e304ef12659069e141815",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_indoor_sarcofag.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "ab384441de0bb9a7b2aeea11fd18ba83ac4efc21dccf69d9d632cce3111b384a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_partly1.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "eacb00d9e22da362d337453fff7178191754daa6fb088773c2f48f3b1b5da6e4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_partly2.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "6ea1c4ce4d500a22fe733b3120737ef51a0882a55b0cc7f3fe799f3f207468ed",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_partly3.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "0ba2cc6a74a0a3d626c3d731f85307e726a166a12b9a672668d0a25f96ab2438",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_partly4.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "27dbda570fb3cead842810403dbdad2906c628b2813180ce9a78c87720d29897",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_partly_vasgen_stars1.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "704c8de4d205ad319472c343feda96ec88df1bb6e8e2ac2dcf013c3966420d4b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_partly_vasgen_stars2.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "cf93d3d8d02105698adba56ab63ac5665f5334a5cafd8333c8af8928b5fddda9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_rain1.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "0abdea83f9f15192312c3c54cc28f9b7532fe1d6368f51fe2d9d084f8d7415fb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_rain2.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "bbb18767dea11b28be0e104abf58afa8ea81ad26aef3b6bb64cbdd15777279b3",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_rain3.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "ae82a0d07f250a173441db070c1052ab0b4789336299b291348df54c93ec22cb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_rain4.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "9c15b399c145ab7778b4971a2a14ec66dc2ffa25d45feb27dabf03e0bfb1bdfc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_storm1.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "a5bd262fe6d947e1e5b5aabfb6069243d3125151fdc75d56c512e2f389a498b2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_storm2.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "fa24c680d93a8e922e615f0682e7aa3e4256951aebf551a5e2fa99381d42b6cc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/environment/weathers/w_storm3.ltx",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "64f2936ef8670ab7e7ba1e7863bb1b2a16e890b66a2ba3b52b4ae69ea8f509a2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/outfits/upgrades/up_flx_hx.ltx",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "584f758a1785bf97bfbcc92aa1767c4516553195071fdfee2091541b0bc0cf0f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_death_generic_flx_zone_field_gear.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e8571895d05ee414fac637a334628d79a0e406db863b3ea3f64bb219640d0b4f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_death_generic_flx_zone_field_gear_bastion.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3a3751a7bf8dc024cdbf411c637bf26f5552a3f8f99fc76a0af2ed14030d2ecd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_death_generic_flx_zone_field_gear_dozor.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ded55745b6448c84646d9595fbb13b4072de26e0f86839758412153fc0f8e153",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_death_generic_flx_zone_field_gear_horizon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "91bfdade082e33a92e4e4f6b2edf0d8d38cb4594f10a3218c7fea54dca84265b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_death_generic_flx_zone_field_gear_kontur.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "bbac6d50ab32806bbeb587e895cb05b08074f0868e33741922757fbcba8f259a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_death_generic_flx_zone_field_gear_sapper.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "dd2296f35b9597c875f051b2e8e85e67348f444a7c09621fb3f484b714f324fb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_death_generic_flx_zone_field_gear_termit.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "77100de21bb977806244fbb7d39260e3637a4f1cc85f44794abddccf78e2787e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_death_generic_flx_zone_field_gear_zaslon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6867b6d2d5c95b35b492be323bb0f677e03c97c1267c86ed2456b0e5986dd51a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_grok_items_tier_zzzz_flx_zone_field_gear_skat.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "997c11e299596880efe9bb1419e46dc8938115f5e9070162588c54e2adc1d0e7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_outfit_speed_flx_zone_field_gear.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b395c0f27d996ec6eb282cd41a1587de6226e22a7b0cdbcc316f0b52fd0aabfa",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_outfit_speed_flx_zone_field_gear_bastion.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a313c88fa5f32be953b5df973a03c50464683519bd7a683a141375ef58d49317",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_outfit_speed_flx_zone_field_gear_dozor.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "16377aa16c6e742d9e668352d1d34e64536beff1775ba2a8813717309b04b062",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_outfit_speed_flx_zone_field_gear_horizon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e4b0ceb944301f76bbd560fe8cb85485fd84015f8d435fe21bfd89009b3ad082",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_outfit_speed_flx_zone_field_gear_kontur.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2f4380bfb9461b51e8f80b77d946c61e2c0ea1e6635d45fc7cb28bba802b1e82",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_outfit_speed_flx_zone_field_gear_sapper.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5768c2c9251def43e7d188d502f832c20fe46e6fb2cee87e33baf451ae2a317b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_outfit_speed_flx_zone_field_gear_termit.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ed2dfcfab3f59e41b56a7f4356f52da76a74106a8cd47f96f97878575a67c249",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_outfit_speed_flx_zone_field_gear_zaslon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "219ffb1ec190187dac608d7d65ca4d32d0cf53cfec39ef2e32e38623fde2f540",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_hx.ltx",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "eda76c8ba7a93a1b49691adf662b921f2af6f85790e8acb077c8565e5fad39ce",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_zone_field_gear.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3d461628b7b08d3fe3caa19e5a407b446cf5ada1b1c48700418b5ab2403f0392",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_zone_field_gear_bastion.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "dd0941ae8d0cd5e5013142d304d29f1f99b4d1466ebba1301db49e157146b0a7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_zone_field_gear_dozor.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8639942aa08c66a40648ae9b05ddaaaf505a89edab0dcbe1d9d181f2ce63168c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_zone_field_gear_horizon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3a2d6502df4b9d7e1b088eaa216140e83c2af8b27b849c99137014f7a5f49714",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_zone_field_gear_kontur.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2ce7c3ea98a301b0d5e12696a6c6138e65212d66a1be55779a4fa6057a4d9b70",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_zone_field_gear_sapper.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "4105529d211c092ade99016a645247e74a26ad93b5a27b5d0ef9d6094e6df4bd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_zone_field_gear_termit.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "654c8fc010f36072b64a1c86f32ac8b53324b83e5334e0dccdd66d1cc18109bb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/items/settings/mod_parts_flx_zone_field_gear_zaslon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "03b689eaff0a02d5ee54ea8fbadc975d9b447cdeb09dd2737177ac34cd627504",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/magazines/outfitloadouts/l_zfg_bastion.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "288a4cce162b2691a2a6e6f17e86daeb84798e7cba9a37835858074f093943de",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/magazines/outfitloadouts/l_zfg_dozor.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "204cf004a9dc5586ee3babec369e6b50c66b78709d09242d4c5d59eb0d54c83f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/magazines/outfitloadouts/l_zfg_horizon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "68d8614079de80005dfdc414d974b1d5f17cdd0f59018e164f543d7de3215f82",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/magazines/outfitloadouts/l_zfg_jaeger.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "bb75fd6c8305f4cffc87825867e19c06bec61e4340a21051d9d689184df73524",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/magazines/outfitloadouts/l_zfg_kontur.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8a2fd79ac18a3f55336c8e60d7b80361679f9bdaed4a34b7751f9d4380d51866",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/magazines/outfitloadouts/l_zfg_sapper.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f9bd2ff8e84c8c3fc3f1266952d81c3e95054ccda39a6fa0106d2ad2c98a95b6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/magazines/outfitloadouts/l_zfg_termit.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5f0c44ab02f44037ba85ce477548b23a0cbcf3b0bbe141a9cb821abc83082580",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/magazines/outfitloadouts/l_zfg_zaslon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0ac41502d5ebb5eb02184384be640b4840a04b845428a78201ec2171d5c58d1f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_hx.ltx",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ad17173691fd6fedcfefb3d26f241da0827de5d68ced09d12e813873d515dcbe",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_zone_field_gear.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "698d079500daeed6fdd8735a2002e89ccd5c6438e3b04e85a7c9f923f30285db",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_zone_field_gear_bastion.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "dc7eceafc4a36647881298062399ce9876f07114a87dd0ed4512972803f02047",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_zone_field_gear_dozor.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "05cbf8051135abfa6e3978a4afb8eab8aae972c1c6d81fcbc6bece2a75680574",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_zone_field_gear_horizon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d93efeea791b35b4bc0c60121c701c9a747ed6521ade691c2680dea49706543d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_zone_field_gear_kontur.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "252a1fef7c5ff7ae5797b6e82906a73d183cda86cfdfa89acb0aa0f27e73a8ab",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_zone_field_gear_sapper.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1d0ba1db9e18d85867de264de7a18890b1608c9f8115da9d9f41ea96c61b44bc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_zone_field_gear_termit.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "21339b561787f2ed89a82f8b0540b8064606da98d373dc9c5e2b086628588d22",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_zone_field_gear_zaslon.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "199f423ea9498b2181288309c593e00464647d64a686896e9025032b09e31ba9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzzzzzzzzzz_flx_npc_arsenal_animation_fix.ltx",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "c8d9314f395c1e1d017a904efa4ce1656ab46c7421a4aad536d93c43957e80a9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzzzzzzzzzz_flx_npc_arsenal_hud_fix.ltx",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "8fd68dd34a37650d88ff018c84f12facfa7de00aeeeeb08801ac8062a67c0e4a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzzzzzzzzzz_flx_npc_arsenal_icon_fix.ltx",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "4e07fee09eddbaad93b82d608bdf283cc2c29e3db06f18ab8e36fbe7962a3238",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzzzzzzzzzz_flx_npc_arsenal_weapon_fix.ltx",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "a67a3425895af160d112a08b7bec0fe4b4ef13c417dfccf77dec3819689760f6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/plugins/flx_hx.ltx",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "b2974d268b8e5bea7a708275d56af32190baca000993e38bdc01000ea25a0962",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/plugins/flx_npc_arsenal.ltx",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "f9abb2619e400071e0cc6cee89a1bf8f1ddd1b005f51a86474e60973b1001da4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/plugins/flx_npc_arsenal_standard.ltx",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "9b24e2da188475ea7b8fe8be37b313b91a20246e9d3179201e12f574e711a2f9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/plugins/flx_npc_arsenal_weapons.ltx",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "5bf80dd4b3bafbc8ce784be5ef077856cc8184161d9217b94b47f2bd94a877bc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/plugins/flx_zone_field_gear.ltx",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c97b8c84bf8c5ea89e0548ad0fee782304d343a887ceb2ad4eebccb3686c9f40",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/plugins/mod_actor_effects_flx_hx.ltx",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "79b7169467716c9e37f9e929c3662a35cf5070927190251c980a875f55d62029",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/plugins/mod_wepl_hit_effect_outfits_flx_hx.ltx",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "9c438d56529253a0a52f91212a498155d3944a9f4c82f1cdc893c9c40687b8f7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zone_field_gear.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7c1086396d9fc20001da5f9dc50bceb1d2f1eb1006d410e29f2b04a3084002ab",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zone_field_gear_bastion.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "78cb852058c76654071b1f845d8280c633be29262799c33c6e04a81b6b2cf683",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zone_field_gear_dozor.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "66985b568ae1f919245a3353c3ba91b29be89431876258efeac943743027b5dd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zone_field_gear_horizon.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "36e898a1169059c0e1e8d3a29d9529d90f167a94121427cf8ec44577b31f8fa2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zone_field_gear_kontur.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8c49812ea586de91280f479562e0649304d59cb7d41df3b3f469df8865faf194",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zone_field_gear_sapper.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "298203e6c8c1fb0544d93a5e6bc4737a171237e85556e41849f07b57a8a8cadd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zone_field_gear_termit.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b3de12e279afe9fc3dacc21e23bd7653d4c2798a9133e28317e97a979eeae8ef",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zone_field_gear_zaslon.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "da81ebc7a8e44cd310f9ecca95cbee09136cbe6ff150f73386e63782ee6e6cc7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_items_flx_hx.xml",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "b62242a31dfcf7eca96dc5eaa12ac4904e89b25dcd9029a072ebecaae8f0e910",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zone_field_gear.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f5a221af75fefd3a14f87da880fed50fb2b4d9a833e32873aafda331d8ff9e84",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zone_field_gear_bastion.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "106a0b5419ab3ac6634b8cc429ab1e37e672cb1f42976aebd35d65d9b27c8a68",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zone_field_gear_dozor.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c4d90729d8753c217f6bc4adcfd499f93ba09cd9e4048f5d60baf7a8cd5faf67",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zone_field_gear_horizon.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b34c22dc145508b05e7111efd345ec136da92be64a23f07541fa8d1927ddb738",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zone_field_gear_kontur.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3a123079d57399f3d647425267e8cb49c4f27499b37e6927e84436904e2c06c1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zone_field_gear_sapper.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "522dfc18ba1be00a532584a296cdc2937994aa05844b2c731193d6614f05c648",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zone_field_gear_termit.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7afc9f99dbeca136a850665ab5da2a31ccd06d12fbff03d930fffa86e36e8b2a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zone_field_gear_zaslon.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "27e0c32c288dac386d8a477d3fd6061ecae9c80ed8f87eabe27a88485e7165a2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_items_flx_hx.xml",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "8498a83de171272d06c96a6e76a3b2581af281b3970e58aedb370bab25fceb78",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_zfg_bastion.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "42e930d145c76456a2154cb6a02721f590a9f715a6ac9ef5f7b4bda1db3b7f70",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_zfg_dozor.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7b448ba66492035fb0ada0984807c73117d16bfafcead67db98adce3a9c5505b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_zfg_horizon.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2d9bc75d9de48a440e111c82e8bd8dad11314911ea7abbf8c133919a85976e79",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_zfg_jaeger.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b81a295e3c9597fb32f384ae9f66fe356db0770a9d0d069ad0d3e3eb19a85f6d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_zfg_kontur.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9bb570ec419cf16c2781dd4be9f80916bac0c5b981f105341b07f913da91ead6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_zfg_sapper.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "adc79e1e95f51ae6595dd397ccceecd204aaa4de225928247f4de3a123269105",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_zfg_termit.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e9824510e5b6d2633751135063f223c66227f179ec1317e28fa47e1cb3abff46",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_zfg_zaslon.xml",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5262d77f8bfa51e319c944595af00732f9796d1512683ff0f0bf2cb3a1572819",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/bastion_army_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a68545668cca96eae89f1de86c2b0c8726e59ea244549a281548abd1bc3407ad",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/bastion_dolg_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "db9d275a45b8be31f98e3f8b1dcddffd8f5c095015cedcb162dae86c0579f12c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/bastion_killer_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "bf650e4754fc6301358bc7003c8af41c55f4f43844d1fce4c67493ae8fe799d7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/bastion_monolith_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c962e7966c5610838c0f8d53447558be2f8bb1a1774181b9a88e806b5679a507",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/dozor_csky_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e4bb6f211fce9570db377df2d395d7bd5436c55ef2bc81831b0cc411b522acc2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/dozor_freedom_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7faa6328fd9c328c7827d1f361b351369c6ddd039872eed057175fe28ea22476",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/dozor_killer_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "02443345c7531441ffbcfd8b1a2d859fa9c20f8e875492ec085dbc89b6fb34cd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/dozor_stalker_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "79f60a877aa565282647fd93f4b5ef81b7601d7e247ffe7fc19d750701ba0e24",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/horizon_csky_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2c05f6671aeaa3f8eebcc748447a827bbc62c499c2d3b674ad1f6b24d5cd0495",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/horizon_ecolog_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7ed9ff3bd146739ae3b51e390fb05779f8680b5e5237996cd63c320cbe83e097",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/horizon_freedom_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2dda8ad11751da8ee17c89022b3fe4e8d29047e9a3b756992f30463e13183b62",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/horizon_stalker_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3244e8fc0f6414de74b1e4d86118a83a8c26dd2551c70d83761c4e47308b1a34",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/jaeger_csky_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "55b5daa1f670cc7df49daac61fc33a42d87f86a734bd678eda461843eaf2bd7c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/jaeger_dolg_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d163ca242d1a156e4f94c2d59c54d0abf0398713617332dc698b546231a0777d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/jaeger_freedom_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a312c21233d2f973659c9aa9c214ba198b0f5e71cb30799eaaa20d9da5a44df8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/jaeger_stalker_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "af8b8cc2811a92648ebf7e3ae90396c133c15ccf93ba3da64b0bab114364bc8a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/kontur_csky_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9abbf7be02e9eebd52f09100b7e8fb82b4cf94f8a417ef5120b5639a39d5df19",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/kontur_ecolog_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e1f1067a51b01f6bebb313966f2f955f3ff541c17a296ac374afb5086cdd5a05",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/kontur_killer_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7bf192012775ae995529231491ac83d078bf1f0f91232e676ae0fbda7cd22a1e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/kontur_stalker_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c222f637f13ae91349f76ba445d6572cb97a8e2f709d619fc0489f85b534f8a4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/sapper_army_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "12f1eacde0b2c0559166853fc61748236ece851f276858e5a8bc8cc6a9533baf",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/sapper_csky_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8d8b835ca164cea61d9bf2f861faf9bd16c8611085b14054f33cd38f44924fad",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/sapper_dolg_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1305082944e791ea180b4ae09231ae27d8214379ba43cb4ee8bebb641b8fada8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/sapper_killer_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ace1f1d8706373cb10c8d5b6853e2d8e771a52732c7e1d00c3a167818e106506",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/termit_army_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ff7478837c10ff9e1428bd62a516d3cca8aefe8698a33accbbac6d8191740459",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/termit_csky_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1442846b9bb96f7669c49f52e59438bc9e5da0f927b2163f078ac471d3a3d34e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/termit_ecolog_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "37eb44c06736a44e5b163664340b3b86438fc6079fd21869584bc43615daca1d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/termit_stalker_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9c5833eb79d840fd63988c773ec6fa56c59d1f1cdbc27c2cae2d1c8676839ecd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/zaslon_csky_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2916a0e9b29a9b1b529aaac634726ff98ba3d06a1d3ab9ec641d3bd1322209db",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/zaslon_ecolog_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d816ef98db62a9ecc36e10e09ea084b7197308a279faa1e6659933f0f36b1eaa",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/zaslon_killer_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b14080d99f4a2029945f95ca6df7161f7cbafc2d80db03834f7a072f02838422",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/actors/flx_zone_gear/zaslon_stalker_body.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "00f9246b53abddcdbe9b47c3709bf3759fc64f249d48704f4f42fb9ff0e124b7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/bastion_army_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "03d30bd7bfc02da0d14a7b59df074f82d4bd9f2b371c22b163adbf60e4f76d6f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/bastion_dolg_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ea089ca19ae05d53adeefddb9c75de98d5d6b21436dfcb83e8c64c3421ef999d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/bastion_killer_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d4ae7625e420e62a5af0698a45dadefccdee417c366f1a16f5218b2f425e266a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/bastion_monolith_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "094419ec22c653a3ec8d2b30bde3ec91980014095ab98bf6bd247aba01dfba42",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/dozor_csky_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "edb4f283a9569ad957f71daedfeb292858a7c3e27a5d97eb52392cc2935f9078",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/dozor_freedom_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0feead20d5a008b019dfd4e290121e3853566f5f143fb490a2a40c2529396f34",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/dozor_killer_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5bd0c3fcc0d662523e252a860f62e19a4a1694087e1d323b612be74da4e0dee7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/dozor_stalker_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "32144bb5f9fdbfc3b5cea49ff5a0e8a31658e959091895abfbac494091333c87",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/horizon_csky_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0da2758d5a36a28945684f6c7fb731e1e7bc73b692d4ed0db880010d4a22532f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/horizon_ecolog_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "71dfcaa8a1ce589b70ac8b219ffde9bf219d79b71d0b70ab6b4f96211608c69a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/horizon_freedom_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "745c270c78e04d65a67bb7137f37b4288cc8a063437090cb9c0a3623e47185fc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/horizon_stalker_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "eed08ff4ac128e67846c49d6a3060b06f9238a0e7a4473ab1436a2d065f24bbc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/jaeger_csky_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "fa275140f93aefd3412a6ac1e3d75733e3fe77c2e5efb7a7c4c46b74ea54c31c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/jaeger_dolg_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b42494ac77d0a2557fb197c65b546a1839ef4d048897fbc83a69d1748470fa36",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/jaeger_freedom_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7b8decb7f7d0d399d1d45f52ea3550c12c3f363e6f783b5d816b25b78ca9957e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/jaeger_stalker_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "44a9590eef6e2ab563e70df942cdcc9cfb2c1cf8525d9f416f534589d70ad23b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/kontur_csky_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f703f4d782a8242ccb1b819df4e14386754e4b0c0cb213b7a71480a63ce95e1b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/kontur_ecolog_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0a02164fb74e0cf839b00a2967a108b3dd9ca8417da817117606883f70ccfbc4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/kontur_killer_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a43ab5ee369e0e6f3203bb01c606b31b83000ebffec84563af778db46c9bbe4b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/kontur_stalker_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "fb0b21bed88aa824329e05d65cca81a02c133400f863dea1130d10cd2d8b89af",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/sapper_army_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a2afd4065433058da9ff8dc8824211f036524a6c4213736fb32203b208627572",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/sapper_csky_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9036666321df8ce29a3f7362e46fd9bed567197a75a01911afb0e05c2bec024c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/sapper_dolg_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "cb5344eeff5bfa5f5bd6a3bcd15b0d5eb16b8e1a0811a0938402e9de5bb81210",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/sapper_killer_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "58194d925098c0461d449d82193024f0bc664ad6e139c0c9336ae3a6dd141cc3",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/termit_army_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8f35b6e8e4aa05fb5a6ceb34dd8aad947d6a752b7a0888278281e1ebf0a5c95a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/termit_csky_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ca95fc1f801aa05374d3d737b51660a09fa2362a6928a0f3df1ffad2332232b1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/termit_ecolog_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "342e05e5b8b780b0ed5cf3b37a64cace5e129da86dcdb4f90ab3614fc9ad8681",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/termit_stalker_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "48c33cf56a54803fb75df63748c4cd3ce3d04dcd570eca76eed580901cc4e617",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/zaslon_csky_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c45957635385ecdcc144bbb45967b1004442bf7dd89f66654a48f49d37f1a256",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/zaslon_ecolog_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a4dce7542bbf67e45d4b180fe437c43c2a59938a5d4731c8aaf51e9fdeb7f6cd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/zaslon_killer_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "772f8add6f0bf86482192f6e8fe6409db7a78331236cab4edef3e64d0bc43f5c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/anomaly_weapons/hands/flx_zone_gear/zaslon_stalker_hands.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "da891b17ef2527dbf26e668ac0f0c99db6cf4670a723e12da5b87f7d5a269ced",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_altyn.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "441b05866ffb67677227b523c90db88d39c64781888eac2b73289b766309d4a8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_gorn.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "cfca110f48de0d5d4c37a321bd5f34b7b603f0b56cc5c0b828a65f048bbfbaa1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_pasgt.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "7e3cf731fbdb57f33059862f7e1e3d6e27d04f1b97f86520f6e84c93ee134049",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_peleng.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "d8a0d8b18dc0e3fae92f98bd326da1f8f47c3ae07dfe627e05e7a0ad75c41360",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_sledopyt.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "50641658cc128916643dff7b29b368369c3f55761ec8d9ed606698fcedc79bc8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_ssh68.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "4bc9fe0ae5387ea8b5791f940c8bf835691fdd5034ffabbc214e17cfac24e802",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_zsh12m.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "bfab926bd52640b4817366192b3ee12ab00fa30b711077bf69f05d83fa6255eb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/bastion_army_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "99fc26e95fda7a0052972f8c47c27ce8113b2e4af31a999551cefa6cf62d017c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/bastion_dolg_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b6436c82fe1122975524d8fdc7fc92a4b7164750176785a43cadb639eeb0f3d1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/bastion_killer_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d3a03deb65be10b35f43756510ac7e0380713db38bf80fd7ec7133e57e56e39b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/bastion_monolith_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6b89c95022bb0c38cf5774b43b68e48f58a6659104f3c0e54c7ccff2923b7e83",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/dozor_csky_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "de1dafad705b89a57c0e2cdb009090c992fe3613f0c2540ae7686409e22b99b5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/dozor_freedom_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "4f58665afcccbc909de9039d970c21216141c798f1888183880dc4245544586f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/dozor_killer_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "192ec98deafe33261da757829dc68785e477c0f227c3f2c418da1db109aed407",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/dozor_stalker_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9db2667517fe6bccc5e810e1965db79785bc11ef05e7570f575b8a0a014da487",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/horizon_csky_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3c3ef55b87870e0f6e6103d837bf8d4c1a7da38c3a353a07559f299f22cae869",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/horizon_ecolog_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "18fdfc4286a6a7848b47a2d19d31af6f1a293bd58e0c129a7b96067d5b7fcda5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/horizon_freedom_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e01d73e9e0577c5410d67f58a789f74f40323dcb0fee7c040928d3ec29688c47",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/horizon_stalker_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9729a506e667506563b206d5f77fb4568e5e5013c2ca1601136b4ad011d4486c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/jaeger_csky_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ed7cd79872f76ff1801f2c33ee926ad1ac5502c955be57158c52a876b606d375",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/jaeger_dolg_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "99018ffba144f8e6aa28fbe0a2667c8b8ab51665803cb4a8d7f084e0f3c1b6f7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/jaeger_freedom_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "37a4b6a93b9ab7f9a9a1da8130786c3745871e42d41691e7331aa77879e56195",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/jaeger_stalker_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a8d134fbbc333e3719a7fb98e00ac6fcd8d85553ffb0e591410dd8853e2fa954",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/kontur_csky_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2b6b0f3334b5041067eb5151dad6f5cf8b7a5e96d47f58b7a67b980be35b23f8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/kontur_ecolog_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "22c834f9b54bece7c0a20d21ffab7626bdb9b6a68a5b7a6ec11cfcc7bd0faaab",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/kontur_killer_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2ab12198c1e1e408b1066e1b733dec32e93f559ac104f6632fa36c3c4df0ceee",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/kontur_stalker_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5af0be4924c80343ed14a169bb8888173657381861fb24f51cbf1da1fc00d5e3",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/sapper_army_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "58d96d1fde18f7ef894d6e2d77cda22d3ed79cf4170e587cbb09b08b5a0093a1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/sapper_csky_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7966ba4ab97318d382f53c18b884d9c5d55c7abc888375334f3f5264864dfc69",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/sapper_dolg_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1465e9e8e6867459395974522faac25797a0561c14c3dc132c33fdb8c03ddab8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/sapper_killer_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "48ce42e3d29558f0e4425eea8594d7baeb97e2d5cd08130aede8d0e39a03f71a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/termit_army_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "311c5be2450191cadeb8cf769020d35b32168229709aad8e3ce8d40e85c1e8e8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/termit_csky_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6f5a40656be941526ec804302508c23ac6150f30b041f68158d4e59bee4f3a69",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/termit_ecolog_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "89b0a48e1008529c617336762abd0a442e2f90df4a2759e279ca977fd7a2a872",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/termit_stalker_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5f072d4706503de1a92c6d716e4c9775e4e0959695582c35d425e3826ea4a948",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/zaslon_csky_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3ff7122d78c6d55475e615f673623bac303e8f5485a326a6e1ff229350290e9d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/zaslon_ecolog_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1173b7d35e20d82439a248f67d6a6b80840f64c07661ea659434c4e5d45d5091",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/zaslon_killer_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3f62741913d155187a51fc8ccd101dd5b32f2443285170245c8cbacf37c8c5b3",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/outfit/flx_zone_gear/zaslon_stalker_item.ogf",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ea5e5436ccbbc24ded27f493016b1e1b41ee3dfe3e136eff2f5c1689d6b3d022",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_ac10632_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "60afcf53c1c1701f26d0327cc2705277f85beb1079c300c29557143fcdd6b842",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_acog_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "700ca1a90e0b803874ec829196ad933ce2e25db40cfd5ad1913657e1fdf9f051",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_aimpoint_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "59667005087965093e23087f27b203ae5efe8ee8e01c9a227dc24f19f30febce",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_c-more_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "b3453d039ee7b09304acc70b614a1ed8faca67709790ffe528111ca0f16b3353",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_compm4s_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "fc5bb9efac212baffc4687e2ce72712be3410c729a9eb1429c7ae5473c633fa9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_e0t2_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "ccf63f4199b8a963d5ba6f0f176692197488c245f4d56d1471343bcf845840e0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_ekp8_18_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "7e371ea09003dfb6273c8b3c76b4b3de36e04cd57b93d481a827eebb9c70d694",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_eot_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "6ee7463bc95e566ce42f4879af01db18d6baa98649df1678f395263972465f22",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "cb21a14824d9ea4ce746e1e0c82d64e4d5888e075800f1a151205840d2dac677",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_leupold_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "b332e161ce00871ded6bace3ee804e680c759363419275544fc181d1b8fd5f3a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_marchf_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "7bf746e16dae042843dd6121fac8aa5b0d2186e68bf68e91ebd03a1a528653bb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_mepro_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "4f644ce0b000a30688df6f254b4d742e5c0fe8cea5b8e23132fbb6825bda11f6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_point_aimpro_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "a9d1b199be64add5d1381b19e74128be110c3834eff5830a31e199a486b54c0d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_specter_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "6bc4e990507bb1af7adfdb7b5473593dd4ee07164e73d17188fecb773779b81b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_unique_cw_hud.ogf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "66187ad77209b4b2995e60912deea774024980cff3c9cd2b903db360a6b5ccb1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_altyn_hud.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "71c36c70571cde40c3327e408c3efc1701e0cd08876c6910b1e4f0e017463b0d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_gorn_hud.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "2b6167032767d8583fd33e375b6d9cad701812d82788ac071e7617f525142c22",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_pasgt_hud.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "1caf40e55530fe88409be5f605008e8e2db15102939af48f10425b9b0263fe23",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_peleng_hud.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "d72abae7edb6034ada17c2f4216ade1661d748235ba1452c1118d87bcb155c8f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_sledopyt_hud.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "6dc5114549750f3778e6bebe7f8c4071d2868d74582c3ac91dbb45bc758a779c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_ssh68_hud.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "5ec9bcd16ad7397d98d50249674ee9efff9644b1e83b0d1869148ac723c79b65",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_zsh12m_hud.ogf",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ff63bf9df647893fd1d7e8ac129dc1f6a769dceb8cdf87067373d502b4dd1716",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/meshes/flx_npc_arsenal/dtmdr_5a90cdb1083b.omf",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "8263598264a8385e450b0ece929d3dd0208eeaee9b4eb2e10924f4234a449213",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/scripts/flx_npc_arsenal.script",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "037351e3145a379727b7a38a639a6f70c2036040a39c743c2ff46bdcc38e7818",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/scripts/flx_npc_arsenal_config.script",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "0ff753e7c975e43353e0d24102c6c09a6fd761dcdf081060e830cbf3b1809963",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/scripts/xrs_rnd_npc_loadout.script",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "82691d5f29914f0b5ed9c0e946c7c064a3b8e35c42fbc8f32883e570bdaba10a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/scripts/zzz_dx12_visual_lighting.script",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "f3d360e445860dc462d6a715968f49bcadf136fbd86aa086fceb7cb136da55e7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/scripts/zzz_flx_npc_arsenal_migration.script",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "e6df66ed96d7edc2f7eae77eed8d2964fa2ee522d775955074b5e77f1a1f5f7f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/scripts/zzz_flx_zone_field_gear.script",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "fb28483fb63398b90c1f92c12774bc42953b1812697f365edf6aa339a1fcfd7a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/scripts/zzzz_flx_gentle_weather.script",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "2288d3b2f1ac039472c77661dbe483465ad1dc67becbd00f9fc6d4c7ba63077d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/scripts/zzzz_flx_hx_distribution.script",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "a4d9afe128f4f17ddf5d7f063df032c16df9e059e68fd93f5e6e4b057f148ae3",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/shaders/r3/accum_volumetric.ps",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "cc5077984e718ef73cee6fa056734a61d1fa0542e61f83c6b73de8e0ebe08b45",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/shaders/r3/accum_volumetric_sun.ps",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "6049401fbe5703a1020664f4eaa631b027cb173996105292200a87a9ce4667b1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/shaders/r3/screenspace_reflections.h",
+    "source": "1011- FLX Soft Rays HD and Gentle Weather",
+    "sha256": "0047932d3773c99d9ab59564cf099864399dd12850537b6bddd0ee59a935d82f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/altyn.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "5c558459f317097a5686dfae3e3476aaf6b017848c4a611732581985c95092b3",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/altyn.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "82e78d3e54878f5ccc223e83f155b87d168e6c45e80129f6343295967ac32926",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/altyn_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "6b30ff7ebed7c5fe7e1550d5030e14f47b3de14d9abe66226a9e02b10977c7ca",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/altyn_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "52ea6971f835e03ea229a92f4b4ee8b55e191a60fefe06a67385b18d4c229fcc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/altyn_bump.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "77d408a991ea26fc026611be52c96d6ee7efb83926432533172c3d143b7993f7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/pasgt.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "92c83cbd744b3c72e84aa67a3d3bfb6b4884a88c2bcf85a5b48f698839482c66",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/pasgt.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "25fd339f9c9d69f045206d42dd867a55c4d636bd6432ddf4e6c744b6470e55a7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/pasgt_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "5a8cfd7483d37438cc0c558b53fc12bfe48d12cdeeec4309d77b6640ad55a40e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/pasgt_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "46b0dcbe0ed1a4dea3a9967d3162e83444bf35560f44bd166cbf8ccc47185596",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/pasgt_bump.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "d692500993a9c62c4bc082eb8d3070c6ec80a0bbf8d608ade6ce9c7d43f2c9e5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/webbing.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "9aca4134106d456969ab1a6fcd6ba544148cd4269ca10e6bac1b80e5c1b6f7bc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/webbing.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "4c95baf6c72fe5457f0eb043bd2cedc28c15bfd1f0b7342606f9e21e7dcd38fc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/webbing_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/webbing_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/extra/webbing_bump.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "3c6145dc9631dae1ee93147d2fa53d71f15e8c210d6cfba08e19a7f004f83a98",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_hardware.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "65e7f21b9bdd0592c8206a7c616388866c3af86a2cffe0cf2ae8143fae0ba5c0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_hardware.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "4d66315ebe80e6f28b10a1ecacfc605a80b194cb96b247d34b5bdb8649743164",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_hardware_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_hardware_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_harness.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "e60df4929963586224d591d9e41ddfac67dc59fcfc2449433baf4b62ee060b3f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_harness.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ca56a52c50a291c93b5d1603908794dc49711ef7c3bf1390963d086ce42811e0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_harness_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "664683013bda5ffd35b729c6f4dfeabc032944e677c9f539c33f563dab7fd0cc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_harness_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ac0cf20536633cfee515313e10b7b8706fbb1fab22023fcc5e6755cd10047500",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_steel.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "d40170431ad1c3e69b7dec2c11091e3c3c4dde1c75850370d419dae091e583ef",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_steel.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "fa3511fcbfa2995a7d6b3962c377c2c8a9f56307bccbefa6b32d67084c3c1308",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_steel_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ebf3b99a2ffd49160528a140702fd6fd04782febe77c0143c100ff3b4c1cf782",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/ssh68_v2_native_steel_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "b8dc2cdb9e5e7f23d8d360ebd3b904b4b7d130999d4c7d10a1c135c5ee4676ca",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/gorn_0_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "367ed089bc1d3dc84154e1316ce4d040ce3149f61a600a5b262f579c6d3a712c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/gorn_0_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "13b101c3c34ec39a69cc21512b526294b8c7e0cfb2658c6364c364d6f3a240d1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/gorn_0_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "df8c78ab168f56dcc480a12e9037f14f38560268b6d2e0e1c07c617c3a1a35f4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/gorn_0_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "159dd0b8ba43cb970d2c6ae320a1f073b5162637f987aa9b092593b2abe991eb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/gorn_1_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ff4261925da073429605caf21b2afe2c3026e654e6531cfb63eb22f2796b9eb9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/gorn_1_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "19c9e7610d1403933622e3cd206e40da47615490f69990f5968dc5e086347f84",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/gorn_1_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "df8c78ab168f56dcc480a12e9037f14f38560268b6d2e0e1c07c617c3a1a35f4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/gorn_1_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "5ff0ea7f6503adfdf93d640c6691ecf42ee977cc79e2d63b36968af82db24f1d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_0_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "b0752f4b7c5313565c98c017c20dcb4adfb3029535a70a1b73a7f9c314496bda",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_0_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "9fee125c51ff54109332143548d86369e6a664d3e3d77cbaf8c3b98cdc1bb63c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_0_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_0_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_1_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "734b498f7b6915b434b47227a8f67e26bf0488c0bfe4e265be1a043123660289",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_1_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "1697bb3185d62883205068bfe12a21cf6c937cca2a7e023e86f11691e279e82a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_1_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "b8ad4a3a73edae27a841278d2d8e2b4069a6b2de4ae632e4ea053b4609591737",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_1_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "9e156988da753650d270245760bc980cbadf4815cc7a558157f6ef2c5bb006fa",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_2_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "5b3b8823e42594b4eabdfc644b6c30070afbbe5aad978e2bb098c073d440492a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_2_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "8dd81e19ad9ea32a82c5933f6ed91e6b184f2e0d863b3a1bc53e4f74dbba6c6d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_2_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "cf787c5ef68ed80b35153dd54767b9137a9aac970414ff30a55559519c1bf322",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_2_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "329eeeeea7a8f015cefa13d59103b86fcf5959291207f9b3bca768ac460bf2b1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_3_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "b7390fb0452f9a7d7274a7b62a1cdb52935ad8848e044beef088ed49a9f46e14",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_3_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "1540dceaec391602e926696b0146431c0c8772e4027cca2256176154eed6d3c7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_3_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "e77800d04043f49c6024af2a0dc3a3ad42f0d0092a4d7f10c7dbf86b87bf1194",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/peleng_3_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "6104f119cb4a6b6459a2cce8749c3552fb241361696578aa92515e31eac59c2a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_0_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "eeeb6971c90ab044176a50f21fd8bf829cc14e298231dc42bc4fd3e41ea95ab7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_0_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "864f99de5f26d7224faa34d97c2c5605c90feb89de4d8ce74968eb95269b3e78",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_0_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_0_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_1_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "90e312fe130129690608278fa5345709d57315084b71d26d959b1a26af008561",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_1_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "092f0b33e14b4f9004ef1c603cb3b086a73ac9520afd4b152af029388a680416",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_1_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "df8c78ab168f56dcc480a12e9037f14f38560268b6d2e0e1c07c617c3a1a35f4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_1_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "159dd0b8ba43cb970d2c6ae320a1f073b5162637f987aa9b092593b2abe991eb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_2_0.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "6cd34c4208ccd4d7e203e698e1852095a83014a1704ddafbe8c8468dd71f7e62",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_2_0.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "88c24b768d9165e1f4ef2dcd887c9154bccd77fcc002f66988614b41d63b1ecd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_2_0_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/v2/sledopyt_2_0_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "5227cbb5518c226159794e2caa8b812e385b47980bab6c6423b087e2d174a773",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_cover.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "c9279974e494bfa096327a305bbc1e49ed856af849c43a64bc649b78a48ade52",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_cover.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "5d8e205fd8646118d6e43ef5fc11ff378affc801b0e65a650e1f0c7a1f4d0bcb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_cover_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "664683013bda5ffd35b729c6f4dfeabc032944e677c9f539c33f563dab7fd0cc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_cover_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ac0cf20536633cfee515313e10b7b8706fbb1fab22023fcc5e6755cd10047500",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_glass.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "6e2caa3af780d9dbde1df9903f23e879ed2a6dad043eead3bb01922cb4578999",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_glass.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "28be4b0332be16672f3c481909f3b406b5792c40f5396a7c7b522a91596c3c9b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_glass_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "df8c78ab168f56dcc480a12e9037f14f38560268b6d2e0e1c07c617c3a1a35f4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_glass_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "159dd0b8ba43cb970d2c6ae320a1f073b5162637f987aa9b092593b2abe991eb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_mounts.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "65e7f21b9bdd0592c8206a7c616388866c3af86a2cffe0cf2ae8143fae0ba5c0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_mounts.thm",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "a3565fa8f95989220db7dc57aef8ea3fe9f1b27c84d2f552d415116419c0f7ee",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_mounts_bump#.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_hx/zsh12m_v2_native_mounts_bump.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_bo2_pmc.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "583a97639f1b2fc78a8b78e705c092dd2b1ac0dd415d0009643109b715bd7054",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_cs2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "69381f68a7109610b8ba86761508b991a942814b3c4e03de969b0d3cdb25a954",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_duty_metro.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "00fcb92e9dde6ed25e32d4033b3c58b156761e9ea935ce999ec603aac4aba282",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_merc_2_cs.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "489ca3fae92f991ed278fe66d17e86f3aa0c052bb5217a5d77c86217344cffd9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_merc_2_loner.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0094f6fb12f676c4e12fa2e120fdaa78acedefca808ecc48234761d0dffb81d2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_merc_2_merc.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5bf921a18ed2da55976c35d1ff2f237757a049518b6badedb576cd94e30ff8bb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_mono_1.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "93b2a34e3929492c2189d5fa1187cc8572d1524478ff56e68f157b7e27db5f72",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_ssp-99_red.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "77758f011b5f6ef75761a6d3aa675682db0a9d5a56f3189a85004e037f42c9a3",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_ssp-99_yellow.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f068f24c7e32e3ca206d8d92c9f0de3f5fd0b4bc226b3d1a08065a9d05c3d78a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_ssp_blue.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7c6848509bd015fcb6031a510cb3b4a49fcb56585815ef08e5299b594b2e3369",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_ssp_white.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a9843b6067f563c0ba2f16bfa6fbc7ac78f152cc1713606051c50ce4a0788e1e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_arm_waste_suit.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "78092631dd5c63b4b4dbdc8c1934f6dd76d9ff415262698e732bd33ee4d34d4b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_cskysun2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e77c7d8e81960de7f160af08ec5fe361a8ebf71dc4898153888eb858459e137d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_mercsun2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8655e0a876c7c57e1be09669814d42aebf819c956751b517436e89cac2fea164",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_ryukzaa.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "821f45fc4b578b182dff2088852c69043b7003d5b97e56f4c721678e5541280f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_ryukzae.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "aafee339cdf1d8886a263a66f2293ccc57e4c7c7161080daa8b7743f2ec182f5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_ryukzak.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1e36a40c21bb47564246ff522ec7c909406e10ec994cc2be6e7145ecfe2539bd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_ryukzak_black.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f3426d261502b681a15a861c31614ca84605120810661edbad2175d4e8c3a429",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_scientist_suit_blood.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "db932dae9e5cea2f5293f048d88b2d4d26b200fb1eb1aae68d80f96d3bd91517",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_scientist_suit_blues.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "900d5903c6d8dd5f9ea7de8ecbab6c5df723c86337d04cadce13c415ae8e5e80",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_scientist_suit_white.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7f41f94399f00acebaa43cea97c6b33f0fea96213068d4c959b13fc997b28c28",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_scientist_suit_yello.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "128d7864bc038e3fd60631360ab2c59155d5c8b8fb143efbd8ce284f8d6d4ad4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_specnaz_glass.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0cf1da9cc2bcea1b822e02d512c02ac48ba048ae3774d385c858de48c2f41479",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_dolg_2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d226662fa87ee3a6f284fa6c00d81b4ce5b04686e4d1d16e9022d3a1fb04000b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_dolg_3.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a61969b5ac3906803d6e50c6b1500cc9310ebd5d095a94ec16199b4302379b4e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_free_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "513ffe7f3948469b105de6ed3948b19a61680bbd38bff6eb173519490e21f982",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_freedom_1.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0ac2a3d44fe7f740251c03abec97e124bfaaddd06996a7c0b565cf99f88c9a09",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_head_antigas_2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "62f535372f3c66e3a9c0aa7c3a729ad8a2d5e16eb69b33dccd6e0958ba65ddd3",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_head_antigas_9.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6f7ac54686aaf97a728603fbae9d968cd324bc9ae11abe8f027dcb6a9fecbbcc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_head_glass.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "617d8dc3b843a5b32356eab01df8f43558bb0d66f8ee5eecd37b45780a089e41",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_head_glass_02.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0cf1da9cc2bcea1b822e02d512c02ac48ba048ae3774d385c858de48c2f41479",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_head_glass_loner.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "61faa16fd8f555ecff1e592d5c65e2bf68c65f4a8fbb876dc6117db2b29ad149",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_head_mask.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "aea6d7f6111d05177f33a51ed3bf24bb5d4b64b0af54aa7a6230c843661d310e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_merc_1.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0578d42ec967f761e3a4c769830970d0d38708a2ae7cb50085f995c380782f9c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_merc_2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b4606bec7eec44339b4d8396c09f74eb6b84cc7a3259fa825bf9d5af485eb687",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_mercb2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "bc7ee3a4df1a0c27acd3c01ad041eff017f72de7c6c10b56aff34f93b7f6fc8b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_nauch_glass.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7706eee18c449893b59b994dca102defa1a72b7926a7a1feb41346660e58359a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_neboseva2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f4f5062ae637af5daff0bb3209b309419a3c4e4453cb3b4a27c3dc1a6a67d1cd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_neboseva3.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c4fc232860bb23c6fe6ada07dc66a63681ab4c08f50e29fcccf08bb42dd02b98",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_neutral2a.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "89b931dcfda0222c3e2088bfc94bd074a3d636c945423a722f3b613b1d5881ac",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_neutral_2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "853cf5b07f853e8205034f4e55d2a437bdffc186dbcdc7e89d6e79f943a8c85d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_neutral_3.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "64cd3b1c45cec2b64b48e168dfbef23124fcbcfdbb44a64e792b55d96869af57",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_noldier_5.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "faa2ea60a0b0bec6d6d56f50375ff69e8819bde8cc442e23c07157bd9b0a911d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_soldier_2.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "bca27ea4bd90a25c7dcf791c12218558f4bc56ab26ad472263035a3d0217941f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_soldier_4.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b406baa8ce172979b6b44f2fa40d31fba35ea992f8fa0da00ed526063f996aa5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_soldier_v.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e1d0bc45d5a7a55c0b76eca144ba1524aebe8d9d079c53769311937281af3d94",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_act_stalker_soldiev_4.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a51f84f6bc0b3f6f938971f443bcc3385704db67c3bee15ac13c64010a236d7e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_bo2_exo_gloves.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1480942348670e640dc49533ef89005eef6edf4462142e2cba17871462ebb3cb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_bo2_tactical_hands_def.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "29c8fe416f8a8a6e21010dea632d46b05a1c1fd86ad6459c27cb528460af170b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_bo2_tactical_hands_freedom.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5e014f527b910574519aa533977b3ae1d90dd8b9b38b93f57e385e7cc784e225",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_ghosts_fed_gloves.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1635d0e52a9eee529ed6c45b2d81f70aa086cffcaeb0b795a520e809131e50b6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_ghosts_fed_gloves_freedom.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a37fd628a0f6607fdd03d010254932d8d18c498004d7a6c8250be34c76170fe2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_ghosts_oakley_gloves.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f7964efd526742fc2e6602fb7d41e961e412f63a9a9d73228675d0490a01527f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_mwr_bandit.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "68eed2e63b6fa8670c22621c085ac81b3efedeea4724d05b29270d755aaaedf5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_mwr_clearsky.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ef090547d6ef122acb17c74c6037db83d0320346235e3fafbcc1667cdfb66e28",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_mwr_merc.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "4da5af026d9504a79606f31c409925acf27bb4d1dcaffe4b4344b79b8520cfce",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_cod_mwr_military.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b6c60e725f8d21571bc18c3fd79f28ed93d1ebf8ab482f404d969cfd811cb43a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_homefront_dolg_gloves.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d2690af4ee1df8938fb3c5f50aa5e736e6d5c62b177a386f0347a13c19e96243",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_moh2010_dolg_sleeve.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f697454d23759ed8c3b435a65c8dbd3e584be34c0d3e95c53d5e7de32ecb8515",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_New_hands_bare_hands_hand.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6c1101996347a7ce3480f6e24e93da04add76b2cbdbc7e4ebcfc11beeb1646ce",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_New_hands_Skat9_lokti.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ba0b8084620b1df269459e1795c96583388e309f7b871a243bf37e5db71c4621",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_New_hands_Skat9_perchatki.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "03923b2fde02292c24f540a21a1a8d6c97b2d651d2e642274ef762139bc89e37",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_New_hands_Skat9_podrukav.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f6cf0662a8d478a57b5fe0429521620b044f98f46ce663b6abbad02eb988162e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_New_hands_Skat9_Rukav_cs.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "602b187f8f9fecb7d25f3f07e9ec43352ec991511874284d571354a9e96f17be",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_New_hands_Skat9_Rukav_merc_alt.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6bb270abe1923b45a4fd2be80b9a6208dc1604181287fb4ee4461a8708d265bf",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_New_hands_Skat9_Rukav_military.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b3cc7d7189006cd2f1a0b9e359ac791bf225148c30b6e6dd71847c3115e6e106",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_variation mod_act_neutral_gas_mask_glass.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0c73b7f1eb144d19d7ca87ddff8918e166bdbe8ee6246763d73d6ca8546a449e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/base/act_variation mod_act_neutral_gp5a.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b0a546059a15ce7a0ab4ecb03eebb245aebadcbd78061e18d4640ee5b9e7bd2e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/bastion_army_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8c0cb7554f03b3537912788e03157409a8766a99d867573608968ed1c4e899c1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/bastion_army_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1fe2e00387360aa010004d6858dbd664474f9c297b326e10240196798222c6c1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/bastion_dolg_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d01127afd7b81971c7eb4c774d9ecd24424c90554ef42bbf46afa2a11e6c71a6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/bastion_dolg_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "38a89b74f9ab3b47996f85b89cee4600005eeaa95c7b19fb1f7d6e95a838706b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/bastion_killer_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b6d238058218e93b3b26da207a0301e5a561846dc663d516f8d4ed1d2b0647ec",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/bastion_killer_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "61478ae52f4eb24f9bb86532273ea6e966e71b35714bcecbf399d76a08bd7f87",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/bastion_monolith_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "fbe065a232c5d4d14797a18c94393abc204625afefcbce03115c42650293aecd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/bastion_monolith_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6aa0f2542d0e21389d4cfc8159b0e3d9150e8f24fda7a79e635854d170077a8e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/csky_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "433e5b2f926210e848cb43887ab465ab669b7342cc6ef3c1defdb4ac32a2b506",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/csky_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d68b087c2d85ff1a046ef79246ebae41e5157e007f43c6ef5a6babb50b2866fe",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/csky_markings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "22fc3fd0a932bec87e584f303230609ee9a5cc18f6a1f58cd99697cfef3e6e54",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dolg_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "5a8ba59f7d6d9ff4dbe18920809c88537bed77cb19f42bdba577d969572eb229",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dolg_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a8ca178c3c34dbf704b7a67f1a3be2f1c8940d93e7a29267d4b48bd6ff38bf6f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dolg_markings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ac427ec3eba923117192930d391a1117401e1a4b5fe4238bc2328b5e6d6c0c63",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dozor_csky_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "099d6da8da5329e4eeb21f9b4e80b05926eb126f315c488004a0cd2e9bd4c00c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dozor_csky_webbing.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "370cfd9239596f6617aee24015ce16f25aa16c4ff67bebc58e14c90519d12479",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dozor_freedom_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0fe826e2f0fa90c3f6c5aff50d4f585e03ddab8ae5179813b0dc6270ccdf0df2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dozor_freedom_webbing.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0b688d1a1884c082d26ddebffdb7ede1794f3754eb5724427020e3d23fcad7d4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dozor_killer_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ba9946ea3b51c650a87874087f11f0f259309888a1261001e7b959ccc528ca79",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dozor_killer_webbing.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "82ecb44d5ba262f95abf0c9f4d64350e6304853abb267f36197272fae3d014b6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dozor_stalker_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c13d3fa55488b3228ae771b9ca9b26477b6c4d3a5eb6207b094c42f6b12a7493",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/dozor_stalker_webbing.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8ef2950e3e65eaed039792dcfeac56ef2d46b604dfa3b8f958dd38e295735b98",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/freedom_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c66b850702a34025602bbca403edb079e0eecbc3c8fe96f309b4e20622a9a892",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/freedom_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ab975a01209cfc7f587b9dee08ab1f2449331eac6c8cef218d5515486978ce83",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/freedom_markings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "865e69e597431b5ffac43b0d6099f4ae4137776ff0981bb443d4243067880ff8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/bastion_army_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3b1fe6888916b4af0f3e7e3d7c342f594144327a3cb75ce3cb154e7bc7313443",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/bastion_dolg_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c0b3cc84f53bac21fd09929b8020811d6f941aa05d276c2e2db1d06878be3add",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/bastion_killer_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "19c3fd7868c15a3f161ad3e64a15e3dbc39f83f598a336c364b43346d47b1458",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/bastion_monolith_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "d9a284d322b6564f2d3aeecb1a6e1416aa71265e3de822ec6f981bcde0aaf8ef",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/dozor_csky_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0ddc83d659f6d37ae3d2eff1501ab126911f8486f5e6cfa4ed2779002983f38a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/dozor_freedom_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "cc881db8ac3ef263b7175a715cf3923faa95d36f8a78feea022a9c620d4e812a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/dozor_killer_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0db8a7ea5cabbc737c108636acf43511ee6c75e88df4e807b6b388851cb04c0e",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/dozor_stalker_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "54d20b359e052efd9fcbcd1451364d908962972e7a13f40eed45c6b3b97bc87f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/horizon_csky_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9290b2a06cb7eee1f2bc5b7ac50d4fc1acf0b7a8ab533b6ebef304a6b4c3a368",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/horizon_ecolog_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "444b9734559647d6848461deca3624d478e11e201009c7ee12c39aa307f0f106",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/horizon_freedom_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a3417d9159f8805aac0ffeb8f965179677ff478a8442122fcc69ff6dfd641868",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/horizon_stalker_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e89c9be67771f98b41b3213f8df9866560f893dbb14095407f3d4b32ea839b4f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/jaeger_csky_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "07ee2f98f1f405816a0823e3f219cc18b2e0450a38d0ab8c06e2a28058753b15",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/jaeger_dolg_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2db3082057791cf071c813a8e706c53d575b0a7787dd31825425697faff48604",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/jaeger_freedom_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "4701b009ebd0b6138ab4d1745b36672808dce77c63e2ae1b1fd331631d306c6c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/jaeger_stalker_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a0b0211740620e14b3febfb36a79006753ffc02151e5730c71a1702f4db883e1",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/kontur_csky_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "4a4da59d264832eb648df3178addaa1c39ec9c5f6e7c909aa8cbdba70b5fd884",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/kontur_ecolog_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "deeb05343f928cabc4d32e5ce02dae5eb7fdf8668497b9b673d7586b40df284d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/kontur_killer_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e7fe165ea18c9f8f6a1ee8b12a8f587ceef17d369d4fdea34cfb161ea6df0b80",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/kontur_stalker_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "bdb082c37a481bec6ae9212274c4f91b80ca427cd0fd7418be06f071ec44893b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/sapper_army_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b49ef3abf5db82d9a15f21b7460f2261a5d5b17540148226678abe302ce1186f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/sapper_csky_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "00af50e9d4bdd1d2a574e845911cc4ca559e266a8d023dcb654d550cce132ee0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/sapper_dolg_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2913d112caa3be99250199daba86b8e3e2bd260e8adefde257079591ef1f4d3c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/sapper_killer_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9c05a9d437538a45956695cef9066ebb22c4a1f8d2029f3e161ac2143a5c3af9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/termit_army_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "874b97d29396b3eeda35660a9ae9f860259b57bd013621cf67339780166ee039",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/termit_csky_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6689694289565729b1b7fb0a02f185c74f2de68e19ab575b97350322b55487b7",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/termit_ecolog_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b1aa44596150c94ac6db44321c06b50e3cc7a592594c03fa895610f0d552e442",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/termit_stalker_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ea28dd33368eebeddc67875e4da818d19794368a69b93d1197dae3698a3d34cc",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/zaslon_csky_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0a0887bf56d2bc20316f15ba731dda05e2eec64140de30bfee42b4bb0be92779",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/zaslon_ecolog_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "42ca8d8002726838a2bab7ab0f4f234ba0f7c3720ecdf4b5904249be6d693e2d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/zaslon_killer_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8e928e08979c9d33f9c9383030b5e30b7c9d2dd9b991a96f5a9aa2bb26b4433d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ground/zaslon_stalker_0.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "4c755bf3e9bc1c8f3751de9e285f975fba11e440fcfe2c1e7f11c12a19866f5f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/horizon_csky_dial.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "17fb030910b0fe3b14481412001e5d373c6b9a97bb6bd843245bc5c711350157",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/horizon_csky_seals.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1c33967b2e050dd6327119e3cdb049a8ac5db2798ee3a47311ac2267734eecf6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/horizon_ecolog_dial.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b8d97eba9f453cfdfb5e3674a83ab32e1d27ff0ba623f5651562b1efa3d129f8",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/horizon_ecolog_seals.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e37b9a0c4f3c6ad6a5b64ce6a2414f84f037817582b47f60e242da8cfc008a8b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/horizon_freedom_dial.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "168aa3ae76c5067c6f1ca481c8183cbdbd55c592e7201d479687c046d3617114",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/horizon_freedom_seals.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "296738dcb69c4e1849df885f802f0eaf89752cd4babf8baeab62872549ddc162",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/horizon_stalker_dial.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "dc2a59e73fabfbda10d4be9c4f912fd3aa701bf0d44ded053ded4b296fa94744",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/horizon_stalker_seals.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "f5fa1140a8c9cd3d52f418fd1e6e81834f40af1ec1a8a18f98023418a32a11f9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_csky_marking.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8a9f241e16c7f356e49afab1f5a25a71da995fc8de0bf5c340ea48a7b1342495",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_csky_rubber.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6b9333a178c03da3717a7255e2826e3057fb6eec5e8ddb634c304b567067f2c9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_ecolog_marking.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3dd6accd9b583ff289ceaa6c547603e0a889754d9a18e68ba42b718b3653200c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_ecolog_rubber.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "348a8974fa78f424ef1aeb764920f53024a30fa985f2f5ac312c6ed862e55b42",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_ecolog_seal.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "31275408e6582a86974221fbc74aefcbe4f2da35229939022a7ea4c8d98823de",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_killer_marking.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1de1131cd96fcb94bed7ec1af219ae13069a8d73ccee033b0605e4a1cb159894",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_killer_rubber.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "e0d238bef1ebe12db7517c68512338544b5e779ad43b0eb8dc4b395244d287b5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_stalker_marking.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "59a067f2b9f8256a5ec3de68b14d264097b036083b34bf3da796a009568c0e8a",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/kontur_stalker_rubber.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "11dc1fd422cc4a395a2385a740c6ae1ea0e0e208d1bf225befa40bc5d46bb8da",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_army_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6b88302a48032e806bc04a87ae221b5d5e08ba88aeb1df1e03e1984b37259c01",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_army_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c8fcb8d6c9dbe7ccf3788b6779d8d31c4f77ad6d6c6ff987fa3816586d290dde",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_army_markings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c9f2f18701b2c4992a3c56e4d3e36f0f6412cd5443e8464eaf3e1f89ede95c57",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_csky_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a6f5eaf5f409f12011580dad5d0c74336353e45f89efd5eab28f85853300ebdb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_csky_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "db92c64f23c34844594792a03ecd2956b28348dddbb642cf90561094a39a9121",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_csky_markings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "77183b6b77dfe758ecc1760335a4848f99cd66d11d94b90ff7f7d55f1a66c6eb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_dolg_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "da19e063b6dbc299fe7e6eaed8d1fdc5f584c1c368d7efda648be97f9bb3b33d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_dolg_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1e9c37b8faa1438bb42c1f96cac454bce87d1b7f7d0a9e969d342e071cfbadcd",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_dolg_markings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "88b5b6f61ad0bf111cfffe29763441c234e3300b9e1dc5020ea5f5b2a29f5305",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_killer_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "2012b48e57661ebacdd8be0ba5ec24d6e04e3f93e7177a97e05425537a209143",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_killer_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1471bb041be2d223efe021bd9184bbe537f8f482fd8a1027d473a5ec195b5cda",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/sapper_killer_markings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ecee32ddcb6e3fa5f8418d9d4002d7c34441cb7edc428fc4a373903817486eff",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/stalker_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0fe2cd5f5274676a5428676dd8a771fe5bfdd49fef7d1a7d6bbf1dba6ec58feb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/stalker_guards.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "9d9fc449219ded0e100d4cbac4314729fe5b48effc5a65ab87a51c1edb9b5ec9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/stalker_markings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "41aa5627be83c636bae91aa1f6fadfed47de0ae2dcd7fc7645983cd8702de5ec",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/termit_army_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "031700ef79c82248bf8bfd325bd3ca40f6b397e9638f5091d2fc06608ab882f6",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/termit_army_heatcloth.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3a2b1390b06fadd4524b3babf0b63ef1ecfcaf9a950b67e9e7a9d708e6383460",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/termit_csky_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "fd85605403e9f5c5496647ec61368d81e2e28b99288cb406802798aa82b0a9a9",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/termit_csky_heatcloth.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c73768c060457f04dc5588a0f652b5295d83757e52d866dabd31b8d660d4cc7c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/termit_ecolog_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "8956e7caac9d9b9827e0b346142ab47d6a1ef46d2c52d57360915ac4fd98eec0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/termit_ecolog_heatcloth.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a38e3d2278d1d4970b96ea922bf0aa67893cdbdf6611da7a7f6d5651ae4228bb",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/termit_stalker_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "fe0fee780db1a90e6ab94eae2d473b7f9f4f88a5ba2028277f0860e40987f294",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/termit_stalker_heatcloth.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "75bade286ee2ed588915aa54af2bb76798cd6a428b768b0f03fbcf26d523305d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_bastion.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "613ded13606c82593ae5c973dc16a0fe220a5180a9806729b35e13c448511de0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_bastion_portraits.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "76e1e2016f29f72efe50f546e1f066d6f03e3241f6157c188661111a3c0d978f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_bastion_upgrades.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "38221e0ee2e0e31896a2de3ff7bdf179426fcc6e8d841ee2627cedf939f2fcbf",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_dozor.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7a38dcd557e9f4c472b8ec00105ae3da41ffe1e0d616faaa29b619a03c167fd4",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_dozor_portraits.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "edef61ef9728aeae002303b1d712f95edf33f5d18248a0f861888d2eb83df29d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_dozor_upgrades.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3016629c751479cf8a02945c514abd2bc5db251b3350bcd8c716bcd650624a3b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_horizon.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "7b0835a56ca7323123212cbb644290f48b8a0767ee49deb7ebff168b9cd64359",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_horizon_portraits.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "019c1e582a6daa108eed71de90706b12f2301f607539735da1e1f51ae3c97742",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_horizon_upgrades.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "aa638e5750b7a21eb31a08e0fe54ea9de0ce949ebbea7e7e62cfb88597db19b5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_jaeger.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "6d0a79d964c2fba656afd259c8885a2b8699b1b7103e7406bc32fbca8f53af37",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_jaeger_portraits.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "59e3770a8c83646cf3eeb3c7bd772810d9364e192b3c06634a54d28cd7b59a5d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_jaeger_upgrades.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "fba0503dbccbc28f039730660a7ea2b9ea451982bcf8c24ce647610bc9a91a8b",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_kontur.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "31a4fefe29f61ea52887f11d3dd068e3e7a69dbc74d93f76d7659dc4699a1164",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_kontur_portraits.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "3b6d350a893355f98a3debcd93f22b2721f1ee10ccad12556f346220b2103e91",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_kontur_upgrades.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "906fd3fd8f7633572696698b3e1e80ba4af25c82ff4f71e5558100d023145348",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_sapper.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "bac30318823eff28c1f04273a82ad7fe475c5eaeee8d30a757b86a274819e816",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_sapper_portraits.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "c556466e15f700efa5d165f1bddfa6ee8b75c0aa9716ece79a82dc7974207c59",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_sapper_upgrades.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ea1df43019ca09cd7628472ba7a4f54d90b46e02e3cacb3499dea703dc4038f5",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_termit.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "00647492fa1c8931e54c234c599137cf77d69b92cdd9d03e3f4b05ecf0639822",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_termit_portraits.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "a32f818a0c6c6e21155986c7ecd47273239cc6f6a4f7bbb2b9f1797ddee99184",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_termit_upgrades.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "ab3570df6e1e8fb03b41cd6b555947726b822f86e99b8f278c0b5bb9aafb9faa",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_zaslon.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "896e506251385a7a401dc769e443435ce7d53c613ea4adb2bb002cab79516429",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_zaslon_portraits.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "992bbe9090d5a34bcc9a0c42ce679d7d5b29bd184b0166d61710e7cea0ea066d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/ui_zaslon_upgrades.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "1ad84010d6b2f5b90bb4e3be36c07bdd061cbe6792db659f45f79ad8a798a0ee",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/zaslon_csky_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "54809d48943b4369150ff03bbeb92c8b0bf5a8ae42e511a9b49c23001bf1bf9d",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/zaslon_csky_seals.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "05b72bc9b4c161cb6ef47e76c629885bc3a31d43e388726fd62399aaed60f311",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/zaslon_ecolog_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "0fe826e2f0fa90c3f6c5aff50d4f585e03ddab8ae5179813b0dc6270ccdf0df2",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/zaslon_ecolog_seals.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "52393d32694e59314a12f5b5218b494cb4d6b5d945e981d01559d0bf44f06b9c",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/zaslon_killer_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "516f99999a2acc245735602d654367078e6d0ef266d3e5929588ef50512e5fa0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/zaslon_killer_seals.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "da1acb579b99cb2f4ff3b2993c5352cb82682e16c492ac745e277a036dd007fe",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/zaslon_stalker_bindings.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "b7837d3598c4a87aa3a1a7c2d48ff3cfaaa5f462e606a14f8bdcbc0536ab5d72",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/flx_zone_gear/zaslon_stalker_seals.dds",
+    "source": "1010- FLX Zone Field Gear",
+    "sha256": "4bb9f032c27221c7f59b6b7526db150571d71e3eb6811a621d05a5ed1c1483d0",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/ui/flx_npc_arsenal_pistols.dds",
+    "source": "1015- FLX NPC Arsenal",
+    "sha256": "733034cf9ea417ae7f2c636f40f9f7f78b6dda57a5efbe587f019b5338767753",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/ui/ui_icon_flx_hx.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "1e3dce410bfefd2f8fb2011447646458d48cf6a7954c702150583af60ee3be0f",
+    "package": "Black Signal - Equipment and World"
+  },
+  {
+    "path": "gamedata/textures/ui/ui_upgrade_flx_hx.dds",
+    "source": "1018- FLX Zone Field Gear - Helmets Expansion",
+    "sha256": "1d48634e0a7b2b762cc50d7831dc5d2d7753bd4fa9b2710912995a83f6bda21a",
+    "package": "Black Signal - Equipment and World"
+  }
+]

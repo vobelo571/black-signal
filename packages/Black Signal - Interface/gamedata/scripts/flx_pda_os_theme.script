@@ -1,0 +1,183 @@
+-- Faction identity and restrained palettes for FIELD OS.
+-- True actor affiliation is used so a disguise does not repaint the device.
+local palettes = {
+    stalker  = {"PERSONAL / FIELD", "survey_grid",             {203,173,107}, {22,22,19}},
+    dolg     = {"DUTY / SECURE", "warning_bars",                {193,104,97},  {25,19,20}},
+    freedom  = {"FREEDOM / OPEN NET", "contour_lines",           {143,173,111}, {18,24,20}},
+    bandit   = {"BANDIT / PRIVATE", "receipt_stamps",            {184,139,94},  {26,21,18}},
+    army     = {"MILITARY / ISSUE", "tactical_crosshair",        {155,163,117}, {22,25,19}},
+    ecolog   = {"SCIENCE / FIELD LAB", "calibration_grid",       {139,185,190}, {19,25,26}},
+    killer   = {"MERC / CONTRACT NET", "signal_trace",           {116,151,189}, {19,22,29}},
+    monolith = {"MONOLITH / RELAY", "radial_pulse",              {176,169,204}, {24,22,30}},
+    clearsky = {"CLEAR SKY / EXPEDITION", "weather_isobars",     {105,180,184}, {17,25,27}},
+    renegade = {"RENEGADE / UNLISTED", "broken_grid",            {171,148,133}, {26,23,22}},
+    greh     = {"SIN / CLOSED CHANNEL", "concentric_marks",      {169,116,135}, {27,18,24}},
+    isg      = {"UNISG / OPERATIONS", "coordinate_lattice",      {132,169,181}, {17,24,29}},
+    zombied  = {"UNKNOWN / RECOVERED", "degraded_scan",           {152,157,126}, {23,25,21}},
+    unknown  = {"FIELD / LOCAL", "terminal_scan",                {166,174,177}, {22,24,25}}
+}
+local aliases = {loner="stalker", loners="stalker", duty="dolg", military="army",
+    ecologist="ecolog", scientists="ecolog", merc="killer", mercenary="killer",
+    mercenaries="killer", csky="clearsky", clear_sky="clearsky", sin="greh",
+    unisg="isg", zombie="zombied"}
+local themes = {}
+for id, row in pairs(palettes) do
+    local accent, background = row[3], row[4]
+    themes[id] = {id=id, identity=row[1], motif=row[2],
+        label_id="st_flx_os_faction_" .. id,
+        short_label_id="st_flx_os_faction_short_" .. id,
+        wallpaper_id="ui_flx_os_wallpaper_" .. id,
+        colors={text={222,226,220},
+            muted={134+math.floor(accent[1]*0.04),138+math.floor(accent[2]*0.04),136+math.floor(accent[3]*0.04)}, accent=accent,
+            background=background,
+            border={math.floor(accent[1]*0.45),math.floor(accent[2]*0.45),math.floor(accent[3]*0.45)},
+            danger={210,122,107}}}
+end
+
+function normalize(community)
+    if type(community) ~= "string" then return "unknown" end
+    local id = community:lower():gsub("^actor_", "")
+    id = aliases[id] or id
+    return themes[id] and id or "unknown"
+end
+
+function actor_faction()
+    if not db or not db.actor then return "unknown" end
+    -- _g.script defines this helper through gameplay_disguise.get_default_comm.
+    -- It returns the actual affiliation without the actor_ prefix.
+    if type(get_actor_true_community) == "function" then
+        local ok, community = pcall(get_actor_true_community)
+        if ok and normalize(community) ~= "unknown" then return normalize(community) end
+    end
+    -- Native character_community() is also used by the shipped actor scripts.
+    return normalize(db.actor:character_community())
+end
+
+local function resolve(community)
+    if type(community) == "table" then community = community.id end
+    return themes[community == nil and actor_faction() or normalize(community)]
+end
+local function copy(value)
+    if type(value) ~= "table" then return value end
+    local result = {}
+    for key, item in pairs(value) do result[key] = copy(item) end
+    return result
+end
+
+function get_theme(community) return copy(resolve(community)) end
+function current() return get_theme() end
+function label(community)
+    local theme = resolve(community)
+    local translated = game.translate_string(theme.label_id)
+    return translated ~= theme.label_id and translated or theme.identity
+end
+function short_label(community)
+    local theme = resolve(community)
+    local translated = game.translate_string(theme.short_label_id)
+    return translated ~= theme.short_label_id and translated or theme.identity
+end
+function color(role, community, alpha)
+    local rgb = resolve(community).colors[role or "text"] or resolve(community).colors.text
+    return GetARGB(alpha or 255, rgb[1], rgb[2], rgb[3])
+end
+
+-- Use only the typed native exports: TextWnd/Lines SetTextColor,
+-- Static SetTextureColor, FrameWindow SetColor, button TextControl.
+function apply_text(widget, role, community)
+    if widget then widget:SetTextColor(color(role or "text", community)) end
+end
+function apply_static(widget, role, community)
+    if widget then widget:SetTextureColor(color(role or "accent", community)) end
+end
+function apply_frame(widget, role, community)
+    if widget then widget:SetColor(color(role or "border", community)) end
+end
+function apply_button(widget, role, community)
+    if widget then widget:TextControl():SetTextColor(color(role or "text", community)) end
+end
+
+function apply_app(owner, bindings, community)
+    local theme = resolve(community)
+    local setters = {text=apply_text, static=apply_static, frame=apply_frame, button=apply_button}
+    for kind, fields in pairs(bindings or {}) do
+        local setter = setters[kind]
+        if setter then
+            for field, role in pairs(fields) do setter(owner[field], role, theme.id) end
+        end
+    end
+    owner.flx_theme_id = theme.id
+    return get_theme(theme.id)
+end
+
+function apply_desktop(owner, community)
+    local theme = resolve(community)
+    apply_app(owner, {
+        text={heading="text", subtitle="muted", status="muted", page_text="muted",
+            location="text", music_status="muted", event_status="danger", faction_label="accent", faction_identity="accent",
+            forecast_surge="muted", forecast_psi="muted"},
+        button={previous="muted", next="muted", btn_music="text", btn_restock="accent"}
+    }, theme.id)
+    for _, icon in ipairs(owner.icons or {}) do apply_static(icon, "accent", theme.id) end
+    for index, description in ipairs(owner.descriptions or {}) do
+        apply_text(description, "muted", theme.id)
+        -- The FX module captures description colors once. Keep its restoration
+        -- snapshot in sync when affiliation changes on an existing desktop.
+        if owner.flx_fx_base and owner.flx_fx_base[index] then
+            owner.flx_fx_base[index].color = color("muted", theme.id)
+        end
+    end
+    for _, button in ipairs(owner.buttons or {}) do apply_button(button, "text", theme.id) end
+    if owner.faction_label then owner.faction_label:SetText(label(theme.id)) end
+    if owner.faction_identity then owner.faction_identity:SetText(label(theme.id)) end
+    if owner.background then
+        owner.background:InitTexture(theme.wallpaper_id)
+        owner.background:SetStretchTexture(true)
+    end
+    -- Native map previews retain their actual texture/colors.
+    return get_theme(theme.id)
+end
+
+local script_app_bindings = {
+    eptRadio={text={playing_text="accent", playlist_text="text", time_text="accent", suffle_text="muted", loop_text="muted"}},
+    eptTaskboard={text={status_text="accent", confirm_dialog_text="text"}},
+    eptContacts={button={auto_chk="muted", show_all="muted"}},
+    eptRelations={button={btn="muted", auto_chk="muted"}},
+    eptEncyclopedia={text={information="text", information2="text"}}
+}
+
+function apply_script_app(section, owner)
+    if owner and script_app_bindings[section] then
+        return apply_app(owner, script_app_bindings[section])
+    end
+end
+
+-- Overlay implementation lives with the shared native-app XML skin generator.
+function update_chrome(menu)
+    return flx_pda_os_chrome.update(menu)
+end
+
+local themed_router
+local warned = {}
+local function install_app_router()
+    local original = pda and pda.set_active_subdialog
+    if not original or original == themed_router then return end
+    themed_router = function(section)
+        local window = original(section)
+        if window and flx_pda_os_feedback then flx_pda_os_feedback.bind(section,window) end
+        if window and script_app_bindings[section] then
+            -- Styling may never prevent the original application from opening.
+            -- Only fields whose native widget types were verified are touched.
+            local ok, err = pcall(apply_script_app, section, window)
+            if not ok and not warned[section] then
+                printf("[FLX Themes] %s: %s", section, tostring(err))
+                warned[section] = true
+            end
+        end
+        return window
+    end
+    pda.set_active_subdialog = themed_router
+end
+
+function on_game_start()
+    RegisterScriptCallback("actor_on_first_update", install_app_router)
+end

@@ -1,0 +1,23 @@
+Проверка после интеграции MECH-003..006
+python -m unittest discover -s tests -p "test_*.py": 51 unittest PASS.
+Дополнительные исполняемые assertions: Lucifer, targeting (20), hit routing,
+rank accuracy PASS. LuaJIT loadstring: 8 поставляемых scripts PASS.
+Активный профиль G.A.M.M.A: все scripts общего мода побеждают; перекрытий
+в overwrite нет. 1019/1020 отключены, 1021 включён на высшем приоритете.
+Независимый review ADB: блокирующих ошибок не выявлено; изменение баланса
+Resolve и оставшийся порог .65 описаны и покрыты граничными тестами.
+Тесты используют модели API, а не запущенный движок. Игровая QA не выполнена.
+
+После MECH-007/008 (дополнительный аудит):
+65 unittest PASS + прежние дополнительные assertions PASS.
+LuaJIT compile: 11 scripts PASS. Все 11 побеждают в активном G.A.M.M.A,
+перекрытий в overwrite нет. EXE/профиль/настройки MCM не изменены.
+FDDA regression suite: 10 проверок PASS; до исправления четыре сценария
+падали (FIFO, исчезнувший предмет, отменённый eat, пропуск replacement).
+Seraphim regression suite: 4 PASS; на прежнем ADB три регрессии воспроизведены.
+Игровая QA остаётся невыполненной.
+
+После MECH-009: 76 unittest PASS + прежние дополнительные assertions.
+12 scripts LuaJIT compile PASS; все побеждают в активном профиле, overwrite
+конфликтов нет. Тест быстрого путешествия охватывает исходные true/false,
+вложенность и восстановление настройки при Lua-ошибке пропуска времени.

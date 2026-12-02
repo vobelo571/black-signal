@@ -1,0 +1,7 @@
+2026-11-21: MECH-010/011 и UI-001/002
+91 mechanics + 8 SOTA + 6 framework = 105 unittest PASS.
+72 Lua script compilations PASS. Effective winners verified, overwrite absent.
+Active profile unchanged; all new files loaded from already enabled mods.
+Independent MECH-010 review found no blocking defect.
+Before/after regressions confirmed in FDDA and SOTA suites.
+No in-game QA. Backups and exact hashes: D:/GAMMA/_work/mechanics-audit-20261121-013901.

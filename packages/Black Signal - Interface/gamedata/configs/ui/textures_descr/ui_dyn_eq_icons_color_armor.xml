@@ -1,0 +1,10 @@
+	<!--Custom HUD Indicator-->
+<w>
+	<file name="ui\Equipment_icons">
+		<texture id="ui_dyn_eq_novice"			x="0"	y="495"	width="286"	height="55" />
+    	<texture id="ui_dyn_eq_light"			x="0"	y="550"	width="237"	height="55" />
+		<texture id="ui_dyn_eq_medium"			x="0"	y="605"	width="287"	height="55" />
+		<texture id="ui_dyn_eq_heavy"			x="0"	y="660"	width="254"	height="55" />
+		<texture id="ui_dyn_eq_exo"				x="0"	y="715"	width="154"	height="55" />
+    </file>
+</w>

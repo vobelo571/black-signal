@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<w>
+  <file name="ui\flx_os\factions\stalker">
+    <texture id="ui_flx_os_wallpaper_stalker" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\dolg">
+    <texture id="ui_flx_os_wallpaper_dolg" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\freedom">
+    <texture id="ui_flx_os_wallpaper_freedom" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\bandit">
+    <texture id="ui_flx_os_wallpaper_bandit" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\army">
+    <texture id="ui_flx_os_wallpaper_army" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\ecolog">
+    <texture id="ui_flx_os_wallpaper_ecolog" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\killer">
+    <texture id="ui_flx_os_wallpaper_killer" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\monolith">
+    <texture id="ui_flx_os_wallpaper_monolith" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\clearsky">
+    <texture id="ui_flx_os_wallpaper_clearsky" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\renegade">
+    <texture id="ui_flx_os_wallpaper_renegade" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\greh">
+    <texture id="ui_flx_os_wallpaper_greh" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\isg">
+    <texture id="ui_flx_os_wallpaper_isg" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\zombied">
+    <texture id="ui_flx_os_wallpaper_zombied" x="0" y="0" width="512" height="512" />
+  </file>
+  <file name="ui\flx_os\factions\unknown">
+    <texture id="ui_flx_os_wallpaper_unknown" x="0" y="0" width="512" height="512" />
+  </file>
+</w>

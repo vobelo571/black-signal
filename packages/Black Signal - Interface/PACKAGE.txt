@@ -1,0 +1,14 @@
+Black Signal - Interface
+
+Consolidated from:
+1024- Kos GRIP v1.6 - FLX Selection
+1022- HD Inventory Icons Framework - FLX Integration
+1023- SOTA UI - FLX Integration
+1017- FLX PDA OS
+1007- FLX Delete All Saves
+
+Runtime files are byte-identical to the previous effective G.A.M.M.A profile.
+Only winning files are shipped. Disabled features remain archived.
+Internal script names and save keys are unchanged.
+Original documentation and attribution: documentation/
+Full source archive: D:\GAMMA\_work\black-signal-consolidation-20261121-021318\original-mods

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<w>
+  <accent_line x="42" y="49" width="716" height="1" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </accent_line>
+  <identity_mark x="442" y="20" width="3" height="22" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </identity_mark>
+  <identity x="450" y="20" width="140" height="26">
+    <text font="letterica16" align="r" vert_align="c" r="214" g="214" b="214" />
+  </identity>
+  <clock_tile x="708" y="18" width="72" height="29" stretch="1">
+    <texture>ui_flx_app_card</texture>
+  </clock_tile>
+  <clock_separator x="704" y="22" width="1" height="20" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </clock_separator>
+  <clock x="711" y="18" width="66" height="29">
+    <text font="graffiti22" align="c" vert_align="c" r="220" g="224" b="220" />
+  </clock>
+  <battery_top x="610" y="24" width="86" height="1" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_top>
+  <battery_bottom x="610" y="40" width="86" height="1" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_bottom>
+  <battery_left x="610" y="24" width="1" height="17" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_left>
+  <battery_right x="695" y="24" width="1" height="17" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_right>
+  <battery_cap x="698" y="29" width="3" height="7" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_cap>
+  <battery_segment_1 x="614" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_1>
+  <battery_segment_2 x="622" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_2>
+  <battery_segment_3 x="630" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_3>
+  <battery_segment_4 x="638" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_4>
+  <battery_segment_5 x="646" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_5>
+  <battery_segment_6 x="654" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_6>
+  <battery_segment_7 x="662" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_7>
+  <battery_segment_8 x="670" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_8>
+  <battery_segment_9 x="678" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_9>
+  <battery_segment_10 x="686" y="28" width="6" height="9" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </battery_segment_10>
+</w>

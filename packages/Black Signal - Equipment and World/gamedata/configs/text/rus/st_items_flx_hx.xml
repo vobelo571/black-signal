@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+  <string id="st_flx_hx_sledopyt_name">
+    <text>Шлем «Следопыт»</text>
+  </string>
+  <string id="st_flx_hx_sledopyt_descr">
+    <text>Лёгкий полевой шлем с мягким подвесом и защитными очками. Его берут в долгие переходы ради небольшого веса и защиты от мелких осколков. Противогаза в комплекте нет.</text>
+  </string>
+  <string id="st_flx_hx_gorn_name">
+    <text>Шлем «Горн»</text>
+  </string>
+  <string id="st_flx_hx_gorn_descr">
+    <text>Промышленный защитный комплект, приспособленный для работы возле термических аномалий. Плотный капюшон с широким защитным стеклом закрывает голову и шею. В перестрелке на такую защиту лучше не рассчитывать.</text>
+  </string>
+  <string id="st_flx_hx_peleng_name">
+    <text>Шлем «Пеленг»</text>
+  </string>
+  <string id="st_flx_hx_peleng_descr">
+    <text>Полевой шлем с экранирующей подкладкой и полнолицевой маской. Тяжёлый комплект для участков со слабым пси-фоном. Специальный пси-шлем он не заменяет; возле мощных источников на него рассчитывать нельзя.</text>
+  </string>
+  <string id="st_flx_hx_ssh68_name">
+    <text>Стальной шлем СШ-68</text>
+  </string>
+  <string id="st_flx_hx_ssh68_descr">
+    <text>Армейская стальная каска со складов. Потёртая краска и заменённый ремень выдают не первого хозяина. Недорогая защита от ударов и мелких осколков; лицо остаётся открытым.</text>
+  </string>
+  <string id="st_flx_hx_zsh12m_name">
+    <text>Шлем ЗШ-1-2М</text>
+  </string>
+  <string id="st_flx_hx_zsh12m_descr">
+    <text>Штурмовой шлем с крупным забралом и защитой затылка. В Зону этот экземпляр попал уже потёртым, с заменённой обивкой. Тяжёлый, зато прикрывает голову и лицо; дыхательной маски в комплекте нет.</text>
+  </string>
+  <string id="st_flx_hx_pasgt_name">
+    <text>Шлем PASGT</text>
+  </string>
+  <string id="st_flx_hx_pasgt_descr">
+    <text>Старый армейский шлем из арамидного композита. В Зоне его носят с простым ремнём, часто без штатного чехла. Прикрывает голову от мелких осколков, но лицо и дыхание остаются без защиты.</text>
+  </string>
+  <string id="st_flx_hx_altyn_name">
+    <text>Шлем «Алтын»</text>
+  </string>
+  <string id="st_flx_hx_altyn_descr">
+    <text>Тяжёлый титановый штурмовой шлем с бронезабралом. Потёртый купол и заменённая обивка выдают долгую службу ещё до Зоны. Рассчитан на тесные коридоры и короткие перестрелки; противогаза в комплекте нет.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_sledopyt_name">
+    <text>Подгонка подвеса</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_sledopyt_descr">
+    <text>Облегчённый подбородочный ремень и подогнанный подвес немного уменьшают массу и нагрузку при длительной носке.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_sledopyt_name">
+    <text>Плотный подшлемник</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_sledopyt_descr">
+    <text>Плотный подшлемник немного улучшает защиту от жара и ударов когтями, но добавляет вес. Лицо остаётся открытым.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_gorn_name">
+    <text>Подгонка подвеса</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_gorn_descr">
+    <text>Облегчённый подбородочный ремень и подогнанный подвес немного уменьшают массу и нагрузку при длительной носке.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_gorn_name">
+    <text>Теплоотражающий вкладыш</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_gorn_descr">
+    <text>Дополнительный теплоотражающий слой усиливает защиту от жара. Занимает место, отведённое для усиленного фильтра.</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_gorn_name">
+    <text>Усиленный фильтр</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_gorn_descr">
+    <text>Более плотный фильтр улучшает химическую и радиационную защиту. Устанавливается вместо дополнительного теплового вкладыша.</text>
+  </string>
+  <string id="st_up_firste_flx_hx_gorn_name">
+    <text>Жаростойкие швы</text>
+  </string>
+  <string id="st_up_firste_flx_hx_gorn_descr">
+    <text>Жаростойкая отделка швов уменьшает тепловой износ и немного улучшает защиту от жара.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_peleng_name">
+    <text>Подгонка подвеса</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_peleng_descr">
+    <text>Облегчённый подбородочный ремень и подогнанный подвес немного уменьшают массу и нагрузку при длительной носке.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_peleng_name">
+    <text>Дополнительный экран</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_peleng_descr">
+    <text>Усиленный экранирующий слой улучшает обычную пси-защиту ценой веса. Несовместим с усиленным фильтром; специальный пси-шлем не заменяет.</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_peleng_name">
+    <text>Усиленный фильтр</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_peleng_descr">
+    <text>Более плотный фильтр улучшает химическую и радиационную защиту. Его объём не оставляет места для дополнительного экрана.</text>
+  </string>
+  <string id="st_up_firste_flx_hx_peleng_name">
+    <text>Подгонка экранных стыков</text>
+  </string>
+  <string id="st_up_firste_flx_hx_peleng_descr">
+    <text>Подогнанные стыки экрана немного улучшают обычную пси-защиту. Не защищает от сюжетных пси-барьеров.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_ssh68_name">
+    <text>Подгонка подвеса</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_ssh68_descr">
+    <text>Облегчённый подбородочный ремень и подогнанный подвес немного уменьшают массу и нагрузку при длительной носке.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_ssh68_name">
+    <text>Усиление креплений</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_ssh68_descr">
+    <text>Усиленные крепления и новая обивка уменьшают износ от попаданий. Класс защиты оболочки не меняется.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_zsh12m_name">
+    <text>Подгонка подвеса</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_zsh12m_descr">
+    <text>Облегчённый подбородочный ремень и подогнанный подвес немного уменьшают массу и нагрузку при длительной носке.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_zsh12m_name">
+    <text>Усиление креплений</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_zsh12m_descr">
+    <text>Усиленные крепления и новая обивка уменьшают износ от попаданий. Класс защиты оболочки не меняется.</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_zsh12m_name">
+    <text>Амортизирующий подбой</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_zsh12m_descr">
+    <text>Более толстый подбой смягчает часть удара и немного улучшает взрывозащиту. Тяжелее обычного; вместо усиленных креплений.</text>
+  </string>
+  <string id="st_up_firste_flx_hx_zsh12m_name">
+    <text>Облегчённый подвес</text>
+  </string>
+  <string id="st_up_firste_flx_hx_zsh12m_descr">
+    <text>Облегчённый подвес немного уменьшает массу и нагрузку, сохраняя штатную оболочку и прозрачное забрало.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_pasgt_name">
+    <text>Подгонка подвеса</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_pasgt_descr">
+    <text>Облегчённый подбородочный ремень и подогнанный подвес немного уменьшают массу и нагрузку при длительной носке.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_pasgt_name">
+    <text>Усиление креплений</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_pasgt_descr">
+    <text>Усиленные крепления и новая обивка уменьшают износ от попаданий. Класс защиты оболочки не меняется.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_altyn_name">
+    <text>Подгонка подвеса</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_altyn_descr">
+    <text>Облегчённый подбородочный ремень и подогнанный подвес немного уменьшают массу и нагрузку при длительной носке.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_altyn_name">
+    <text>Усиление креплений</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_altyn_descr">
+    <text>Усиленные крепления и новая обивка уменьшают износ от попаданий. Класс защиты оболочки не меняется.</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_altyn_name">
+    <text>Амортизирующий подбой</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_altyn_descr">
+    <text>Толстый подбой смягчает часть удара и немного улучшает взрывозащиту ценой веса. Устанавливается вместо усиленных креплений.</text>
+  </string>
+  <string id="st_up_firste_flx_hx_altyn_name">
+    <text>Облегчённая внутренняя оснастка</text>
+  </string>
+  <string id="st_up_firste_flx_hx_altyn_descr">
+    <text>Более лёгкая внутренняя оснастка уменьшает массу, не меняя титановую оболочку и бронезабрало.</text>
+  </string>
+</string_table>

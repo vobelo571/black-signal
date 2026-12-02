@@ -1,0 +1,63 @@
+MECH-004 — Вторичный физический урон внутри включённой Воронки
+2026-11-20
+
+Файл: gamedata/scripts/flx_vortex_collision_guard.script
+Проверка: python tests/test_vortex.py (lupa.luajit21).
+
+Область действия
+Guard блокирует только strike с источником, равным самому игроку, и нулевым
+импульсом. Дополнительно одновременно необходимы:
+1. Движок недавно передал контакт ЭТОГО игрока с ЭТОЙ включённой аномалией
+   в CCustomZone_BeforeActivateCallback, и конечный результат всех обработчиков
+   разрешил контакт.
+2. Класс аномалии — одна из четырёх регистраций CMincer: zone_mincer,
+   zone_galantine, zone_mincer_s, zone_galant_s. Трамплин ZS_MBALD не включён.
+3. Возраст подтверждения не более 300 мс, объект существует с прежним именем,
+   и текущая позиция игрока действительно внутри формы zone:inside().
+
+Стандартный strike самой Воронки имеет источником аномалию и проходит без
+изменений. Урон от NPC, мутантов, взрывов и ударов с ненулевым импульсом также
+сохраняется. Одна близость к аномалии защиты не даёт. Выход за форму отключает
+защиту сразу; отсутствие новых контактов снимает её максимум через 300 мс.
+Состояние не сохраняется и очищается при загрузке/уничтожении актёра.
+
+Интеграция с Actor Damage Balancer
+grok_actor_damage_balancer.actor_on_before_hit должен вызывать
+flx_vortex_collision_guard.should_block_hit(shit,bone_id) ДО прямого изменения
+HP/BHS и при true прекращать обработку/обнулять hit. Собственный callback guard
+обнуляет power и flags.ret_value, но сам по себе не гарантирует порядок перед ADB.
+Настройка интеграции выполняется общим модом в переопределении ADB.
+
+Подтверждённые API и источники
+Локальные исходники: D:\GAMMA\_work\SeamlessZone\engine\src\
+- xrGame/CustomZone.cpp, shedule_Update: callback вызывается только в IsEnabled()
+  и для объектов реального m_ObjectInfoMap; bool результата управляет zone_ignore.
+- xrGame/script_game_object.cpp, inside: проверка формы CSpaceRestrictor.
+- xrGame/GraviZone.cpp, AffectThrow: штатный hit создаётся от ID зоны.
+- xrPhysics/PHSimpleCharacter.cpp, DamageInitiator: static collision от актёра.
+- xrGame/Actor.cpp, блок gcontact_HealthLost: физический hit имеет impulse=0.
+- xrServerEntities/object_factory_register.cpp: четыре класса CMincer.
+В активном профиле G.A.M.M.A побеждающий zones/zone_mine_gravitational.ltx
+принадлежит G.A.M.M.A. Actor Damage Balancer: strong=ZS_MINCE,
+average=ZS_GALAN, weak=ZS_MBALD; zone_gravi_zone наследует average.
+
+Ограничения, сознательно сохранённые
+Lua API не экспортирует ZoneState/IsEnabled и точный признак static collision.
+active_zone_contact() предназначен для CScriptZone и здесь НЕ используется.
+Guard подтверждает включённую принимающую игрока зону, не только фазу blowout:
+idle/awaking/accumulate не различаются. Отключение зоны после последнего callback
+может оставить окно до 300 мс; медленный schedule, отсутствие callback или
+позиция ступней вне формы могут дать пропуск защиты (fail open).
+Скриптовый self-authored strike с нулевым импульсом внутри такой зоны технически
+неотличим от физического столкновения и тоже будет подавлен. Для абсолютного
+различения источника и точной фазы нужен отдельный движковый callback/флаг.
+Штатные zone-authored hits, включая strike с нулевым импульсом, не подавляются.
+
+Игровые проверки
+- Воронка рядом со стеной/потолком: повреждение от геометрии должно исчезнуть,
+  штатный удар Воронки и его эффекты должны сохраниться.
+- Та же позиция вне формы, выключенная зона и обычное падение вдали: урон есть.
+- Проверить слабый трамплин, электру, жарку, NPC/мутанта и гранату внутри Воронки:
+  их урон сохраняется.
+- После выхода, загрузки и смены уровня не должно быть остаточной защиты.
+- Зафиксировать порядок и типы hits в игре: mocks не заменяют движковый тест.

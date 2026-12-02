@@ -1,0 +1,44 @@
+[
+  {
+    "script": "a_faction_prices",
+    "reason": "Remove absent faction_stocks import and unused callback reads; keep existing cost formula and multiplier reset.",
+    "before_sha256": "148d1cb2de61fc8177e0a280e6a5cbce528ed67c90f6e3e8588d36addb0482e5",
+    "after_sha256": "2833f4e413458aa7794b185e217454c6c753c9d99664b8d82e82ac0c6d63d36c"
+  },
+  {
+    "script": "mags_patches",
+    "reason": "Only load optional integration when its parent module exists in the game VFS; original enabled branch preserved.",
+    "before_sha256": "aa1006430bbf45dd4ac92cbd2979dcf222b11245c42f22740eb1686636829400",
+    "after_sha256": "a3d3a61418eea61e9afb399bc46d985304addf844fd7d25d743597e00cbffbed"
+  },
+  {
+    "script": "zz_ui_inventory_better_stats_bars",
+    "reason": "Only load optional integration when its parent module exists in the game VFS; original enabled branch preserved.",
+    "before_sha256": "998ccb49a8015cfec0b423dd310806b0b0e07daa0179a62167955f5aeb6b0811",
+    "after_sha256": "babe2381707bed200a22bffb508857ebcb94a89b530566a9bae38c2eccdab37c"
+  },
+  {
+    "script": "zzz_mspizza_godis_zoomcalc",
+    "reason": "Replace C-style comment with Lua block comment; initialize normalization for first 2D aim too; reject invalid/zero magnification. Retain callbacks and zoom formulas.",
+    "before_sha256": "6ddb41a326b4545d33f4a935c3bab628e452f499317f27a9c95feff804dd9c49",
+    "after_sha256": "05c2ee6049e197c7c015e9c08da3667a71f905b4fe5ee6fabd4ac9a122066a82"
+  },
+  {
+    "script": "ironman_manager",
+    "reason": "Read-only adapter for legacy engine Discord lookup; no callbacks, timer, state writes or achievement changes.",
+    "before_sha256": null,
+    "after_sha256": "bbc15e7b1f947267afd44d98c933a2e7a8b79cc1956cec5764d76d359ff7159b"
+  },
+  {
+    "script": "grok_loot_claim",
+    "reason": "Scope ray result/corpse/claimant game_object references to the input call; guard absent killers; log numeric death identities without retaining objects. Native crash cause remains unconfirmed.",
+    "before_sha256": "f4885932e9f513e8079e4839d917ed7900acade05af68c4530106e686be77cff",
+    "after_sha256": "0683ea8da7d5ee79be4409adbc88bd39a7c6ee6b141a4407958e806f91fa3e07"
+  },
+  {
+    "script": "axr_main",
+    "reason": "Temporary narrow trace around death callbacks, with source location and registration index. Preserve ordering, keys, arguments, normal errors and non-death callbacks. No debug launch flag or save writes.",
+    "before_sha256": "f10a322d083a88c8a3c17e8289af98f512a77ac672b282bde3dd1548efe75753",
+    "after_sha256": "f422facf3c49c188358b2da6da3375af7aad433cb1837bda3104e685d9c9ae24"
+  }
+]

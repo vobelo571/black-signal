@@ -1,0 +1,48 @@
+{
+  "version": "1.3.1",
+  "result": "PASS",
+  "game_launched": false,
+  "bom_failure_reproduced": true,
+  "checks": [
+    {
+      "runtime": "Lua 5.1",
+      "file": "flx_npc_arsenal.script",
+      "raw_bytes_compiled": true
+    },
+    {
+      "runtime": "Lua 5.1",
+      "file": "flx_npc_arsenal_config.script",
+      "raw_bytes_compiled": true
+    },
+    {
+      "runtime": "Lua 5.1",
+      "file": "xrs_rnd_npc_loadout.script",
+      "raw_bytes_compiled": true
+    },
+    {
+      "runtime": "Lua 5.1",
+      "file": "zzz_flx_npc_arsenal_migration.script",
+      "raw_bytes_compiled": true
+    },
+    {
+      "runtime": "LuaJIT 2.1.1774896198",
+      "file": "flx_npc_arsenal.script",
+      "raw_bytes_compiled": true
+    },
+    {
+      "runtime": "LuaJIT 2.1.1774896198",
+      "file": "flx_npc_arsenal_config.script",
+      "raw_bytes_compiled": true
+    },
+    {
+      "runtime": "LuaJIT 2.1.1774896198",
+      "file": "xrs_rnd_npc_loadout.script",
+      "raw_bytes_compiled": true
+    },
+    {
+      "runtime": "LuaJIT 2.1.1774896198",
+      "file": "zzz_flx_npc_arsenal_migration.script",
+      "raw_bytes_compiled": true
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+﻿section,spawn_section,pool,minimum_rank,quality,basis
+pri_a17_gauss_rifle,wpn_gauss,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_9a91,wpn_9a91,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_abakan,wpn_abakan,extra,5,3,additional section absent from the requested obtainable list
+wpn_abakan_n,wpn_abakan_n,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ace21,wpn_ace21,extra,5,3,additional section absent from the requested obtainable list
+wpn_ace52,wpn_ace52,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_adar2_15,wpn_adar2_15,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_aek,wpn_aek,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak,wpn_ak,extra,3,3,additional section absent from the requested obtainable list
+wpn_ak101,wpn_ak101,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak101_camo,wpn_ak101_camo,extra,3,3,additional section absent from the requested obtainable list
+wpn_ak102,wpn_ak102,extra,3,3,additional section absent from the requested obtainable list
+wpn_ak103,wpn_ak103,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak103_camo,wpn_ak103_camo,extra,3,3,additional section absent from the requested obtainable list
+wpn_ak104,wpn_ak104,extra,3,3,additional section absent from the requested obtainable list
+wpn_ak104_alfa,wpn_ak104_alfa,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak105,wpn_ak105,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak105_shakal,wpn_ak105_shakal,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak105_sp,wpn_ak105_sp,extra,5,3,additional section absent from the requested obtainable list
+wpn_ak105_swamp,wpn_ak105_swamp,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak12,wpn_ak12,extra,5,3,additional section absent from the requested obtainable list
+wpn_ak12_custom,wpn_ak12_custom,extra,6,3,additional section absent from the requested obtainable list
+wpn_ak12_custom_mono_kit,wpn_ak12_custom_mono_kit,extra,7,4,additional section absent from the requested obtainable list
+wpn_ak12_m1,wpn_ak12_m1,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak5c_bas,wpn_ak5c_bas,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak5c_bas_5c_tik,wpn_ak5c_bas_5c_tik,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak5c_isg,wpn_ak5c_isg,extra,7,4,additional section absent from the requested obtainable list
+wpn_ak74,wpn_ak74,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak74_isg,wpn_ak74_isg,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_ak74_n,wpn_ak74_n,extra,3,3,additional section absent from the requested obtainable list
+wpn_ak74_pmc,wpn_ak74_pmc,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak74m,wpn_ak74m,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak74m_beard,wpn_ak74m_beard,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ak74m_camo,wpn_ak74m_camo,extra,3,3,additional section absent from the requested obtainable list
+wpn_ak74m_n,wpn_ak74m_n,extra,3,3,additional section absent from the requested obtainable list
+wpn_ak74u,wpn_ak74u,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_ak74u_isg,wpn_ak74u_isg,extra,7,4,additional section absent from the requested obtainable list
+wpn_ak74u_m1_isg,wpn_ak74u_m1_isg,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_ak74u_n1,wpn_ak74u_n1,extra,3,2,additional section absent from the requested obtainable list
+wpn_ak74u_tac,wpn_ak74u_tac,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_akm,wpn_akm,extra,3,3,additional section absent from the requested obtainable list
+wpn_akm_alfa,wpn_akm_alfa,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_akm_bas,wpn_akm_bas,extra,3,3,additional section absent from the requested obtainable list
+wpn_akm_isg,wpn_akm_isg,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_akms,wpn_akms,extra,3,3,additional section absent from the requested obtainable list
+wpn_akms_alt,wpn_akms_alt,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_akms_bas,wpn_akms_bas,extra,3,3,additional section absent from the requested obtainable list
+wpn_aks,wpn_aks,extra,3,3,additional section absent from the requested obtainable list
+wpn_aks74_new,wpn_aks74_new,extra,3,3,additional section absent from the requested obtainable list
+wpn_am17,wpn_am17,extra,5,3,additional section absent from the requested obtainable list
+wpn_amb17,wpn_amb17,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_aps,wpn_aps,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_aps_bas,wpn_aps_bas,extra,1,1,additional section absent from the requested obtainable list
+wpn_aps_bas_apsabigo,wpn_aps_bas_apsabigo,extra,2,2,additional section absent from the requested obtainable list
+wpn_ar15_freedom,wpn_ar15_freedom,extra,7,4,additional section absent from the requested obtainable list
+wpn_ash12,wpn_ash12,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_ash12_sup,wpn_ash12_sup,standard,7,3,GAMMA 0.9.5 obtainable weapon list
+wpn_aug,wpn_aug,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_aug_a1_bas,wpn_aug_a1_bas,extra,3,3,additional section absent from the requested obtainable list
+wpn_aug_a1_custom_bas,wpn_aug_a1_custom_bas,extra,5,3,additional section absent from the requested obtainable list
+wpn_aug_a3,wpn_aug_a3,extra,5,3,additional section absent from the requested obtainable list
+wpn_aug_a3_bas,wpn_aug_a3_bas,extra,5,3,additional section absent from the requested obtainable list
+wpn_aug_a3_custom_bas,wpn_aug_a3_custom_bas,extra,6,3,additional section absent from the requested obtainable list
+wpn_aug_freedom,wpn_aug_freedom,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_aug_freedom_infiltrator_tactical_kit,wpn_aug_freedom_infiltrator_tactical_kit,extra,3,2,additional section absent from the requested obtainable list
+wpn_aug_freedom_spectre_tactical_kit,wpn_aug_freedom_spectre_tactical_kit,extra,3,2,additional section absent from the requested obtainable list
+wpn_aug_merc,wpn_aug_merc,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_aug_modern,wpn_aug_modern,extra,5,3,additional section absent from the requested obtainable list
+wpn_benelli_m1014,wpn_benelli_m1014,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_beretta,wpn_beretta,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_beretta_camo,wpn_beretta_camo,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_beretta_m9_upgr_kit,wpn_beretta_m9_upgr_kit,extra,2,2,additional section absent from the requested obtainable list
+wpn_bizon,wpn_bizon,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_bm16,wpn_bm16,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_bm16_full,wpn_bm16_full,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_bm16_full_alt_23,wpn_bm16_full_alt_23,extra,4,2,additional section absent from the requested obtainable list
+wpn_brn180,wpn_brn180,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_colt1911,wpn_colt1911,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_colt1911_anarchy,wpn_colt1911_anarchy,extra,7,4,additional section absent from the requested obtainable list
+wpn_colt1911_camo,wpn_colt1911_camo,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_colt1911_custom,wpn_colt1911_custom,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_colt1911_duty,wpn_colt1911_duty,extra,2,2,additional section absent from the requested obtainable list
+wpn_colt1911_n,wpn_colt1911_n,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_cz52,wpn_cz52,excluded,1,1,user exclusion
+wpn_cz75,wpn_cz75,excluded,2,2,user exclusion
+wpn_cz75_auto,wpn_cz75_auto,excluded,2,2,user exclusion
+wpn_desert_eagle,wpn_desert_eagle,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_desert_eagle_nimble,wpn_desert_eagle_nimble,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_dtmdr,wpn_dtmdr,extra,5,3,additional section absent from the requested obtainable list
+wpn_dtmdr_black,wpn_dtmdr_black,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_dtmdr_black_sup,wpn_dtmdr_black_sup,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_dtmdr_sup,wpn_dtmdr_sup,extra,6,3,additional section absent from the requested obtainable list
+wpn_dvl10,wpn_dvl10,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_dvl10_m1,wpn_dvl10_m1,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_eft_mts_255,wpn_eft_mts_255,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_eft_rsh12,wpn_eft_rsh12,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_fal,wpn_fal,extra,3,3,additional section absent from the requested obtainable list
+wpn_fal_aus,wpn_fal_aus,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_fal_aus_kit_aus_tri,wpn_fal_aus_kit_aus_tri,extra,3,3,additional section absent from the requested obtainable list
+wpn_fal_aus_kit_fal_leup,wpn_fal_aus_kit_fal_leup,extra,3,3,additional section absent from the requested obtainable list
+wpn_fal_aus_kit_sa5x_spec,wpn_fal_aus_kit_sa5x_spec,extra,3,3,additional section absent from the requested obtainable list
+wpn_fal_sa58_osw,wpn_fal_sa58_osw,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_famas3,wpn_famas3,extra,5,3,additional section absent from the requested obtainable list
+wpn_fn2000,wpn_fn2000,extra,5,3,additional section absent from the requested obtainable list
+wpn_fn2000_camo,wpn_fn2000_camo,extra,5,3,additional section absent from the requested obtainable list
+wpn_fn2000_custom,wpn_fn2000_custom,extra,6,3,additional section absent from the requested obtainable list
+wpn_fn2000_nimble,wpn_fn2000_nimble,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_fn57,wpn_fn57,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_fnc,wpn_fnc,extra,3,3,additional section absent from the requested obtainable list
+wpn_fnp45,wpn_fnp45,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_fnx45,wpn_fnx45,extra,2,2,additional section absent from the requested obtainable list
+wpn_fnx45_custom,wpn_fnx45_custom,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_fort,wpn_fort,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_fort17,wpn_fort17,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_fort500,wpn_fort500,extra,2,2,additional section absent from the requested obtainable list
+wpn_fort_snag,wpn_fort_snag,extra,1,1,additional section absent from the requested obtainable list
+wpn_g3,wpn_g3,extra,3,3,additional section absent from the requested obtainable list
+wpn_g36,wpn_g36,extra,3,3,additional section absent from the requested obtainable list
+wpn_g36_camo,wpn_g36_camo,extra,3,3,additional section absent from the requested obtainable list
+wpn_g36k_rwap,wpn_g36k_rwap,extra,3,3,additional section absent from the requested obtainable list
+wpn_g36ka4_rwap,wpn_g36ka4_rwap,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_g36nimble_rwap,wpn_g36nimble_rwap,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_g36v_rwap,wpn_g36v_rwap,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_g36v_rwap_cut_kit,wpn_g36v_rwap_cut_kit,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_g3sg1,wpn_g3sg1,extra,5,3,additional section absent from the requested obtainable list
+wpn_g43,wpn_g43,extra,1,1,additional section absent from the requested obtainable list
+wpn_gauss,wpn_gauss,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_glock,wpn_glock,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_glock17,wpn_glock17,extra,2,2,additional section absent from the requested obtainable list
+wpn_glock17_m1,wpn_glock17_m1,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_glock_custom,wpn_glock_custom,extra,2,2,additional section absent from the requested obtainable list
+wpn_glock_modern,wpn_glock_modern,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_grot,wpn_grot,extra,5,3,additional section absent from the requested obtainable list
+wpn_grot_short,wpn_grot_short,extra,5,3,additional section absent from the requested obtainable list
+wpn_grot_short_tan,wpn_grot_short_tan,extra,5,3,additional section absent from the requested obtainable list
+wpn_grot_tan,wpn_grot_tan,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_groza,wpn_groza,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_groza_nimble,wpn_groza_nimble,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_gsh18,wpn_gsh18,extra,2,2,additional section absent from the requested obtainable list
+wpn_gsh18_custom,wpn_gsh18_custom,extra,2,2,additional section absent from the requested obtainable list
+wpn_hk21,wpn_hk21,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_hk416,wpn_hk416,extra,5,3,additional section absent from the requested obtainable list
+wpn_hk417,wpn_hk417,extra,5,3,additional section absent from the requested obtainable list
+wpn_howa20,wpn_howa20,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_hpsa,wpn_hpsa,extra,2,2,additional section absent from the requested obtainable list
+wpn_hpsa_226sig_kit,wpn_hpsa_226sig_kit,extra,2,2,additional section absent from the requested obtainable list
+wpn_ithacam37,wpn_ithacam37,extra,2,2,additional section absent from the requested obtainable list
+wpn_ithacam37_mag,wpn_ithacam37_mag,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_ithacam37_sawnoff,wpn_ithacam37_sawnoff,extra,1,1,additional section absent from the requested obtainable list
+wpn_ithacam37_stakeout,wpn_ithacam37_stakeout,extra,1,1,additional section absent from the requested obtainable list
+wpn_ithacam37_stakeout_20x70,wpn_ithacam37_stakeout_20x70,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_ithacam37_trench,wpn_ithacam37_trench,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_k98,wpn_k98,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_k98_mauser_kit,wpn_k98_mauser_kit,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_k98_mod,wpn_k98_mod,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_k98_mod_silen98,wpn_k98_mod_silen98,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_kiparis,wpn_kiparis,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_kiparis_ots2_upgr_kit,wpn_kiparis_ots2_upgr_kit,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_korth,wpn_korth,extra,5,3,additional section absent from the requested obtainable list
+wpn_korth_custom,wpn_korth_custom,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_kriss_vector,wpn_kriss_vector,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_ks23,wpn_ks23,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ks23_23_up,wpn_ks23_23_up,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ks23_kaban,wpn_ks23_kaban,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ks23_kaban_kab_up,wpn_ks23_kaban_kab_up,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ks23_vorkuta,wpn_ks23_vorkuta,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_ksg23,wpn_ksg23,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_l85,wpn_l85,extra,3,3,additional section absent from the requested obtainable list
+wpn_l85_m1,wpn_l85_m1,extra,3,2,additional section absent from the requested obtainable list
+wpn_l85_m2,wpn_l85_m2,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_l85_m3,wpn_l85_m3,extra,6,3,additional section absent from the requested obtainable list
+wpn_l85_modern,wpn_l85_modern,extra,5,3,additional section absent from the requested obtainable list
+wpn_l96a1,wpn_l96a1,extra,5,3,additional section absent from the requested obtainable list
+wpn_l96a1m,wpn_l96a1m,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_lr300,wpn_lr300,extra,3,3,additional section absent from the requested obtainable list
+wpn_lr300_camo,wpn_lr300_camo,extra,3,3,additional section absent from the requested obtainable list
+wpn_m16,wpn_m16,extra,3,3,additional section absent from the requested obtainable list
+wpn_m16a2,wpn_m16a2,extra,3,3,additional section absent from the requested obtainable list
+wpn_m24,wpn_m24,extra,5,3,additional section absent from the requested obtainable list
+wpn_m249,wpn_m249,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_m4,wpn_m4,extra,3,3,additional section absent from the requested obtainable list
+wpn_m45a1,wpn_m45a1,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_m4_butcher,wpn_m4_butcher,extra,7,4,additional section absent from the requested obtainable list
+wpn_m4_ru556,wpn_m4_ru556,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_m4_tac,wpn_m4_tac,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_m4a1_camo,wpn_m4a1_camo,extra,3,3,additional section absent from the requested obtainable list
+wpn_m4a1_siber,wpn_m4a1_siber,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_m60,wpn_m60,extra,6,3,additional section absent from the requested obtainable list
+wpn_m79,wpn_m79,extra,7,4,additional section absent from the requested obtainable list
+wpn_m82,wpn_m82,extra,7,4,additional section absent from the requested obtainable list
+wpn_m98b,wpn_m98b,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_mac10,wpn_mac10,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_mk14,wpn_mk14,extra,5,3,additional section absent from the requested obtainable list
+wpn_mk47,wpn_mk47,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_mk47_sup,wpn_mk47_sup,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_mosin,wpn_mosin,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_mosin_obrez,wpn_mosin_obrez,extra,1,1,additional section absent from the requested obtainable list
+wpn_mossberg590,wpn_mossberg590,extra,2,2,additional section absent from the requested obtainable list
+wpn_mossberg590_rail,wpn_mossberg590_rail,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_mp133,wpn_mp133,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_mp153,wpn_mp153,standard,4,3,GAMMA 0.9.5 obtainable weapon list
+wpn_mp153_m1,wpn_mp153_m1,extra,4,3,additional section absent from the requested obtainable list
+wpn_mp155,wpn_mp155,standard,4,3,GAMMA 0.9.5 obtainable weapon list
+wpn_mp412,wpn_mp412,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_mp443,wpn_mp443,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_mp5,wpn_mp5,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_mp5_kurtz,wpn_mp5_kurtz,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_mp5_nimble,wpn_mp5_nimble,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_mp5sd,wpn_mp5sd,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_mp7,wpn_mp7,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_mp9,wpn_mp9,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_oc33,wpn_oc33,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_p90,wpn_p90,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_p90_gs,wpn_p90_gs,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_p90gamma,wpn_p90gamma,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_pb,wpn_pb,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_pb_bas,wpn_pb_bas,extra,1,1,additional section absent from the requested obtainable list
+wpn_pb_bas_custom,wpn_pb_bas_custom,extra,1,1,additional section absent from the requested obtainable list
+wpn_pb_pb_upgr_kit,wpn_pb_pb_upgr_kit,extra,1,1,additional section absent from the requested obtainable list
+wpn_pkm,wpn_pkm,extra,6,3,additional section absent from the requested obtainable list
+wpn_pkm_siber,wpn_pkm_siber,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_pkm_zenit_siber,wpn_pkm_zenit_siber,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_pkm_zulus,wpn_pkm_zulus,extra,7,4,additional section absent from the requested obtainable list
+wpn_pkp,wpn_pkp,extra,7,4,additional section absent from the requested obtainable list
+wpn_pkp_siber,wpn_pkp_siber,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_pl15,wpn_pl15,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_pl15_pl15_scolaz,wpn_pl15_pl15_scolaz,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_pl15_tan,wpn_pl15_tan,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_pl15_tan_pl15_scolaz,wpn_pl15_tan_pl15_scolaz,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_pm,wpn_pm,extra,1,1,additional section absent from the requested obtainable list
+wpn_pm_actor,wpn_pm_actor,extra,1,1,additional section absent from the requested obtainable list
+wpn_pm_actor_pm_upgr_kit,wpn_pm_actor_pm_upgr_kit,extra,1,1,additional section absent from the requested obtainable list
+wpn_pm_bas,wpn_pm_bas,extra,1,1,additional section absent from the requested obtainable list
+wpn_pm_bas_actor,wpn_pm_bas_actor,extra,1,1,additional section absent from the requested obtainable list
+wpn_pm_bas_custom,wpn_pm_bas_custom,extra,1,1,additional section absent from the requested obtainable list
+wpn_pm_custom,wpn_pm_custom,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_pm_custom_pm_upgr_kit,wpn_pm_custom_pm_upgr_kit,extra,1,1,additional section absent from the requested obtainable list
+wpn_pm_pm_upgr_kit,wpn_pm_pm_upgr_kit,extra,1,1,additional section absent from the requested obtainable list
+wpn_pmm_bas,wpn_pmm_bas,extra,1,1,additional section absent from the requested obtainable list
+wpn_pp2000,wpn_pp2000,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_pp2000_operator,wpn_pp2000_operator,extra,3,2,additional section absent from the requested obtainable list
+wpn_ppsh41,wpn_ppsh41,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_ppsh41_rednew,wpn_ppsh41_rednew,extra,1,1,additional section absent from the requested obtainable list
+wpn_ppsh41_woodnew,wpn_ppsh41_woodnew,extra,1,1,additional section absent from the requested obtainable list
+wpn_protecta,wpn_protecta,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_protecta_aim,wpn_protecta_aim,extra,3,2,additional section absent from the requested obtainable list
+wpn_protecta_camo,wpn_protecta_camo,extra,3,2,additional section absent from the requested obtainable list
+wpn_protecta_custom,wpn_protecta_custom,extra,3,2,additional section absent from the requested obtainable list
+wpn_protecta_nimble,wpn_protecta_nimble,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_raptr,wpn_raptr,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_remington700,wpn_remington700,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_remington700_archangel,wpn_remington700_archangel,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_remington700_lapua700,wpn_remington700_lapua700,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_remington700_magpul_pro,wpn_remington700_magpul_pro,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_remington700_mod_x_gen3,wpn_remington700_mod_x_gen3,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_remington870,wpn_remington870,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_rg-6,wpn_rg-6,extra,7,4,additional section absent from the requested obtainable list
+wpn_rpd,wpn_rpd,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_rpg7,wpn_rpg7,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_rpk,wpn_rpk,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_rpk74,wpn_rpk74,extra,5,3,additional section absent from the requested obtainable list
+wpn_rpk74_16,wpn_rpk74_16,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_rpk74_16_drum,wpn_rpk74_16_drum,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_saiga12s,wpn_saiga12s,extra,5,3,additional section absent from the requested obtainable list
+wpn_saiga12s_isg,wpn_saiga12s_isg,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_saiga12s_m1,wpn_saiga12s_m1,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_saiga12s_m2,wpn_saiga12s_m2,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_scar_new,wpn_scar_new,extra,5,3,additional section absent from the requested obtainable list
+wpn_scar_siber,wpn_scar_siber,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_scar_siber_black,wpn_scar_siber_black,extra,6,3,additional section absent from the requested obtainable list
+wpn_scar_siber_m1,wpn_scar_siber_m1,extra,7,4,additional section absent from the requested obtainable list
+wpn_scar_siber_m1_black,wpn_scar_siber_m1_black,extra,7,4,additional section absent from the requested obtainable list
+wpn_scar_siber_m2,wpn_scar_siber_m2,extra,7,4,additional section absent from the requested obtainable list
+wpn_scar_siber_m2_custom,wpn_scar_siber_m2_custom,extra,7,4,additional section absent from the requested obtainable list
+wpn_sig220,wpn_sig220,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_sig220_n,wpn_sig220_n,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_sig220_n_u2p2g0r,wpn_sig220_n_u2p2g0r,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_sig220_n_upg220,wpn_sig220_n_upg220,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_sig220_u2p2g0r,wpn_sig220_u2p2g0r,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_sig220_upg220,wpn_sig220_upg220,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_sig226,wpn_sig226,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_sig226_226sig_kit,wpn_sig226_226sig_kit,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_sig550,wpn_sig550,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sig550_camo,wpn_sig550_camo,extra,3,3,additional section absent from the requested obtainable list
+wpn_sig550_custom,wpn_sig550_custom,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sig550_luckygun,wpn_sig550_luckygun,extra,5,3,additional section absent from the requested obtainable list
+wpn_sig550_sniper,wpn_sig550_sniper,extra,5,3,additional section absent from the requested obtainable list
+wpn_sig552,wpn_sig552,extra,4,3,additional section absent from the requested obtainable list
+wpn_sks,wpn_sks,extra,1,1,additional section absent from the requested obtainable list
+wpn_sks_b,wpn_sks_b,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_sks_modern,wpn_sks_modern,extra,1,1,additional section absent from the requested obtainable list
+wpn_sks_molot,wpn_sks_molot,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_sks_tac,wpn_sks_tac,extra,4,2,additional section absent from the requested obtainable list
+wpn_spas12,wpn_spas12,standard,4,3,GAMMA 0.9.5 obtainable weapon list
+wpn_spas12_custom,wpn_spas12_custom,standard,4,3,GAMMA 0.9.5 obtainable weapon list
+wpn_spas12_nimble,wpn_spas12_nimble,standard,4,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sr1m,wpn_sr1m,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sr1m_gurza_up,wpn_sr1m_gurza_up,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sr1m_sr1upgr1,wpn_sr1m_sr1upgr1,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sr25,wpn_sr25,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sr2_m1,wpn_sr2_m1,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sr2_veresk,wpn_sr2_veresk,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sr2_veresk_sr2_upkit,wpn_sr2_veresk_sr2_upkit,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_steyr_scout,wpn_steyr_scout,extra,5,3,additional section absent from the requested obtainable list
+wpn_steyr_scout_big,wpn_steyr_scout_big,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sv98,wpn_sv98,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_sv98_custom,wpn_sv98_custom,extra,6,3,additional section absent from the requested obtainable list
+wpn_svd,wpn_svd,extra,5,3,additional section absent from the requested obtainable list
+wpn_svd_m1,wpn_svd_m1,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_svd_nimble,wpn_svd_nimble,extra,6,3,additional section absent from the requested obtainable list
+wpn_svds,wpn_svds,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_svds_pmc,wpn_svds_pmc,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_svt40,wpn_svt40,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_svu,wpn_svu,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_svu_alt,wpn_svu_alt,extra,5,3,additional section absent from the requested obtainable list
+wpn_svu_nimble,wpn_svu_nimble,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_thompson_1921,wpn_thompson_1921,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_thompson_m1a1,wpn_thompson_m1a1,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_toz106,wpn_toz106,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_toz106_m1,wpn_toz106_m1,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_toz34,wpn_toz34,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_toz34_bull,wpn_toz34_bull,extra,4,2,additional section absent from the requested obtainable list
+wpn_toz34_mark4_23,wpn_toz34_mark4_23,standard,4,2,GAMMA 0.9.5 obtainable weapon list
+wpn_toz34_obrez,wpn_toz34_obrez,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_trg,wpn_trg,extra,7,4,additional section absent from the requested obtainable list
+wpn_tt33,wpn_tt33,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_tt33_modern,wpn_tt33_modern,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_tt33_modern_tt_upgr_kit,wpn_tt33_modern_tt_upgr_kit,extra,1,1,additional section absent from the requested obtainable list
+wpn_tt33_tt_upgr_kit,wpn_tt33_tt_upgr_kit,extra,1,1,additional section absent from the requested obtainable list
+wpn_type63,wpn_type63,excluded,1,1,user exclusion
+wpn_udp9,wpn_udp9,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_ump45,wpn_ump45,extra,3,2,additional section absent from the requested obtainable list
+wpn_ump45_custom,wpn_ump45_custom,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_usas12,wpn_usas12,extra,7,4,additional section absent from the requested obtainable list
+wpn_usp,wpn_usp,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_usp_tac,wpn_usp_tac,extra,5,3,additional section absent from the requested obtainable list
+wpn_usp_tac_45,wpn_usp_tac_45,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_uzi,wpn_uzi,extra,3,2,additional section absent from the requested obtainable list
+wpn_uzi_micro,wpn_uzi_micro,extra,1,1,additional section absent from the requested obtainable list
+wpn_uzi_mini,wpn_uzi_mini,extra,3,2,additional section absent from the requested obtainable list
+wpn_val,wpn_val,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_val_modern,wpn_val_modern,extra,5,3,additional section absent from the requested obtainable list
+wpn_vepr,wpn_vepr,extra,5,3,additional section absent from the requested obtainable list
+wpn_vihr,wpn_vihr,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_vintorez,wpn_vintorez,extra,5,3,additional section absent from the requested obtainable list
+wpn_vintorez_isg,wpn_vintorez_isg,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_vintorez_m1,wpn_vintorez_m1,extra,5,3,additional section absent from the requested obtainable list
+wpn_vintorez_m2,wpn_vintorez_m2,extra,7,4,additional section absent from the requested obtainable list
+wpn_vintorez_n1,wpn_vintorez_n1,standard,5,3,GAMMA 0.9.5 obtainable weapon list
+wpn_vintorez_nimble,wpn_vintorez_nimble,extra,5,3,additional section absent from the requested obtainable list
+wpn_vityaz,wpn_vityaz,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_vityaz_vitup,wpn_vityaz_vitup,standard,3,2,GAMMA 0.9.5 obtainable weapon list
+wpn_vssk,wpn_vssk,standard,7,4,GAMMA 0.9.5 obtainable weapon list
+wpn_vz61,wpn_vz61,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_vz61_alt,wpn_vz61_alt,extra,1,1,additional section absent from the requested obtainable list
+wpn_wa2000,wpn_wa2000,extra,7,4,additional section absent from the requested obtainable list
+wpn_walther,wpn_walther,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_walther_mod9,wpn_walther_mod9,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_walther_p99,wpn_walther_p99,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_walther_p99_mod9,wpn_walther_p99_mod9,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_wincheaster1300,wpn_wincheaster1300,standard,2,2,GAMMA 0.9.5 obtainable weapon list
+wpn_wincheaster1300_trapper,wpn_wincheaster1300_trapper,extra,2,2,additional section absent from the requested obtainable list
+wpn_winchester1873,wpn_winchester1873,standard,1,1,GAMMA 0.9.5 obtainable weapon list
+wpn_xm4,wpn_xm4,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_xm4_admin,wpn_xm4_admin,standard,6,3,GAMMA 0.9.5 obtainable weapon list
+wpn_xm4_bd,wpn_xm4_bd,standard,3,3,GAMMA 0.9.5 obtainable weapon list
+wpn_xm8,wpn_xm8,extra,5,3,additional section absent from the requested obtainable list

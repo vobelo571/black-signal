@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-11-04",
-  "policy": "External dependencies are linked, not bundled. Keep the versions supplied by your GAMMA installation unless a module explicitly requires otherwise.",
+  "policy": "Historical dependency links for individual modules. Release 0.2.0 bundles the selected SOTA, HD Icons and GRIP libraries in Interface; see INSTALL.md.",
   "dependencies": {
     "gamma": {
       "name": "G.A.M.M.A. / Anomaly 1.5.3",

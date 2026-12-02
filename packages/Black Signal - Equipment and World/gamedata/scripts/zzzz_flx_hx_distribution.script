@@ -1,0 +1,73 @@
+-- Zone Field Gear: Helmets Expansion. Additive saved cache rewards.
+local tickets,installed,settings={},false,nil
+local south={l01_escape=true,k00_marsh=true,k01_darkscape=true,y04_pole=true}
+local north={l10_red_forest=true,l10_limansk=true,l11_pripyat=true,l11_hospital=true,
+ l12_stancia=true,l12_stancia_2=true,l12u_sarcofag=true,l12u_control_monolith=true,
+ jupiter=true,jupiter_underground=true,pripyat=true,zaton=true,l13_generators=true}
+local function option(k,d)
+ settings=settings or ini_file('plugins\\flx_hx.ltx')
+ return settings:r_float_ex('distribution',k) or d
+end
+local function bounded(n,lo,hi)return math.max(lo,math.min(hi,math.floor(n)))end
+local function select_section(map,early,advanced)
+ local roll=math.random(1,100)
+ local family
+ if early then family=roll<=60 and 'ssh68' or 'sledopyt'
+ elseif advanced then
+  family=roll<=10 and 'ssh68' or (roll<=25 and 'sledopyt' or
+   (roll<=45 and 'gorn' or (roll<=65 and 'peleng' or
+   (roll<=80 and 'pasgt' or (roll<=90 and 'zsh12m' or 'altyn')))))
+ else family=roll<=30 and 'ssh68' or (roll<=70 and 'sledopyt' or
+  (roll<=80 and 'gorn' or (roll<=90 and 'peleng' or 'pasgt'))) end
+ return 'flx_hx_'..family
+end
+local function install()
+ if installed or not treasure_manager or not treasure_manager.set_random_stash
+  or not treasure_manager.try_spawn_treasure then return end
+ installed=true
+ local original_set=treasure_manager.set_random_stash
+ treasure_manager.set_random_stash=function(no_spot,hint,bonus_items,id,dbg)
+  local result=original_set(no_spot,hint,bonus_items,id,dbg)
+  if not dbg and result then
+   tickets[result]=nil
+   local se=alife_object(result)
+   if se and option('enabled',1)>0 then
+    local map=alife():level_name(game_graph():vertex(se.m_game_vertex_id):level_id())
+    local rare=level.map_has_object_spot(result,'treasure_searched')~=0
+    local early=south[map] and not rare
+    local chance=rare and option('stash_rare_chance',50) or
+     (early and option('stash_south_chance',18) or
+     (north[map] and option('stash_north_chance',30) or option('stash_common_chance',24)))
+    if math.random(1,1000)<=bounded(chance,0,1000) then
+     local lo=bounded(option('stash_condition_min',10),1,100)
+     local hi=bounded(option('stash_condition_max',40),lo,100)
+     tickets[result]={section=select_section(map,early,rare or north[map]),condition=math.random(lo,hi)/100}
+    end
+   end
+  end
+  return result
+ end
+ local original_spawn=treasure_manager.try_spawn_treasure
+ treasure_manager.try_spawn_treasure=function(box)
+  local result=original_spawn(box)
+  local id=box:id();local ticket=tickets[id]
+  if ticket then
+   tickets[id]=nil -- Consume before creation: opening/loading cannot reroll.
+   local se=alife_create(ticket.section,box:position(),box:level_vertex_id(),box:game_vertex_id(),id,false)
+   if se then
+    local data=utils_stpk.get_item_data(se);data.condition=ticket.condition
+    utils_stpk.set_item_data(data,se);alife():register(se)
+   end
+  end
+  return result
+ end
+ local original_release=treasure_manager.release_stash_by_id
+ if original_release then treasure_manager.release_stash_by_id=function(id)
+  tickets[id]=nil;return original_release(id)
+ end end
+end
+function on_game_start()
+ RegisterScriptCallback('actor_on_first_update',install)
+ RegisterScriptCallback('save_state',function(data)data.flx_hx_stashes=tickets end)
+ RegisterScriptCallback('load_state',function(data)tickets=data.flx_hx_stashes or {} end)
+end

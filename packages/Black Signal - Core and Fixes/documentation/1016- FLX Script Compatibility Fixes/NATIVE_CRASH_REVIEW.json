@@ -1,0 +1,29 @@
+{
+  "crash_log": "D:\\GAMMA\\_work\\flx_native_crash_2026-11-04_2007\\crash.log",
+  "crash_time": "2026-11-04 20:07:02 Europe/Moscow",
+  "new_compat_fix_created_after_crash": true,
+  "last_log_context": "NPC death callback; self-kill loot message. Correlation, not root-cause proof.",
+  "fresh_minidump_available": false,
+  "native_stack_available": false,
+  "native_crash_reproduced": false,
+  "native_crash_root_cause_proven": false,
+  "arsenal_version": "1.2.7",
+  "compatibility_version": "1.0.1",
+  "migration_scenario_groups": 31,
+  "compatibility_checks": 126,
+  "lifecycle_checks": 34,
+  "only_changed_arsenal_runtime_files": [
+    "gamedata/scripts/flx_npc_arsenal.script",
+    "gamedata/scripts/zzz_flx_npc_arsenal_migration.script"
+  ],
+  "models_animations_configs_unchanged": true,
+  "save_scop_unchanged": true,
+  "save_scoc_unchanged": true,
+  "save_sha256": "c00127f9cda8dac08a72333d3a7085bfe212b98603c047990de2af6d38b4fd64",
+  "scoc_sha256": "1c450beea2a22a91ecbbcc9ba16723226fcdf6819334a014a9f79211dc42e430",
+  "game_launched": false,
+  "ironman_achievement_logic_unchanged": true,
+  "debug_launch_flag_enabled": false,
+  "requires_game_restart": true,
+  "profile_enabled_and_winners_verified": true
+}

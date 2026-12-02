@@ -1,0 +1,18 @@
+{
+  "version": "1.2.6",
+  "result": "PASS_OFFLINE",
+  "game_launched": false,
+  "cause": "Combat gate deferred totally unarmed NPCs indefinitely; the new regression failed on 1.2.5 and passes on 1.2.6.",
+  "save_read_only": true,
+  "inspected_save": "D:\\Anomaly\\appdata\\savedgames\\1.scop",
+  "inspected_save_sha256": "5d583a3c49a3b55fb040e8cc7d14016734521bfaadd30e20c559ff66182d5f1f",
+  "inspected_object_count": 27120,
+  "new_rule_revision": 6,
+  "combat_add_only_recovery": true,
+  "existing_weapon_swap_still_deferred_in_combat": true,
+  "quest_story_companion_exclusions_retained": true,
+  "migration_scenario_groups": 27,
+  "generic_primary_loadout_cases": 104,
+  "dead_npc_inventory_changed": false,
+  "previous_model_validation_version": "1.2.5"
+}

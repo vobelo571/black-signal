@@ -1,0 +1,30 @@
+{
+  "gamedata\\scripts\\flx_artefact_rest.script": {
+    "source": "D:\\GAMMA\\mods\\1019- FLX Artefacts Sleep Fix\\gamedata\\scripts\\flx_artefact_rest.script",
+    "sha256": "d22362a1474e777b2ea0af4589f005b0695eb6d71a79941b26e3ecc76ac9db3a"
+  },
+  "gamedata\\scripts\\perk_based_artefacts.script": {
+    "source": "D:\\GAMMA\\mods\\1019- FLX Artefacts Sleep Fix\\gamedata\\scripts\\perk_based_artefacts.script",
+    "sha256": "19fd8cfabf05b62fc6abf72178bee281e70e0d2f8bcc566a40515412059ca858"
+  },
+  "gamedata\\scripts\\zz_item_artefact.script": {
+    "source": "D:\\GAMMA\\mods\\1019- FLX Artefacts Sleep Fix\\gamedata\\scripts\\zz_item_artefact.script",
+    "sha256": "4a01f198d8b610c8c0b058d49eae69a480b95095186e7cad69eeb94a4ce448a4"
+  },
+  "tests\\test_lucifer.py": {
+    "source": "D:\\GAMMA\\mods\\1019- FLX Artefacts Sleep Fix\\tests\\test_lucifer.py",
+    "sha256": "2e8636ec93355b983924b8c29d412d6074283f871c3a94367ef770c270adae07"
+  },
+  "tests\\test_rest.py": {
+    "source": "D:\\GAMMA\\mods\\1019- FLX Artefacts Sleep Fix\\tests\\test_rest.py",
+    "sha256": "447df3934261840a1289a7a818b138d0a7cfa7852e7f1bb694cec66c1cfc1bac"
+  },
+  "gamedata\\scripts\\flx_natural_combat_targeting.script": {
+    "source": "D:\\GAMMA\\mods\\1020- FLX Natural Combat Targeting\\gamedata\\scripts\\flx_natural_combat_targeting.script",
+    "sha256": "2054b294a2ad17954e1c335b5d5d2205238de6e285df3a16935a2f810e63158c"
+  },
+  "tests\\test_targeting.py": {
+    "source": "D:\\GAMMA\\mods\\1020- FLX Natural Combat Targeting\\tests\\test_targeting.py",
+    "sha256": "4ea0cbc9b682319ac83d3c22e87d6148f9970731eba25f8c24d717f97af9a896"
+  }
+}

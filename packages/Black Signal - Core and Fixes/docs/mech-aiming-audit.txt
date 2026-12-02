@@ -1,0 +1,76 @@
+Аудит точности NPC и распределения попаданий, 20 ноября 2026
+
+Вывод: ранговая точность уже присутствует и включена в текущем профиле.
+Дополнительный множитель не внедрён, чтобы не удвоить существующую механику.
+Не найдено доказательств, что AI намеренно выбирает ноги/руки в качестве
+основной точки прицеливания. Частота повреждения BHS-частей сама по себе
+не равна частоте реальных попаданий в эти кости.
+
+ЭФФЕКТИВНЫЕ ФАЙЛЫ (G.A.M.M.A)
+- AlifeTactics/gamedata/scripts/at_accuracy.script
+- AlifeTactics/gamedata/scripts/at_effects_resolver.script
+- AlifeTactics/gamedata/scripts/at_faction.script
+- AlifeTactics/gamedata/configs/alifetactics/at_faction_config.ltx
+- G.A.M.M.A. MCM values - Rename to keep your personal changes/
+  gamedata/configs/axr_options.ltx:1159–1176
+- G.A.M.M.A. NPCs Faster Reactions/gamedata/configs/creatures/m_stalker.ltx:478
+- G.A.M.M.A. Economy (don't disable, turn on Black Market to buy gear)/
+  gamedata/configs/creatures/game_relations.ltx:254
+
+В MCM сохранено disp_enabled=true, move_enabled=true.
+Множители углового разброса (меньше = точнее):
+novice 1.00; trainee 0.90; experienced 0.82; professional 0.75;
+veteran 0.67; expert 0.60; master 0.51; legend 0.25.
+Дополнительный множитель в движении:
+novice 1.00; trainee 0.96; experienced 0.91; professional 0.87;
+veteran 0.83; expert 0.79; master 0.74; legend 0.70.
+Это не вероятности попадания и не проценты урона. Легенда имеет более узкий
+конус рассеивания; видимость цели, движение, оружие и другие эффекты остаются.
+
+at_accuracy._compute_disp получает название ранга через ranks.get_obj_rank_name.
+Провайдер зарегистрирован в at_effects_resolver.EFFECT.SHOT_DISPERSION.
+Обработчик npc_shot_dispersion умножает temp_disp.dispersion.
+Ранговый штраф движения применяется к enum Walk=0/Run=1, не к Stand=2,
+что соответствует локальному engine/src/xrGame/ai_monster_space.h:29.
+Фракционная настройка accuracy по умолчанию допускается, у zombied=0.
+AlifeTactics также учитывает экипировку; resolver выбирает наименьший из
+предоставленных множителей разброса, а не перемножает rank и gear.
+
+Совместимость: строка CAI_Stalker__GetWeaponAccuracy присутствует во всех восьми
+установленных D:/Anomaly/bin/Anomaly*.exe. В базовом _g.script callback
+CAI_Stalker__GetWeaponAccuracy передаёт temp_disp в npc_shot_dispersion и
+возвращает результат. Это рабочий Lua callback, а не один из новых отсутствующих
+setter API AlifeTactics. Утверждать, что rank accuracy здесь не работает,
+по одному наличию старого движка нельзя.
+
+В локальном исходнике engine/src/xrGame/ai/stalker/ai_stalker.cpp:757–768
+старый встроенный множитель ограничивает ранг интервалом 0..100 и интерполирует
+1.0..0.8. Для высоких рангов этого недостаточно; нынешний Lua callback добавляет
+полноценную восьмиступенчатую кривую. Исправлять config ranks_properties
+с целью получить восемь рангов бессмысленно: это другой механизм.
+
+ТОЧКА ПРИЦЕЛИВАНИЯ И ЧАСТИ ТЕЛА
+В engine/src/xrGame/sight_manager_target.cpp:47–61 заданная aim_bone имеет
+приоритет; при отсутствии override для actor используется bip01_head.
+Это описание локального исходника, а не трассировка каждой пули в игре.
+В действующих проверенных скриптах не найден принудительный выбор рук/ног.
+Фактическое попадание зависит от рассеивания, позы/анимации, укрытия и геометрии.
+
+Родительский аудит Actor Damage Balancer выявил дополнительную причину,
+которую следует исправлять в обработчике урона: previous_hitbox=head запускает
+переназначение следующего попадания на torso/arms без проверки текущего hitbox.
+Это переназначение BHS, а не выбор цели стрелком. Исправление выполняется
+в общей задаче обработки урона; данный аудит не меняет этот файл параллельно.
+
+ПРОВЕРКИ
+python tests/test_npc_rank_accuracy.py
+Исполняется фактически активный at_accuracy.script на LuaJIT 2.1 с mock API,
+значения берутся из фактически активного axr_options.ltx. Проверены восемь рангов,
+монотонность кривой, ходьба/бег/стойка, отключение модулей и фракционный отказ.
+PASS. Игровая статистика попаданий по костям не измерялась.
+
+Следующий игровой QA: один тип оружия/патрона, одинаковая дистанция, поза,
+видимость и экипировка NPC; минимум несколько сотен выстрелов на выбранный ранг.
+Логировать исходный bone_id и итоговую BHS-часть отдельно. Сначала оценить
+результат исправления ADB; не повышать точность новичков и не добавлять
+ещё один ранговый множитель поверх AlifeTactics без отдельного решения о балансе.

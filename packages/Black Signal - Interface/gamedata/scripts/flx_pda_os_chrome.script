@@ -1,0 +1,87 @@
+-- Non-interactive faction identity, single clock and actual PDA battery.
+local view
+local sections = {eptTasks=true,eptTaskboard=true,eptRanking=true,eptRelations=true,
+    eptContacts=true,eptEncyclopedia=true,eptRadio=true,eptLogs=true}
+local function broken()
+    return smr_amain_mcm and type(smr_amain_mcm.get_config)=="function"
+        and smr_amain_mcm.get_config("smr_enabled") and smr_amain_mcm.get_config("glitched_pda")
+end
+local function show_status(value)
+    if not view then return end
+    view.clock:Show(value)
+    view.clock_tile:Show(value);view.clock_separator:Show(value)
+    for _,widget in ipairs(view.battery_border) do widget:Show(value) end
+    for _,widget in ipairs(view.battery_segments) do widget:Show(value) end
+end
+local function show_identity(value)
+    if not view then return end
+    view.identity:Show(value);view.identity_mark:Show(value);view.accent_line:Show(value)
+end
+function battery_charge()
+    local pda = db.actor and db.actor:item_in_slot(8)
+    if not pda then return nil, false end
+    -- item_device.is_device_charged and drain_device_on_event both use condition
+    -- as the charge; native CPda::UpdateCL also sets m_power=GetCondition().
+    return math.max(0,math.min(1,pda:condition())),item_device.is_device_charged(pda)
+end
+local function create(menu)
+    local xml=CScriptXmlInit();xml:ParseFile("flx_pda_os_chrome.xml")
+    local clock_tile=xml:InitStatic("clock_tile",menu)
+    local clock_separator=xml:InitStatic("clock_separator",menu)
+    clock_tile:Enable(false);clock_separator:Enable(false)
+    view={clock_tile=clock_tile,clock_separator=clock_separator,identity=xml:InitTextWnd("identity",menu),clock=xml:InitTextWnd("clock",menu),
+        identity_mark=xml:InitStatic("identity_mark",menu),accent_line=xml:InitStatic("accent_line",menu),
+        battery_border={},battery_segments={}}
+    for _,name in ipairs({"battery_top","battery_bottom","battery_left","battery_right","battery_cap"}) do
+        local widget=xml:InitStatic(name,menu);widget:Enable(false)
+        view.battery_border[#view.battery_border+1]=widget
+    end
+    for index=1,10 do
+        local widget=xml:InitStatic("battery_segment_"..index,menu);widget:Enable(false)
+        view.battery_segments[index]=widget
+    end
+    view.identity:Enable(false);view.clock:Enable(false)
+    view.identity_mark:Enable(false);view.accent_line:Enable(false)
+end
+function update(menu)
+    -- Called even on closure, so the native HUD always gets its previous state.
+    flx_pda_os_hud_guard.update(menu)
+    if flx_pda_os_glitch then flx_pda_os_glitch.update_storm(menu) end
+    if not db.actor or not menu then show_status(false);show_identity(false);return end
+    local section=menu:GetActiveSection()
+    if not menu:IsShown() or not (sections[section] or section=="eptDesktop") or broken() then
+        show_status(false);show_identity(false);return
+    end
+    if not view then create(menu) end
+    local theme=flx_pda_os_theme.current()
+    if view.theme_id~=theme.id then
+        view.identity:SetText(flx_pda_os_theme.short_label(theme.id))
+        flx_pda_os_theme.apply_text(view.identity,"accent",theme.id)
+        flx_pda_os_theme.apply_text(view.clock,"text",theme.id)
+        flx_pda_os_theme.apply_static(view.clock_tile,"background",theme.id)
+        flx_pda_os_theme.apply_static(view.clock_separator,"accent",theme.id)
+        flx_pda_os_theme.apply_static(view.identity_mark,"accent",theme.id)
+        flx_pda_os_theme.apply_static(view.accent_line,"border",theme.id)
+        for _,widget in ipairs(view.battery_border) do flx_pda_os_theme.apply_static(widget,"border",theme.id) end
+        view.theme_id=theme.id
+        view.next_status=nil
+    end
+    show_status(true)
+    show_identity(sections[section] or false)
+    local now=time_global()
+    if not view.next_status or now>=view.next_status then
+        view.clock:SetText(string.format("%02d:%02d",level.get_time_hours(),level.get_time_minutes()))
+        local charge,charged=battery_charge()
+        local filled=charge and math.ceil(charge*10) or 0
+        for index,widget in ipairs(view.battery_segments) do
+            local role=index<=filled and (charged and "accent" or "danger") or "border"
+            flx_pda_os_theme.apply_static(widget,role,theme.id)
+        end
+        view.next_status=now+1000
+    end
+end
+
+function on_game_start()
+    -- Native HUD UnLoad destroys menu-owned XML children before this callback.
+    RegisterScriptCallback("on_screen_resolution_changed",function() view=nil end)
+end

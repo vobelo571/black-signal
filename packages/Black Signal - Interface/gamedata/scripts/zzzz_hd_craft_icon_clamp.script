@@ -1,0 +1,85 @@
+--[[
+	HD Inventory Icons Framework - Separate size control for craft icons
+	100x100 и 200x100 регулируются отдельно
+--]]
+
+-- ====================== НАСТРОЙКИ ======================
+local scale_100x100 = 0.65   -- для квадратных 100x100 (1x1)
+local scale_200x100 = 0.85   -- для горизонтальных 200x100 (2x1)
+-- =======================================================
+
+local function get_tex_size(sec)
+	if not sec then return nil, nil end
+	local ico = utils_xml.get_item_axis(sec)
+	if not ico then return nil, nil end
+
+	local tex_w = math.floor(ico.x2 - ico.x1 + 0.5)
+	local tex_h = math.floor(ico.y2 - ico.y1 + 0.5)
+	return tex_w, tex_h
+end
+
+local function force_size(XML_temp, XML_box, sec)
+	if not (XML_temp and XML_box and XML_box:IsShown()) then
+		return
+	end
+
+	local tex_w, tex_h = get_tex_size(sec)
+	if not tex_w or not tex_h then return end
+
+	local target_scale = nil
+
+	-- 100x100
+	if tex_w == 100 and tex_h == 100 then
+		target_scale = scale_100x100
+
+	-- 200x100
+	elseif tex_w == 200 and tex_h == 100 then
+		target_scale = scale_200x100
+	end
+
+	if not target_scale then
+		return -- другие размеры не трогаем
+	end
+
+	local max_w = XML_temp:GetWidth()
+	local max_h = XML_temp:GetHeight()
+	local w = XML_box:GetWidth()
+	local h = XML_box:GetHeight()
+
+	if w <= 0 or h <= 0 or max_w <= 0 or max_h <= 0 then
+		return
+	end
+
+	local target_w = max_w * target_scale
+	local target_h = max_h * target_scale
+
+	-- Сохраняем пропорции
+	local ratio = w / h
+
+	if (w / target_w) > (h / target_h) then
+		w = target_w
+		h = w / ratio
+	else
+		h = target_h
+		w = h * ratio
+	end
+
+	local pos = XML_temp:GetWndPos()
+	XML_box:SetWndSize(vector2():set(w, h))
+	XML_box:SetWndPos(vector2():set(
+		pos.x + (max_w - w) / 2,
+		pos.y + (max_h - h) / 2
+	))
+end
+
+local base_set_icon = utils_xml.set_icon
+
+function utils_xml.set_icon(sec, hidden, XML_temp, XML_box, XML_box_small)
+	base_set_icon(sec, hidden, XML_temp, XML_box, XML_box_small)
+
+	force_size(XML_temp, XML_box, sec)
+
+	if XML_box_small then
+		force_size(XML_temp, XML_box_small, sec)
+	end
+end

@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_os_home">
+    <text>Home</text>
+  </string>
+  <string id="st_flx_os_subtitle">
+    <text>PERSONAL TERMINAL  /  APPLICATIONS</text>
+  </string>
+  <string id="st_flx_os_app_1">
+    <text>Map &amp; tasks</text>
+  </string>
+  <string id="st_flx_os_app_2">
+    <text>Contracts</text>
+  </string>
+  <string id="st_flx_os_app_3">
+    <text>Ranking</text>
+  </string>
+  <string id="st_flx_os_app_4">
+    <text>Factions</text>
+  </string>
+  <string id="st_flx_os_app_5">
+    <text>Contacts</text>
+  </string>
+  <string id="st_flx_os_app_6">
+    <text>Knowledge</text>
+  </string>
+  <string id="st_flx_os_app_7">
+    <text>Music</text>
+  </string>
+  <string id="st_flx_os_app_8">
+    <text>Journal</text>
+  </string>
+  <string id="st_flx_os_brand">
+    <text>SET / 07</text>
+  </string>
+  <string id="st_flx_os_restock">
+    <text>Refresh trader stock</text>
+  </string>
+  <string id="st_flx_os_open_map">
+    <text>Open area map</text>
+  </string>
+  <string id="st_flx_os_open_music">
+    <text>Personal player</text>
+  </string>
+  <string id="st_flx_os_app_custom">
+    <text>Application</text>
+  </string>
+  <string id="st_flx_os_refresh_jobs">
+    <text>Refresh contracts</text>
+  </string>
+  <string id="st_flx_os_desc_1">
+    <text>Routes and objectives</text>
+  </string>
+  <string id="st_flx_os_desc_2">
+    <text>Work in the Zone</text>
+  </string>
+  <string id="st_flx_os_desc_3">
+    <text>Stalkers and statistics</text>
+  </string>
+  <string id="st_flx_os_desc_4">
+    <text>Relations and rankings</text>
+  </string>
+  <string id="st_flx_os_desc_5">
+    <text>People and traders</text>
+  </string>
+  <string id="st_flx_os_desc_6">
+    <text>Survival reference</text>
+  </string>
+  <string id="st_flx_os_desc_7">
+    <text>Personal collection</text>
+  </string>
+  <string id="st_flx_os_desc_8">
+    <text>News and events</text>
+  </string>
+  <string id="st_flx_os_dock_0">
+    <text>Home</text>
+  </string>
+  <string id="st_flx_os_dock_1">
+    <text>Map</text>
+  </string>
+  <string id="st_flx_os_dock_2">
+    <text>Jobs</text>
+  </string>
+  <string id="st_flx_os_dock_3">
+    <text>Rank</text>
+  </string>
+  <string id="st_flx_os_dock_4">
+    <text>Factions</text>
+  </string>
+  <string id="st_flx_os_dock_5">
+    <text>People</text>
+  </string>
+  <string id="st_flx_os_dock_6">
+    <text>Library</text>
+  </string>
+  <string id="st_flx_os_dock_7">
+    <text>Music</text>
+  </string>
+  <string id="st_flx_os_dock_8">
+    <text>Log</text>
+  </string>
+</string_table>

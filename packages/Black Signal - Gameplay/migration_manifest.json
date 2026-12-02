@@ -1,0 +1,446 @@
+[
+  {
+    "path": "gamedata/configs/flx_yantar_guide_home.ltx",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "e495f9c27e590b49e45b86653c319b3ba0fb1d12c48ca34470244b0b4e217876",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/flx_yantar_guide_position.ltx",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "0f694fddacfb1d760fb4f260605e26c107ea4c5bf0a50ce1b66c4f80f78a3894",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/flx_yantar_guide_routes.ltx",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "3e394df500bb1cd739ee00c555ad56cb0cd5521c5501aa9efe9281a63fb663db",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/flx_yantar_hunter_position.ltx",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "2dd77608cc53c67e1b26291c01a1cfa847c9e38b3a6192bd30b0f113a196801c",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/character_desc_flx_arena.xml",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "3a49f544502e76d4e881fbd55a8ff932d06494a25de83da1e06261f604001160",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/character_desc_flx_yantar_guide.xml",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "6f4ea894151232e9799db25c8eb25da6f3dbed8d64641a050ed280e2e5e55873",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/character_desc_flx_yantar_hunter.xml",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "6292667eb631886814cc511b537a13e000dc5c601fe0dd207488fc0aa0e59828",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/dialogs_flx_arena.xml",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "944beb7ad582e3d5406fe3970c19d81a18f2ee759c4ec62d40a6c68257f44d1e",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/dialogs_flx_yantar_guide.xml",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "69cace6cb3940af10b3b9e5366b9830279ae32847aaa26715c0f247f9dbdf3d3",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/dialogs_flx_yantar_hunter.xml",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "16ea1daed42b7438c14defadb8461898391e236dbb3c84f31901c47fe3d2b955",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/dialogs_flx_zhila_contracts.xml",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "2d4bc15ebcdb48f194e06b446c895e4e9d507b7898bb0c21bad21333380b773a",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/npc_profile_flx_arena.xml",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "b4496971493ac3fdbb6b95404c2fe2be12c4f2b314fee5dc663ea9587e1eb0b1",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/npc_profile_flx_yantar_guide.xml",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "cbab3b3d7ca06faab5da6e86a04f606e53d55df7b667454fbf2eca0885af194d",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/gameplay/npc_profile_flx_yantar_hunter.xml",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "7bf4c08c89db47ddb3f51f51badc59213e3afbe7e47a076798a2ccdb513770c8",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/items/trade/trade_flx_arena_zhila.ltx",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "6d9e3e473db86861bcabf7cea230e92f6bc7da2a99cd97f173997ad8e52cf48e",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/items/trade/trade_flx_yantar_hunter.ltx",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "df0e01551abf42f3e9d29808b67d53f3b19cb752b571f561ebc106c6c45d165c",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/misc/task/tm_flx_zhila_contracts.ltx",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "befb355e071a62f7b2b16526883c314e76fcbf4f83998b6baef712c768b2bb7b",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/mod_system_flx_arena.ltx",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "a828fedd1d4b38f938b1b5a518759de34604bd4d0c3c9bce0024c999bd03d631",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/mod_system_flx_arena_scene.ltx",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "6841be79460cc6f05d2eb1b3b04c2ff2190fc3b0de527e6578606077e32fa22d",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/mod_system_flx_skill_perks.ltx",
+    "source": "FLX Skill Perks",
+    "sha256": "1ba28d2848e0a97daa5594b8677d4943f2fd808982b78e065a3b54237c732b5d",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/mod_system_flx_yantar_guide.ltx",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "7f0f3a5ae1e3d34a770517f717e9bf8418ceb33c4925cc47a64d7fbcc65162bb",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/mod_system_flx_yantar_guide_scene.ltx",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "7f63078d19d03f2e43254a4cb897b8beddeab3753f9e6b1edea2cf6f2c4fdbbd",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/mod_system_flx_yantar_hunter.ltx",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "12a42ae348d871fa816cb47e0b383cf618fdaa99b63c450e1cfd6e8f57138748",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/mod_system_flx_yantar_scene.ltx",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "087377d1809a8a099ad7405e7dcd789149cbd57233662d52dc5bcf2699894d1c",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/mod_system_flx_zhila_contracts.ltx",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "c62abebc41f0be8995367ff28e9958ac05f6536b478c717e1f7999438a490544",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/plugins/flx_duty_military_ranks.ltx",
+    "source": "Duty and Military Career Ranks - FLX",
+    "sha256": "16bfb26f998a3391e988d88f25da96d650989e7a23f8c9bd1f40bd3a39252db2",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/plugins/flx_repeat_loot.ltx",
+    "source": "1004- FLX Repeat Loot",
+    "sha256": "1b94434525248719b889d1ffcdb8697233855562f9e78c03128c2ee64d9cc615",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/plugins/mod_encyclopedia_flx_perks.ltx",
+    "source": "FLX Skill Perks",
+    "sha256": "10d0c6e31dfebe2686a950652ee41f3e4852c901587eb3b46c83bff5294d5b63",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/scripts/bar/flx_arena_zhila.ltx",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "5c6525597bbabd5f1b9681a21761036251eb14f62d183b422b5d187e690e5235",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/scripts/yantar/flx_yantar_guide.ltx",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "63a827e0ece4014203c5792cab5d5a9831e94ce2c0ace4cd06d19a68f5a7f175",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/scripts/yantar/flx_yantar_hunter.ltx",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "7496216727b170fb38a4453b935f76d816d4f219bca75d8358ee55d9730e6e81",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/eng/flx_ecologist_career_ranks.xml",
+    "source": "Duty and Military Career Ranks - FLX",
+    "sha256": "25d6ae2bd67edbf1727977dd3d436fe79175aaad20cd606db244eeb2eebe834b",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_arena_zhila.xml",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "2e546ca6f1eaa001c8745fd0d94dc7a255e3a73f309a6a966884564db51843f2",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_belt_presets.xml",
+    "source": "1009- FLX Belt Presets",
+    "sha256": "d59600d85f0dbced31ac1cd9006d8f30cc0b925f7513ed46934f0d66b7ba8d8d",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_stash_network.xml",
+    "source": "1008- FLX Stash Network",
+    "sha256": "687f1fb0ab890b7f5a89faabcafa2b06bb12cd772e48993ac100e9d218a3da68",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_yantar_guide.xml",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "091ff950223c03d030b2ecf9b3d5721ad6a63586e1b7851469942944cd37e154",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_yantar_hunter.xml",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "451bbfe8851987d526f9fe96d4453abe9a4fdc4979a3d031b0c5983ac2d392e8",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/eng/st_flx_zhila_contracts.xml",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "d2be6b34bfc196b6853367b7a4a1891cd02e266c721566c1491be039fbca7e48",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/eng/ui_st_flx_skill_perks.xml",
+    "source": "FLX Skill Perks",
+    "sha256": "f16f1166b8e2dfd2d0e7c26fd050b7ece97955e581d43a3f11a4020b99a16ce0",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/rus/flx_ecologist_career_ranks.xml",
+    "source": "Duty and Military Career Ranks - FLX",
+    "sha256": "f986fd0b1d2c06e08479c0e15cc05998e07e278b0caaa5bff6016b8a82c780c7",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_arena_zhila.xml",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "169219da9c305e69f3def726031289ccd374f991f42d340ba4d95efd0bc8381c",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_belt_presets.xml",
+    "source": "1009- FLX Belt Presets",
+    "sha256": "2246873fcd028f2ca454c493a93eb3a1ccf861c7469666600d97516a9d7f7914",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_stash_network.xml",
+    "source": "1008- FLX Stash Network",
+    "sha256": "19fdc186c76efeaee2fa56107ec15ec303fe016ff40483c57bd5c189e369222d",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_yantar_guide.xml",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "4246465e66b860c0deebf330f00ab0f9a2b1f8869037e6d1e38b7a2de380e694",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_yantar_hunter.xml",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "2011bcb71f5e58309828e6b8e20035df3159601c2efb29fae7a5490d72da64a1",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/rus/st_flx_zhila_contracts.xml",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "963bb157269518fe214a17a5fa781306a5a7e9caecd0c9d76cf62c4b507016ba",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/text/rus/ui_st_flx_skill_perks.xml",
+    "source": "FLX Skill Perks",
+    "sha256": "a90e861a9f8d24a4261230eb94f3b78b7fb6416757f3af10353a0068918979a2",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/ui/flx_belt_presets.xml",
+    "source": "1009- FLX Belt Presets",
+    "sha256": "426ed558675a98abfeef7a228e57c3dbd99a469578feae6f426e02e54e9530d6",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/ui/flx_stash_network.xml",
+    "source": "1008- FLX Stash Network",
+    "sha256": "6100bba6165d809d117ddc8023dabcafbcb75151a0b1686db0506a43211d0c82",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/ui/textures_descr/ui_flx_skill_perks.xml",
+    "source": "FLX Skill Perks",
+    "sha256": "ad8d0ab8e8cf59e19c6bf933c8ea88d37a6517b29196f02c937da9e9fbdff0b3",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/unlocalizers/flx_zhila_taskboard.ltx",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "668c366d8ca67379937c72f21e87e14130e6f81561d56b6de780eecf0abb12a4",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/configs/unlocalizers/flx_zhila_trader_compat.ltx",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "57843a7ab9e17df90f6f1d4735d6cfaef3d58dff1cbd10954df48fb5c8e23ef7",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/flx_arena/hunting_rack.ogf",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "fd4a89fb16cab204ec87683c09287ed7040abf92b6a04f2f522a4d700dba79b2",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/flx_arena/industrial_partition.ogf",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "25d719b224996519ddc25c0dbd7ee6a9aafaaed86b903298ea20096a78b55ded",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/meshes/dynamics/flx_yantar_guide/route_map.ogf",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "1d6fcf5687914708d13d1e5119f63e74655338a6bd6aded0e674a8bcf59d849e",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/flx_arena_scene.script",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "4de198c90c40d8aff0706a61b67d07b036dc8f00c46fc5ef965249e95dbc0088",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/flx_repeat_loot.script",
+    "source": "1004- FLX Repeat Loot",
+    "sha256": "d40ef36ad42a1b13787571a35f4e7310300704c25f052cb79b809d479d2e67ec",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/flx_skill_perks.script",
+    "source": "FLX Skill Perks",
+    "sha256": "1f852a5fc88d5455d53e49f9c5847eec9635fbdd7f8ad72bbc62f33426d31613",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/flx_skill_perks_mcm.script",
+    "source": "FLX Skill Perks",
+    "sha256": "b944abc9a278c3df963ba28a7afc8c92187f277260992ef6063b2890e06dc240",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/flx_yantar_guide_scene.script",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "3feb55cf87b892c99397ffbea161b0a4a2a5d3a08f319c7e54c47505c4d03ccf",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/flx_yantar_guide_travel.script",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "dc77986d0926e3bf5140acabb581da65d0ac9db43e6f3e75da5bed8b66fb09e3",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/flx_yantar_hunter_scene.script",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "701d44328867ae83e5b07e43848e5f0d371de244866f2e8302ed6d5378114403",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/grok_bo_enhanced_recoil.script",
+    "source": "FLX Skill Perks",
+    "sha256": "10b848067b08410c2168129f591442f206b74f3e18fb3ed86278450386eda116",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/haru_quick_action_wheel_mcm.script",
+    "source": "999- FLX QAW Auto Food Meds",
+    "sha256": "fa06318ed0872f9ce6ec47879fd6c52c7fde7c887d666a3014654b8241983309",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/ui_flx_stash_network.script",
+    "source": "1008- FLX Stash Network",
+    "sha256": "c37f78c2e0938a3e8d75b946c797867833338c183d4134d14503900f348dd17c",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zz_flx_zhila_contracts.script",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "297cad5b67f0f893d6e79efd1e198401f9392c2eaae4ebac83544086b68f8bc1",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zzz_flx_arena_trader.script",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "cc60a18d5dce9dacf2b3a2bccb20f7d09d57521f8e8fc6e78249a79c0d0e4f2f",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zzz_flx_duty_military_ranks.script",
+    "source": "Duty and Military Career Ranks - FLX",
+    "sha256": "56a230bbd49bff4399708abe6348749ee79ef5e35ed1c1554b81db10789006a5",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zzz_flx_yantar_guide.script",
+    "source": "1014- FLX Yantar Guide",
+    "sha256": "2ce33b4893c315acf06f9d64154300103ad08d21c1da6e192a85ced9353c4bc8",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zzz_flx_yantar_hunter.script",
+    "source": "1012- FLX Yantar Hunter Trader",
+    "sha256": "002585ccc49d26144bbd1226309afa2458b16712127e678133e54b9e6e3c8628",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zzzz_flx_zhila_lootbox_fix.script",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "fe5e994c3c8fa229a815460eaf3063e078f6051d67c7bc3644ad7cc9beb8dfb9",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zzzz_flx_zhila_pda.script",
+    "source": "1008- FLX Arena Mutant Trader",
+    "sha256": "ac9f3e91e599627e3d85e9bb4746537cce8d76ad5f509feafd8205870dde37d9",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zzzzzz_flx_belt_presets.script",
+    "source": "1009- FLX Belt Presets",
+    "sha256": "b78bdc2b0bb09de03ef7f4595e2e94bc8c017e257501399fc44a54b829899d82",
+    "package": "Black Signal - Gameplay"
+  },
+  {
+    "path": "gamedata/scripts/zzzzzz_flx_stash_network.script",
+    "source": "1008- FLX Stash Network",
+    "sha256": "1d8d92bcd23d77174cd26bc194ae04f4227feb9b4797e81863046dd94961571c",
+    "package": "Black Signal - Gameplay"
+  }
+]

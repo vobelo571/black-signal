@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_music_title">
+    <text>Music</text>
+  </string>
+  <string id="st_flx_music_collection">
+    <text>PERSONAL COLLECTION</text>
+  </string>
+  <string id="st_flx_music_hint">
+    <text>Playlist selects a collection. Repeat and Shuffle change playback order.</text>
+  </string>
+  <string id="st_flx_music_prev">
+    <text>Previous</text>
+  </string>
+  <string id="st_flx_music_stop">
+    <text>Stop</text>
+  </string>
+  <string id="st_flx_music_start">
+    <text>Play</text>
+  </string>
+  <string id="st_flx_music_next">
+    <text>Next</text>
+  </string>
+  <string id="st_flx_music_playlist">
+    <text>Playlist</text>
+  </string>
+  <string id="st_flx_music_loop">
+    <text>Repeat</text>
+  </string>
+  <string id="st_flx_music_shuffle">
+    <text>Shuffle</text>
+  </string>
+  <string id="st_flx_music_v_down">
+    <text>Volume -</text>
+  </string>
+  <string id="st_flx_music_v_up">
+    <text>Volume +</text>
+  </string>
+</string_table>

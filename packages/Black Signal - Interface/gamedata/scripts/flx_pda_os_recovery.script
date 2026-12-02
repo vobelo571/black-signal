@@ -1,0 +1,143 @@
+-- Native gesture used by the simulated software-freeze event scheduler.
+local IDLE, BORE = 0, 4
+local MOTION_MS, TIMEOUT_MS = 5500, 8000
+local running
+local last = {state = "idle", reason = "ready"}
+local last_request = -10000
+
+local function finish(state, reason)
+    local now = time_global()
+    last = {state = state, reason = reason, finished_at = now,
+        item_id = running and running.item_id, started_at = running and running.started_at}
+    running = nil
+end
+
+function is_active() return running ~= nil end
+function get_timing()
+    return {motion_ms=MOTION_MS, timeout_ms=TIMEOUT_MS,
+        impact_ms={1800,3300}, reconnect_ms=4650}
+end
+function status() return running and "recovering" or last.state end
+function get_status()
+    local source = running or last
+    local result = {}
+    for key, value in pairs(source) do result[key] = value end
+    result.state = status()
+    return result
+end
+
+local function inspect_target()
+    local actor = db.actor
+    if not actor or not actor:alive() then return nil, "no_actor" end
+    if not get_console_cmd(1, "g_3d_pda") then return nil, "requires_3d_pda" end
+    local menu = ActorMenu.get_pda_menu()
+    if not menu:IsShown() then return nil, "pda_closed" end
+    if menu:GetActiveSection() == "eptNPC" then return nil, "npc_pda" end
+    local item, equipped = actor:active_item(), actor:item_in_slot(8)
+    if not item or not equipped or item:id() ~= equipped:id() then return nil, "pda_not_active" end
+    local section = item:section()
+    if item_device.device_npc_pda and item_device.device_npc_pda[section] then return nil, "npc_pda" end
+    if not item_device.is_device_charged(item) then return nil, "battery_empty" end
+    -- Item/HUD sections and their DLTX overrides live in system.ltx.
+    -- game_ini() is game.ltx and does not contain these sections.
+    local ini = system_ini()
+    local hud = ini:r_string_ex(section, "hud")
+    local alias = hud and ini:r_string_ex(hud, "anm_bore")
+    if not alias or not alias:find("flx_pda_recover_hands", 1, true) then return nil, "animation_unavailable" end
+    if item:get_state() ~= IDLE then return nil, "pda_busy" end
+    if not game.hud_motion_allowed() then return nil, "hands_busy" end
+    return item, hud
+end
+
+function can_request()
+    if running then return false, "recovering" end
+    local now = time_global()
+    if now >= last_request and now - last_request < 2000 then return false, "cooldown" end
+    local item, reason = inspect_target()
+    if not item then return false, reason end
+    return true, "ready"
+end
+
+function request(reason)
+    if running then return false, "recovering" end
+    local now = time_global()
+    if now >= last_request and now - last_request < 2000 then return false, "cooldown" end
+    local item, hud_or_reason = inspect_target()
+    if not item then return false, hud_or_reason end
+    last_request = now
+    running = {state = "recovering", reason = reason or "software_freeze", item_id = item:id(),
+        hud = hud_or_reason, started_at = now, expected_end = now + MOTION_MS,
+        deadline = now + TIMEOUT_MS}
+    -- Native CHudItem plays anm_bore/snd_bore, then automatically returns idle.
+    -- CPda retains its actual device model and live screen throughout.
+    item:switch_state(BORE)
+    -- SwitchState sends a native GE_WPN_STATE_CHANGE event. It may be applied
+    -- after this Lua call returns, so idle here does not mean rejection.
+    return true, "recovering"
+end
+
+function cancel(reason)
+    if not running then return end
+    local actor = db.actor
+    local item = actor and actor:alive() and actor:active_item()
+    local menu = actor and ActorMenu.get_pda_menu()
+    -- Do not queue idle after a close/holster request; that could undo hiding.
+    if item and item:id() == running.item_id and item:get_state() == BORE
+        and menu:IsShown() and menu:GetActiveSection() == "eptDesktop" then
+        item:switch_state(IDLE)
+    end
+    finish("cancelled", reason or "cancelled")
+end
+
+local function animation_end(item, section, motion, state)
+    if not running or not item or item:id() ~= running.item_id then return end
+    if section ~= running.hud or motion ~= "anm_bore" or state ~= BORE then return end
+    -- This callback precedes the engine's normal SwitchState(eIdle).
+    finish("complete", "recovered")
+end
+
+local function update()
+    if not running then return end
+    local actor = db.actor
+    if not actor or not actor:alive() then finish("cancelled", "no_actor"); return end
+    local item = actor:active_item()
+    if not item or item:id() ~= running.item_id then finish("cancelled", "item_changed"); return end
+    if not ActorMenu.get_pda_menu():IsShown() then finish("cancelled", "pda_closed"); return end
+    if not item_device.is_device_charged(item) then finish("cancelled", "battery_empty"); return end
+    local state = item:get_state()
+    local now = time_global()
+    if not running.entered_bore then
+        if state == BORE then
+            running.entered_bore = true
+        elseif state == IDLE and now >= running.started_at and now < running.started_at + 750 then
+            return
+        elseif state == IDLE then
+            finish("failed", "animation_rejected")
+            return
+        end
+    end
+    if state ~= BORE then
+        -- Showing/hiding/other actions own their state; never overwrite them.
+        if state == IDLE and now >= running.expected_end then finish("complete", "recovered")
+        else finish("cancelled", "animation_interrupted") end
+        return
+    end
+    if now >= running.deadline or now < running.started_at then
+        -- Watchdog only restores this same, still-active PDA's bore state.
+        -- Never unhide an item, switch equipment or restore a dead actor.
+        item:switch_state(IDLE)
+        finish("failed", "animation_timeout")
+    end
+end
+
+local function reset()
+    running = nil
+    last = {state = "idle", reason = "ready"}
+    last_request = -10000
+end
+
+function on_game_start()
+    RegisterScriptCallback("actor_on_hud_animation_end", animation_end)
+    RegisterScriptCallback("actor_on_update", update)
+    RegisterScriptCallback("on_game_load", reset)
+end

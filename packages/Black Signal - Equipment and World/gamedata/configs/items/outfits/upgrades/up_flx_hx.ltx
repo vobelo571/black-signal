@@ -1,0 +1,625 @@
+; Private helmet upgrade trees, loaded by stock wildcard in system and item_upgrades.
+[up_sect_firsta_flx_hx_sledopyt]
+cost = 1500
+value = -0.08
+power_loss = -0.005
+inv_weight = -0.08
+
+[up_firsta_flx_hx_sledopyt]
+scheme_index = 0, 0
+known = 1
+effects = up_gr_firstcd_flx_hx_sledopyt
+section = up_sect_firsta_flx_hx_sledopyt
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firsta_flx_hx_sledopyt_name
+description = st_up_firsta_flx_hx_sledopyt_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_sect_firstc_flx_hx_sledopyt]
+cost = 2200
+value = 0.4
+burn_protection = 0.004
+wound_protection = 0.004
+inv_weight = 0.08
+
+[up_firstc_flx_hx_sledopyt]
+scheme_index = 1, 0
+known = 1
+effects = 
+section = up_sect_firstc_flx_hx_sledopyt
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_damage
+name = st_up_firstc_flx_hx_sledopyt_name
+description = st_up_firstc_flx_hx_sledopyt_descr
+icon = ui_inGame2_upgrade_outfit_wound_1
+
+[up_gr_firstab_flx_hx_sledopyt]
+elements = up_firsta_flx_hx_sledopyt
+
+[up_gr_firstcd_flx_hx_sledopyt]
+elements = up_firstc_flx_hx_sledopyt
+
+[up_sect_firsta_flx_hx_gorn]
+cost = 2600
+value = -0.05
+power_loss = -0.007
+inv_weight = -0.05
+
+[up_firsta_flx_hx_gorn]
+scheme_index = 0, 0
+known = 1
+effects = up_gr_firstcd_flx_hx_gorn
+section = up_sect_firsta_flx_hx_gorn
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firsta_flx_hx_gorn_name
+description = st_up_firsta_flx_hx_gorn_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_sect_firstc_flx_hx_gorn]
+cost = 4200
+value = 3
+burn_protection = 0.03
+inv_weight = 0.15
+
+[up_firstc_flx_hx_gorn]
+scheme_index = 1, 0
+known = 1
+effects = up_gr_firstef_flx_hx_gorn
+section = up_sect_firstc_flx_hx_gorn
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_thermo
+name = st_up_firstc_flx_hx_gorn_name
+description = st_up_firstc_flx_hx_gorn_descr
+icon = ui_inGame2_upgrade_outfit_burn_1
+
+[up_sect_firstd_flx_hx_gorn]
+cost = 4200
+value = 2
+chemical_burn_protection = 0.02
+radiation_protection = 0.0025
+inv_weight = 0.15
+
+[up_firstd_flx_hx_gorn]
+scheme_index = 1, 1
+known = 1
+effects = up_gr_firstef_flx_hx_gorn
+section = up_sect_firstd_flx_hx_gorn
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_chem
+name = st_up_firstd_flx_hx_gorn_name
+description = st_up_firstd_flx_hx_gorn_descr
+icon = ui_inGame2_upgrade_helm_chem_1
+
+[up_sect_firste_flx_hx_gorn_immunities]
+burn_immunity = -0.01
+strike_immunity = 0
+shock_immunity = 0
+wound_immunity = 0
+wound_2_immunity = 0
+radiation_immunity = 0
+telepatic_immunity = 0
+chemical_burn_immunity = 0
+explosion_immunity = 0
+fire_wound_immunity = 0
+
+[up_sect_firste_flx_hx_gorn]
+cost = 5000
+value = 1
+burn_protection = 0.01
+inv_weight = 0.1
+immunities_sect_add = up_sect_firste_flx_hx_gorn_immunities
+
+[up_firste_flx_hx_gorn]
+scheme_index = 2, 0
+known = 1
+effects = 
+section = up_sect_firste_flx_hx_gorn
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_thermo
+name = st_up_firste_flx_hx_gorn_name
+description = st_up_firste_flx_hx_gorn_descr
+icon = ui_inGame2_upgrade_outfit_burn_1
+
+[up_gr_firstab_flx_hx_gorn]
+elements = up_firsta_flx_hx_gorn
+
+[up_gr_firstcd_flx_hx_gorn]
+elements = up_firstc_flx_hx_gorn, up_firstd_flx_hx_gorn
+
+[up_gr_firstef_flx_hx_gorn]
+elements = up_firste_flx_hx_gorn
+
+[up_sect_firsta_flx_hx_peleng]
+cost = 3000
+value = -0.05
+power_loss = -0.007
+inv_weight = -0.05
+
+[up_firsta_flx_hx_peleng]
+scheme_index = 0, 0
+known = 1
+effects = up_gr_firstcd_flx_hx_peleng
+section = up_sect_firsta_flx_hx_peleng
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firsta_flx_hx_peleng_name
+description = st_up_firsta_flx_hx_peleng_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_sect_firstc_flx_hx_peleng]
+cost = 6000
+value = 2.5
+telepatic_protection = 0.025
+inv_weight = 0.25
+
+[up_firstc_flx_hx_peleng]
+scheme_index = 1, 0
+known = 1
+effects = up_gr_firstef_flx_hx_peleng
+section = up_sect_firstc_flx_hx_peleng
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_psy
+name = st_up_firstc_flx_hx_peleng_name
+description = st_up_firstc_flx_hx_peleng_descr
+icon = ui_inGame2_upgrade_helm_psi_1
+
+[up_sect_firstd_flx_hx_peleng]
+cost = 4000
+value = 2
+chemical_burn_protection = 0.02
+radiation_protection = 0.004
+inv_weight = 0.15
+
+[up_firstd_flx_hx_peleng]
+scheme_index = 1, 1
+known = 1
+effects = up_gr_firstef_flx_hx_peleng
+section = up_sect_firstd_flx_hx_peleng
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_chem
+name = st_up_firstd_flx_hx_peleng_name
+description = st_up_firstd_flx_hx_peleng_descr
+icon = ui_inGame2_upgrade_helm_chem_1
+
+[up_sect_firste_flx_hx_peleng]
+cost = 3400
+value = 0.5
+telepatic_protection = 0.005
+inv_weight = 0.05
+
+[up_firste_flx_hx_peleng]
+scheme_index = 2, 0
+known = 1
+effects = 
+section = up_sect_firste_flx_hx_peleng
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_psy
+name = st_up_firste_flx_hx_peleng_name
+description = st_up_firste_flx_hx_peleng_descr
+icon = ui_inGame2_upgrade_helm_psi_1
+
+[up_gr_firstab_flx_hx_peleng]
+elements = up_firsta_flx_hx_peleng
+
+[up_gr_firstcd_flx_hx_peleng]
+elements = up_firstc_flx_hx_peleng, up_firstd_flx_hx_peleng
+
+[up_gr_firstef_flx_hx_peleng]
+elements = up_firste_flx_hx_peleng
+
+[up_sect_firsta_flx_hx_ssh68]
+cost = 900
+value = -0.05
+power_loss = -0.005
+inv_weight = -0.05
+
+[up_firsta_flx_hx_ssh68]
+scheme_index = 0, 0
+known = 1
+effects = up_gr_firstcd_flx_hx_ssh68
+section = up_sect_firsta_flx_hx_ssh68
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firsta_flx_hx_ssh68_name
+description = st_up_firsta_flx_hx_ssh68_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_sect_firstc_flx_hx_ssh68_immunities]
+burn_immunity = 0
+strike_immunity = 0
+shock_immunity = 0
+wound_immunity = 0
+wound_2_immunity = 0
+radiation_immunity = 0
+telepatic_immunity = 0
+chemical_burn_immunity = 0
+explosion_immunity = -0.012
+fire_wound_immunity = -0.008
+
+[up_sect_firstc_flx_hx_ssh68]
+cost = 1600
+value = 10
+inv_weight = 0.02
+immunities_sect_add = up_sect_firstc_flx_hx_ssh68_immunities
+
+[up_firstc_flx_hx_ssh68]
+scheme_index = 1, 0
+known = 1
+effects = 
+section = up_sect_firstc_flx_hx_ssh68
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_durability
+name = st_up_firstc_flx_hx_ssh68_name
+description = st_up_firstc_flx_hx_ssh68_descr
+icon = ui_inGame2_upgrade_outfit_durability_1
+
+[up_gr_firstab_flx_hx_ssh68]
+elements = up_firsta_flx_hx_ssh68
+
+[up_gr_firstcd_flx_hx_ssh68]
+elements = up_firstc_flx_hx_ssh68
+
+[up_sect_firsta_flx_hx_zsh12m]
+cost = 2200
+value = -0.05
+power_loss = -0.01
+inv_weight = -0.05
+
+[up_firsta_flx_hx_zsh12m]
+scheme_index = 0, 0
+known = 1
+effects = up_gr_firstcd_flx_hx_zsh12m
+section = up_sect_firsta_flx_hx_zsh12m
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firsta_flx_hx_zsh12m_name
+description = st_up_firsta_flx_hx_zsh12m_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_sect_firstc_flx_hx_zsh12m_immunities]
+burn_immunity = 0
+strike_immunity = 0
+shock_immunity = 0
+wound_immunity = 0
+wound_2_immunity = 0
+radiation_immunity = 0
+telepatic_immunity = 0
+chemical_burn_immunity = 0
+explosion_immunity = -0.01
+fire_wound_immunity = -0.007
+
+[up_sect_firstc_flx_hx_zsh12m]
+cost = 3000
+value = 10
+inv_weight = 0.05
+immunities_sect_add = up_sect_firstc_flx_hx_zsh12m_immunities
+
+[up_firstc_flx_hx_zsh12m]
+scheme_index = 1, 0
+known = 1
+effects = up_gr_firstef_flx_hx_zsh12m
+section = up_sect_firstc_flx_hx_zsh12m
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_durability
+name = st_up_firstc_flx_hx_zsh12m_name
+description = st_up_firstc_flx_hx_zsh12m_descr
+icon = ui_inGame2_upgrade_outfit_durability_1
+
+[up_sect_firstd_flx_hx_zsh12m]
+cost = 3300
+value = 3
+hit_fraction_actor = -0.03
+explosion_protection = 0.015
+inv_weight = 0.15
+
+[up_firstd_flx_hx_zsh12m]
+scheme_index = 1, 1
+known = 1
+effects = up_gr_firstef_flx_hx_zsh12m
+section = up_sect_firstd_flx_hx_zsh12m
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_armor
+name = st_up_firstd_flx_hx_zsh12m_name
+description = st_up_firstd_flx_hx_zsh12m_descr
+icon = ui_inGame2_upgrade_outfit_armour_1
+
+[up_sect_firste_flx_hx_zsh12m]
+cost = 3000
+value = -0.08
+inv_weight = -0.08
+power_loss = -0.005
+
+[up_firste_flx_hx_zsh12m]
+scheme_index = 2, 0
+known = 1
+effects = 
+section = up_sect_firste_flx_hx_zsh12m
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firste_flx_hx_zsh12m_name
+description = st_up_firste_flx_hx_zsh12m_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_gr_firstab_flx_hx_zsh12m]
+elements = up_firsta_flx_hx_zsh12m
+
+[up_gr_firstcd_flx_hx_zsh12m]
+elements = up_firstc_flx_hx_zsh12m, up_firstd_flx_hx_zsh12m
+
+[up_gr_firstef_flx_hx_zsh12m]
+elements = up_firste_flx_hx_zsh12m
+
+[up_sect_firsta_flx_hx_pasgt]
+cost = 2100
+value = -0.05
+power_loss = -0.005
+inv_weight = -0.05
+
+[up_firsta_flx_hx_pasgt]
+scheme_index = 0, 0
+known = 1
+effects = up_gr_firstcd_flx_hx_pasgt
+section = up_sect_firsta_flx_hx_pasgt
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firsta_flx_hx_pasgt_name
+description = st_up_firsta_flx_hx_pasgt_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_sect_firstc_flx_hx_pasgt_immunities]
+burn_immunity = 0
+strike_immunity = 0
+shock_immunity = 0
+wound_immunity = 0
+wound_2_immunity = 0
+radiation_immunity = 0
+telepatic_immunity = 0
+chemical_burn_immunity = 0
+explosion_immunity = -0.01
+fire_wound_immunity = -0.006
+
+[up_sect_firstc_flx_hx_pasgt]
+cost = 3200
+value = 10
+immunities_sect_add = up_sect_firstc_flx_hx_pasgt_immunities
+
+[up_firstc_flx_hx_pasgt]
+scheme_index = 1, 0
+known = 1
+effects = 
+section = up_sect_firstc_flx_hx_pasgt
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_durability
+name = st_up_firstc_flx_hx_pasgt_name
+description = st_up_firstc_flx_hx_pasgt_descr
+icon = ui_inGame2_upgrade_outfit_durability_1
+
+[up_gr_firstab_flx_hx_pasgt]
+elements = up_firsta_flx_hx_pasgt
+
+[up_gr_firstcd_flx_hx_pasgt]
+elements = up_firstc_flx_hx_pasgt
+
+[up_sect_firsta_flx_hx_altyn]
+cost = 2700
+value = -0.05
+power_loss = -0.01
+inv_weight = -0.05
+
+[up_firsta_flx_hx_altyn]
+scheme_index = 0, 0
+known = 1
+effects = up_gr_firstcd_flx_hx_altyn
+section = up_sect_firsta_flx_hx_altyn
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firsta_flx_hx_altyn_name
+description = st_up_firsta_flx_hx_altyn_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_sect_firstc_flx_hx_altyn_immunities]
+burn_immunity = 0
+strike_immunity = 0
+shock_immunity = 0
+wound_immunity = 0
+wound_2_immunity = 0
+radiation_immunity = 0
+telepatic_immunity = 0
+chemical_burn_immunity = 0
+explosion_immunity = -0.01
+fire_wound_immunity = -0.007
+
+[up_sect_firstc_flx_hx_altyn]
+cost = 3800
+value = 10
+inv_weight = 0.05
+immunities_sect_add = up_sect_firstc_flx_hx_altyn_immunities
+
+[up_firstc_flx_hx_altyn]
+scheme_index = 1, 0
+known = 1
+effects = up_gr_firstef_flx_hx_altyn
+section = up_sect_firstc_flx_hx_altyn
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_durability
+name = st_up_firstc_flx_hx_altyn_name
+description = st_up_firstc_flx_hx_altyn_descr
+icon = ui_inGame2_upgrade_outfit_durability_1
+
+[up_sect_firstd_flx_hx_altyn]
+cost = 4200
+value = 3.5
+hit_fraction_actor = -0.035
+explosion_protection = 0.02
+inv_weight = 0.2
+
+[up_firstd_flx_hx_altyn]
+scheme_index = 1, 1
+known = 1
+effects = up_gr_firstef_flx_hx_altyn
+section = up_sect_firstd_flx_hx_altyn
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_armor
+name = st_up_firstd_flx_hx_altyn_name
+description = st_up_firstd_flx_hx_altyn_descr
+icon = ui_inGame2_upgrade_outfit_armour_1
+
+[up_sect_firste_flx_hx_altyn]
+cost = 3500
+value = -0.1
+inv_weight = -0.1
+
+[up_firste_flx_hx_altyn]
+scheme_index = 2, 0
+known = 1
+effects = 
+section = up_sect_firste_flx_hx_altyn
+precondition_functor = inventory_upgrades.precondition_functor_a
+precondition_parameter = a & b
+effect_functor = inventory_upgrades.effect_functor_a
+effect_parameter = something_here
+prereq_functor = inventory_upgrades.prereq_functor_a
+prereq_tooltip_functor = inventory_upgrades.prereq_tooltip_functor_a
+prereq_params = 
+property = prop_weightoutfit
+name = st_up_firste_flx_hx_altyn_name
+description = st_up_firste_flx_hx_altyn_descr
+icon = ui_inGame2_upgrade_outfit_weight_1
+
+[up_gr_firstab_flx_hx_altyn]
+elements = up_firsta_flx_hx_altyn
+
+[up_gr_firstcd_flx_hx_altyn]
+elements = up_firstc_flx_hx_altyn, up_firstd_flx_hx_altyn
+
+[up_gr_firstef_flx_hx_altyn]
+elements = up_firste_flx_hx_altyn
+

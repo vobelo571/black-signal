@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_boot_brand">
+    <text>NET / 07</text>
+  </string>
+  <string id="st_flx_boot_subtitle">
+    <text>FIELD TERMINAL</text>
+  </string>
+  <string id="st_flx_boot_power">
+    <text>Powering on...</text>
+  </string>
+  <string id="st_flx_boot_backlight">
+    <text>Display backlight...</text>
+  </string>
+  <string id="st_flx_boot_link">
+    <text>Connecting modules...</text>
+  </string>
+  <string id="st_flx_boot_ready">
+    <text>Loading desktop...</text>
+  </string>
+  <string id="st_flx_boot_footer">
+    <text>LOCAL SYSTEM  /  PDA</text>
+  </string>
+</string_table>

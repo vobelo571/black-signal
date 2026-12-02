@@ -1,0 +1,50 @@
+-- Suppress the native 2D HUD while the physical PDA occupies the screen.
+-- Never changes console settings, actor flags, godmode, or HUD-weapon visibility.
+local saved
+local restore_pending = false
+local OFFSCREEN = -16384
+local function current_main()
+    if not db.actor or not ActorMenu or not ActorMenu.get_maingame then return nil end
+    return ActorMenu.get_maingame()
+end
+local function restore()
+    if not saved then restore_pending=false;return end
+    local main = current_main()
+    if not main then return end
+    main:SetWndPos(vector2():set(saved.x, saved.y))
+    main:Show(saved.shown)
+    if main.UIZoneMap and saved.map_disabled ~= nil then main.UIZoneMap.disabled=saved.map_disabled end
+    saved, restore_pending = nil, false
+end
+function update(menu)
+    if restore_pending then restore() end
+    local shown = db.actor and menu and menu:IsShown()
+    if not shown then restore();return end
+    local main = current_main()
+    if not main then return end
+    if not saved then
+        local pos = main:GetWndPos()
+        saved={x=pos.x,y=pos.y,shown=main:IsShown(),
+            map_disabled=main.UIZoneMap and main.UIZoneMap.disabled}
+    end
+    -- UIMainIngameWnd::Draw bypasses its own Show flag. Move only this native
+    -- parent offscreen too; its HUD children inherit the transform. The minimap
+    -- has a separate Render path, explicitly guarded by its exported disabled.
+    main:Show(false)
+    main:SetWndPos(vector2():set(OFFSCREEN, OFFSCREEN))
+    if main.UIZoneMap then main.UIZoneMap.disabled=true end
+end
+function release() restore() end
+function is_active() return saved ~= nil end
+local function on_load()
+    -- Keep numeric snapshots, not stale native window userdata, across loading.
+    restore_pending = saved ~= nil
+end
+function on_game_start()
+    RegisterScriptCallback("on_screen_resolution_changed",function()
+        -- A new native HUD starts with its own layout and visibility defaults.
+        saved=nil;restore_pending=false
+    end)
+    RegisterScriptCallback("on_game_load", on_load)
+    RegisterScriptCallback("actor_on_first_update", function() if restore_pending then restore() end end)
+end

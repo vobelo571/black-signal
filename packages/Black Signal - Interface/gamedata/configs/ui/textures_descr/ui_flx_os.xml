@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<w>
+  <file name="ui\flx_os\surfaces">
+    <texture id="ui_flx_os_shell" x="0" y="0" width="819" height="768" />
+    <texture id="ui_flx_os_wallpaper" x="850" y="0" width="768" height="650" />
+    <texture id="ui_flx_os_tile_e" x="850" y="670" width="170" height="140" />
+    <texture id="ui_flx_os_dock_e" x="850" y="825" width="170" height="30" />
+    <texture id="ui_flx_os_tile_h" x="1030" y="670" width="170" height="140" />
+    <texture id="ui_flx_os_dock_h" x="1030" y="825" width="170" height="30" />
+    <texture id="ui_flx_os_tile_t" x="1210" y="670" width="170" height="140" />
+    <texture id="ui_flx_os_dock_t" x="1210" y="825" width="170" height="30" />
+    <texture id="ui_flx_os_tile_d" x="1390" y="670" width="170" height="140" />
+    <texture id="ui_flx_os_dock_d" x="1390" y="825" width="170" height="30" />
+    <texture id="ui_flx_os_icon_app" x="512" y="850" width="60" height="60" />
+    <texture id="ui_flx_os_panel" x="1650" y="0" width="64" height="64" />
+    <texture id="ui_flx_os_panel_lt" x="1650" y="0" width="2" height="2" />
+    <texture id="ui_flx_os_panel_t" x="1652" y="0" width="60" height="2" />
+    <texture id="ui_flx_os_panel_rt" x="1712" y="0" width="2" height="2" />
+    <texture id="ui_flx_os_panel_l" x="1650" y="2" width="2" height="60" />
+    <texture id="ui_flx_os_panel_back" x="1652" y="2" width="60" height="60" />
+    <texture id="ui_flx_os_panel_r" x="1712" y="2" width="2" height="60" />
+    <texture id="ui_flx_os_panel_lb" x="1650" y="62" width="2" height="2" />
+    <texture id="ui_flx_os_panel_b" x="1652" y="62" width="60" height="2" />
+    <texture id="ui_flx_os_panel_rb" x="1712" y="62" width="2" height="2" />
+    <texture id="ui_flx_os_home_e" x="1650" y="100" width="23" height="570" />
+    <texture id="ui_flx_os_home_h" x="1680" y="100" width="23" height="570" />
+    <texture id="ui_flx_os_home_t" x="1710" y="100" width="23" height="570" />
+    <texture id="ui_flx_os_home_d" x="1740" y="100" width="23" height="570" />
+  </file>
+  <file name="ui\flx_os\pictograms">
+    <texture id="ui_flx_os_icon_map" x="0" y="0" width="443" height="443" />
+    <texture id="ui_flx_os_icon_contracts" x="443" y="0" width="444" height="443" />
+    <texture id="ui_flx_os_icon_ranking" x="887" y="0" width="443" height="443" />
+    <texture id="ui_flx_os_icon_factions" x="1330" y="0" width="444" height="443" />
+    <texture id="ui_flx_os_icon_contacts" x="0" y="443" width="443" height="444" />
+    <texture id="ui_flx_os_icon_knowledge" x="443" y="443" width="444" height="444" />
+    <texture id="ui_flx_os_icon_music" x="887" y="443" width="443" height="444" />
+    <texture id="ui_flx_os_icon_journal" x="1330" y="443" width="444" height="444" />
+  </file>
+</w>

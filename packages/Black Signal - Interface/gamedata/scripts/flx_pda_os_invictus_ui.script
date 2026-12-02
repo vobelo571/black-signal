@@ -1,0 +1,108 @@
+-- Presentation only: the snapshot module owns all achievement rules.
+local statuses={achieved=true,failed=true,eligible=true,in_progress=true,unknown=true,not_eligible=true}
+local row_ids={story=true,ironman=true,gameplay=true,economy=true,debug=true,afterglow=true}
+local row_states={pass=true,pending=true,fail=true,unknown=true}
+local normal_fields={"location","map_preview","faction_identity","forecast_surge","forecast_psi"}
+local function tr(key) return game.translate_string("st_flx_inv_"..key) end
+local function enabled()
+    return not flx_pda_os_mcm or not flx_pda_os_mcm.invictus_enabled or flx_pda_os_mcm.invictus_enabled()
+end
+local function safe_translation(key)
+    local value=tr(key)
+    if value=="st_flx_inv_"..key then return tr("reason_unknown") end
+    return value
+end
+local function visibility(owner)
+    local view=owner.invictus_view
+    local expanded=view.enabled and view.expanded
+    view.button:Show(view.enabled);view.button:Enable(view.enabled)
+    view.title:Show(expanded);view.scroll:Show(expanded);view.scroll:Enable(expanded)
+    -- Preserve only visibility, never compare native CUI userdata for equality.
+    if expanded and not view.saved_visibility then
+        view.saved_visibility={}
+        for _,key in ipairs(normal_fields) do
+            local control=owner[key]
+            if control then view.saved_visibility[key]=control:IsShown() end
+        end
+    end
+    if expanded then
+        for _,key in ipairs(normal_fields) do if owner[key] then owner[key]:Show(false) end end
+    elseif view.saved_visibility then
+        for key,shown in pairs(view.saved_visibility) do
+            if owner[key] then owner[key]:Show(key~="map_preview" and shown or (shown and not owner.dashboard_map_missing)) end
+        end
+        view.saved_visibility=nil
+    end
+end
+function init(owner)
+    if owner.invictus_view then return end
+    local xml=CScriptXmlInit();xml:ParseFile("flx_pda_os_invictus.xml")
+    local view={enabled=false,expanded=false};owner.invictus_view=view
+    view.button=xml:Init3tButton("invictus_button",owner)
+    view.title=xml:InitTextWnd("invictus_title",owner);view.title:Enable(false)
+    view.scroll=xml:InitScrollView("invictus_scroll",owner)
+    -- Attach once to the scroll, not to owner as well; scroll owns its child.
+    view.body=xml:InitTextWnd("invictus_body",nil);view.body:Enable(false)
+    view.scroll:AddWindow(view.body,true)
+    owner:Register(view.button,"flx_invictus")
+    owner:AddCallback("flx_invictus",ui_events.BUTTON_CLICKED,function()
+        if not view.enabled then return end
+        if flx_pda_os_events and flx_pda_os_events.is_active() then return end
+        if flx_pda_os_boot and flx_pda_os_boot.is_active() then return end
+        view.expanded=not view.expanded
+        if view.expanded then view.scroll:ScrollToBegin() end
+        view.button:TextControl():SetText(view.expanded and tr("back") or view.summary or tr("title"))
+        visibility(owner)
+    end,owner)
+    visibility(owner)
+end
+local function refresh(owner)
+    local view=owner.invictus_view
+    local snapshot={status="unknown",rows={},reasons={}}
+    if flx_pda_os_invictus and type(flx_pda_os_invictus.snapshot)=="function" then
+        local ok,result=pcall(flx_pda_os_invictus.snapshot)
+        if ok and type(result)=="table" then snapshot=result end
+    end
+    local status=statuses[snapshot.status] and snapshot.status or "unknown"
+    view.summary=tr("title")..": "..tr(status)
+    view.button:TextControl():SetText(view.expanded and tr("back") or view.summary)
+    -- CUILines parses the literal backslash-n token, not ASCII line feeds.
+    local newline="\\n"
+    local lines={tr(status),""}
+    for _,row in ipairs(snapshot.rows or {}) do
+        if row_ids[row.id] then
+            local state=row_states[row.status] and row.status or "unknown"
+            lines[#lines+1]=tr("row_"..row.id)..newline..tr(state)..newline
+        end
+    end
+    if #(snapshot.reasons or {})>0 then
+        lines[#lines+1]=tr("reasons")
+        for _,reason in ipairs(snapshot.reasons) do lines[#lines+1]=safe_translation("reason_"..tostring(reason))..newline end
+    end
+    local text=table.concat(lines,newline)
+    if text~=view.last_text then
+        view.body:SetText(text);view.body:AdjustHeightToText()
+        -- Force native scroll extent recalculation via its exported methods.
+        -- Disable auto-delete while detaching; reattach same live child safely.
+        view.body:SetAutoDelete(false);view.scroll:RemoveWindow(view.body)
+        view.scroll:AddWindow(view.body,true);view.scroll:ScrollToBegin()
+        view.last_text=text
+    end
+    if flx_pda_os_theme then
+        flx_pda_os_theme.apply_button(view.button,"accent")
+        flx_pda_os_theme.apply_text(view.title,"accent")
+        flx_pda_os_theme.apply_text(view.body,"text")
+    end
+end
+function update(owner)
+    local view=owner.invictus_view
+    if not view then return end
+    local now=time_global()
+    if not view.next_poll or now>=view.next_poll then
+        view.enabled=enabled()
+        if not view.enabled then view.expanded=false else refresh(owner) end
+        view.next_poll=now+1000
+    end
+    -- Re-hide only the card controls: map fitting/desktop refresh may show them.
+    visibility(owner)
+end

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_jobs_connecting">
+    <text>Приём заказов…</text>
+  </string>
+  <string id="st_flx_jobs_loading">
+    <text>Приём заказов  /  %d из %d</text>
+  </string>
+  <string id="st_flx_jobs_ready">
+    <text>Доступно заказов: %d</text>
+  </string>
+  <string id="st_flx_jobs_empty">
+    <text>Поблизости нет новых заказов</text>
+  </string>
+  <string id="st_flx_jobs_refresh">
+    <text>Обновить список</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_category">
+    <text>К сдаче</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_ready">
+    <text>Готово к сдаче: %d</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_empty">
+    <text>Поблизости нет заданий к сдаче</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_disabled">
+    <text>Сдача через КПК отключена в MCM / Доска заданий</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_changed">
+    <text>Задание больше нельзя сдать через КПК</text>
+  </string>
+  <string id="st_flx_jobs_action_accept">
+    <text>Взять</text>
+  </string>
+  <string id="st_flx_jobs_action_turn_in">
+    <text>Сдать</text>
+  </string>
+  <string id="st_flx_jobs_action_cancel">
+    <text>Отменить</text>
+  </string>
+</string_table>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_app_title_tasks">
+    <text>Карта и задачи</text>
+  </string>
+  <string id="st_flx_app_title_taskboard">
+    <text>Доска заказов</text>
+  </string>
+  <string id="st_flx_app_title_ranking">
+    <text>Сталкеры и статистика</text>
+  </string>
+  <string id="st_flx_app_title_relations">
+    <text>Группировки и рейтинг</text>
+  </string>
+  <string id="st_flx_app_title_contacts">
+    <text>Контакты</text>
+  </string>
+  <string id="st_flx_app_title_encyclopedia">
+    <text>База знаний</text>
+  </string>
+  <string id="st_flx_app_title_radio">
+    <text>Личная музыка</text>
+  </string>
+  <string id="st_flx_app_title_logs">
+    <text>Журнал событий</text>
+  </string>
+  <string id="st_flx_app_knowledge_guidance">
+    <text>Выберите раздел слева, затем статью.\n\nЗдесь появятся текст и иллюстрации из справочника.</text>
+  </string>
+  <string id="st_flx_app_ranking_leaders">
+    <text>ЛИДЕРЫ РЕЙТИНГА</text>
+  </string>
+  <string id="st_flx_app_music_subtitle">
+    <text>Музыка из личной коллекции</text>
+  </string>
+  <string id="st_flx_app_music_current">
+    <text>ТЕКУЩИЙ ТРЕК</text>
+  </string>
+</string_table>

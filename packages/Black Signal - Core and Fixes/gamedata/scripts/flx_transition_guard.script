@@ -1,0 +1,173 @@
+-- MECH-003. A one-use, engine-memory ticket distinguishes a real inter-level
+-- autosave/load from ordinary loads (including reloading that same autosave).
+-- pSettings survives Lua VM recreation; no system.ltx or other file is saved.
+local SECTION = "flx_mechanics_transition_runtime"
+local KEY = "ticket"
+local SAVE_KEY = "flx_transition_guard_ticket"
+local WINDOW_MS = 3000
+local TICKET_TTL_MS = 300000
+local receipt, deadline, started, issued_ticket, issued_frame
+local sequence = 0
+local installed = false
+
+local function read_ticket()
+    local ini = system_ini()
+    if ini:section_exist(SECTION) and ini:line_exist(SECTION, KEY) then
+        return ini:r_string(SECTION, KEY)
+    end
+end
+
+local function write_ticket(value)
+    local ini = system_ini()
+    -- Engine pSettings is constructed read-only (x_ray.cpp). Restore that
+    -- invariant even if a Lua-side write fails. Never enable save_at_end.
+    ini:set_readonly(false)
+    local ok, err = pcall(function()
+        if ini:section_exist(SECTION) and ini:line_exist(SECTION, KEY) then
+            ini:remove_line(SECTION, KEY)
+        end
+        if value then ini:w_string(SECTION, KEY, value) end
+    end)
+    ini:set_readonly(true)
+    if not ok then error(err) end
+end
+
+local function reset_window()
+    receipt, deadline, started = nil, nil, nil
+end
+
+local function destination()
+    local sim = alife()
+    local actor = sim and sim:actor()
+    if not actor then return end
+    local graph = game_graph()
+    local gvid = actor.m_game_vertex_id
+    if not graph:valid_vertex_id(gvid) then return end
+    return sim:level_id(), graph:vertex(gvid):level_id()
+end
+
+function save_state(data)
+    -- Server change_level writes the destination into the server actor before
+    -- saving. This is also the base level_changing() predicate. Neither a
+    -- normal save nor an in-level teleport satisfies it.
+    data[SAVE_KEY] = nil
+    local source, target = destination()
+    if source and target and source ~= target then
+        sequence = sequence + 1
+        issued_ticket = string.format("%d:%d:%d:%d:%d", source, target,
+            device():time_continual(), os.time(), sequence)
+        issued_frame = device().frame
+        write_ticket(issued_ticket)
+        data[SAVE_KEY] = issued_ticket
+    else
+        issued_ticket = nil
+        write_ticket(nil)
+    end
+end
+
+function load_state(data)
+    reset_window()
+    issued_ticket = nil
+    local ticket = read_ticket()
+    write_ticket(nil) -- Consume before checking: failed/mismatched loads fail closed.
+    if not ticket or ticket ~= data[SAVE_KEY] then return end
+    local source, target, issued = ticket:match("^(%d+):(%d+):(%d+):%d+:%d+$")
+    source, target, issued = tonumber(source), tonumber(target), tonumber(issued)
+    if not (source and target and issued) or source == target then return end
+    local age = device():time_continual() - issued
+    if age < 0 or age > TICKET_TTL_MS then return end
+    receipt = {target = target}
+end
+
+function actor_on_first_update()
+    -- A new game has no load_state event. Discard an interrupted transition's
+    -- ticket there as well. Ordinary loads already consumed it in load_state.
+    write_ticket(nil)
+    issued_ticket = nil
+    if receipt and alife():level_id() ~= receipt.target then reset_window() end
+end
+
+local function update_window()
+    if receipt then
+        if not db.actor or not db.actor:alive() then return false end
+        if alife():level_id() ~= receipt.target then reset_window(); return false end
+        if device().precache_frame > 0 or device():is_paused() then return false end
+        started = time_global()
+        deadline = started + WINDOW_MS
+        receipt = nil
+    end
+    if not deadline then return false end
+    local now = time_global()
+    if now < started or now >= deadline then reset_window(); return false end
+    return db.actor and db.actor:alive() or false
+end
+
+function actor_on_update()
+    -- A failed/cancelled transfer that resumes source-level simulation must
+    -- not leave a ticket capable of arming a later manually loaded autosave.
+    -- Reconnect is deferred by the engine, so the tail of the issuing frame
+    -- and the following frame may still update the old actor.
+    if issued_ticket and device().frame > issued_frame + 1 then
+        write_ticket(nil)
+        issued_ticket = nil
+    end
+    update_window()
+end
+
+function cancel_on_attack()
+    reset_window()
+end
+
+function on_key(key)
+    local action = dik_to_bind(key)
+    if action == key_bindings.kWPN_FIRE then
+        cancel_on_attack()
+    elseif action == key_bindings.kWPN_ZOOM and db.actor then
+        local item = db.actor:active_item()
+        if item and IsMelee(item) then cancel_on_attack() end
+    end
+end
+
+function should_block_hit(shit, bone_id)
+    if not update_window() or not shit or not shit.power or shit.power <= 0 then return false end
+    local who = shit.draftsman
+    if not who or who:id() == db.actor:id() then return false end
+    if not (IsStalker(who) or IsMonster(who)) then return false end
+    -- Damage attributed to an NPC/mutant must also be an attack type. Leave
+    -- radiation, fire, shock, chemistry, falls and actor-authored effects alone.
+    local kind = shit.type
+    return kind == hit.fire_wound or kind == hit.wound or kind == hit.wound_2
+        or kind == hit.strike or kind == hit.explosion or kind == hit.telepatic
+end
+
+function actor_on_before_hit(shit, bone_id, flags)
+    if should_block_hit(shit, bone_id) then flags.ret_value = false end
+end
+
+function actor_on_net_destroy()
+    reset_window()
+    -- Do not clear the engine-owned outgoing ticket: the next VM consumes it.
+    issued_ticket = nil
+end
+
+function on_game_start()
+    if installed then return end
+    installed = true
+    local original = _G.CActor__BeforeHitCallback
+    -- Filter before callback dispatch: GAMMA scripts can apply direct health/
+    -- body-part damage before the final flags.ret_value is inspected.
+    _G.CActor__BeforeHitCallback = function(actor, shit, bone_id)
+        if should_block_hit(shit, bone_id) then return false end
+        return original(actor, shit, bone_id)
+    end
+    RegisterScriptCallback("save_state", save_state)
+    RegisterScriptCallback("load_state", load_state)
+    RegisterScriptCallback("actor_on_first_update", actor_on_first_update)
+    RegisterScriptCallback("actor_on_update", actor_on_update)
+    RegisterScriptCallback("actor_on_net_destroy", actor_on_net_destroy)
+    RegisterScriptCallback("actor_on_before_hit", actor_on_before_hit)
+    RegisterScriptCallback("actor_on_weapon_before_fire", cancel_on_attack)
+    RegisterScriptCallback("actor_on_weapon_fired", cancel_on_attack)
+    RegisterScriptCallback("on_key_press", on_key)
+    RegisterScriptCallback("on_key_hold", on_key)
+end

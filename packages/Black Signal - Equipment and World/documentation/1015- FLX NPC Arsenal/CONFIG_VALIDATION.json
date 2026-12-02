@@ -1,0 +1,1263 @@
+{
+  "version": "1.2.5",
+  "result": "PASS_WITH_BLOCKED_VARIANTS",
+  "game_launched": false,
+  "base_models": 367,
+  "base_models_passed": 367,
+  "scope_variants": 3599,
+  "total_sections": 3966,
+  "field_checks": 2309647,
+  "required_field_regressions": 109,
+  "related_section_regressions": 7,
+  "parser_regressions": 7,
+  "blocked_variants": [
+    "wpn_ak12_marchf",
+    "wpn_m4_ru556_rmr"
+  ],
+  "unexpected_blocked_variants": [],
+  "error_count": 121,
+  "affected_sections": 2,
+  "errors_by_key": {
+    "control_inertion_factor": 2,
+    "cam_relax_speed": 2,
+    "cam_max_angle": 2,
+    "cam_max_angle_horz": 2,
+    "cam_step_angle_horz": 2,
+    "cam_dispersion": 2,
+    "PDM_disp_base": 2,
+    "PDM_disp_vel_factor": 2,
+    "PDM_disp_accel_factor": 2,
+    "PDM_disp_crouch": 2,
+    "PDM_disp_crouch_no_acc": 2,
+    "fire_dispersion_condition_factor": 2,
+    "misfire_start_condition": 2,
+    "misfire_end_prob": 2,
+    "hit_impulse": 2,
+    "zoom_rotate_time": 2,
+    "class": 2,
+    "visual": 2,
+    "hud": 4,
+    "inv_name": 2,
+    "inv_name_short": 2,
+    "ammo_class": 2,
+    "description": 2,
+    "slot": 2,
+    "animation_slot": 2,
+    "ammo_elapsed": 2,
+    "ammo_mag_size": 2,
+    "hand_dependence": 2,
+    "inv_grid_x": 1,
+    "inv_grid_y": 2,
+    "inv_grid_width": 2,
+    "inv_grid_height": 2,
+    "inv_weight": 2,
+    "cost": 2,
+    "min_radius": 2,
+    "max_radius": 2,
+    "condition_shot_dec": 2,
+    "fire_dispersion_base": 2,
+    "fire_point": 2,
+    "position": 2,
+    "orientation": 2,
+    "rpm": 2,
+    "bullet_speed": 2,
+    "fire_distance": 2,
+    "hit_type": 2,
+    "scope_status": 2,
+    "silencer_status": 2,
+    "grenade_launcher_status": 2,
+    "default_to_ruck": 2,
+    "sprint_allowed": 2,
+    "zoom_enabled": 2,
+    "use_first_bullet": 2,
+    "hit_power": 2,
+    "hit_power_critical": 2,
+    "immunities_sect": 2,
+    "light_range": 2,
+    "light_var_color": 2,
+    "light_var_range": 2,
+    "light_time": 2,
+    "light_color": 2
+  },
+  "errors": [
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "control_inertion_factor",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "cam_relax_speed",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "cam_max_angle",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "cam_max_angle_horz",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "cam_step_angle_horz",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "cam_dispersion",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "PDM_disp_base",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "PDM_disp_vel_factor",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "PDM_disp_accel_factor",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "PDM_disp_crouch",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "PDM_disp_crouch_no_acc",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "fire_dispersion_condition_factor",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "misfire_start_condition",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "misfire_end_prob",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "hit_impulse",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "zoom_rotate_time",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "class",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "visual",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "hud",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "inv_name",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "inv_name_short",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "ammo_class",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "description",
+      "value": null,
+      "problem": "missing or invalid present",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "slot",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "animation_slot",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "ammo_elapsed",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "ammo_mag_size",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "hand_dependence",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "inv_grid_x",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "inv_grid_y",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "inv_grid_width",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "inv_grid_height",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "inv_weight",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "cost",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "min_radius",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "max_radius",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "condition_shot_dec",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "fire_dispersion_base",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "fire_point",
+      "value": null,
+      "problem": "missing or invalid vec3",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "position",
+      "value": null,
+      "problem": "missing or invalid vec3",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "orientation",
+      "value": null,
+      "problem": "missing or invalid vec3",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "rpm",
+      "value": null,
+      "problem": "missing or invalid positive",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "bullet_speed",
+      "value": null,
+      "problem": "missing or invalid positive",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "fire_distance",
+      "value": null,
+      "problem": "missing or invalid positive",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "hit_type",
+      "value": null,
+      "problem": "missing or invalid hit_type",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "scope_status",
+      "value": null,
+      "problem": "missing or invalid status",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "silencer_status",
+      "value": null,
+      "problem": "missing or invalid status",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "grenade_launcher_status",
+      "value": null,
+      "problem": "missing or invalid status",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "default_to_ruck",
+      "value": null,
+      "problem": "missing or invalid bool",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "sprint_allowed",
+      "value": null,
+      "problem": "missing or invalid bool",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "zoom_enabled",
+      "value": null,
+      "problem": "missing or invalid bool",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "use_first_bullet",
+      "value": null,
+      "problem": "missing or invalid bool",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "hit_power",
+      "value": null,
+      "problem": "missing or invalid floatlist",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "hit_power_critical",
+      "value": null,
+      "problem": "missing or invalid floatlist",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "immunities_sect",
+      "value": null,
+      "problem": "missing or invalid section",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "hud",
+      "value": null,
+      "problem": "missing HUD section",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "light_range",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "light_var_color",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "light_var_range",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "light_time",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "section": "wpn_ak12_marchf",
+      "key": "light_color",
+      "value": null,
+      "problem": "missing or invalid vec3",
+      "source": "D:\\GAMMA\\mods\\Burn's Optimised World Models\\gamedata\\configs\\mod_system_zzzzzzzz_burn_world_models.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "control_inertion_factor",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "cam_relax_speed",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "cam_max_angle",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "cam_max_angle_horz",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "cam_step_angle_horz",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "cam_dispersion",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "PDM_disp_base",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "PDM_disp_vel_factor",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "PDM_disp_accel_factor",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "PDM_disp_crouch",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "PDM_disp_crouch_no_acc",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "fire_dispersion_condition_factor",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "misfire_start_condition",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "misfire_end_prob",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "hit_impulse",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "zoom_rotate_time",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "class",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "visual",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "hud",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "inv_name",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "inv_name_short",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "ammo_class",
+      "value": null,
+      "problem": "missing or invalid string",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "description",
+      "value": null,
+      "problem": "missing or invalid present",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "slot",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "animation_slot",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "ammo_elapsed",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "ammo_mag_size",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "hand_dependence",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "inv_grid_y",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "inv_grid_width",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "inv_grid_height",
+      "value": null,
+      "problem": "missing or invalid integer",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "inv_weight",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "cost",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "min_radius",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "max_radius",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "condition_shot_dec",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "fire_dispersion_base",
+      "value": null,
+      "problem": "missing or invalid nonnegative",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "fire_point",
+      "value": null,
+      "problem": "missing or invalid vec3",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "position",
+      "value": null,
+      "problem": "missing or invalid vec3",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "orientation",
+      "value": null,
+      "problem": "missing or invalid vec3",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "rpm",
+      "value": null,
+      "problem": "missing or invalid positive",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "bullet_speed",
+      "value": null,
+      "problem": "missing or invalid positive",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "fire_distance",
+      "value": null,
+      "problem": "missing or invalid positive",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "hit_type",
+      "value": null,
+      "problem": "missing or invalid hit_type",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "scope_status",
+      "value": null,
+      "problem": "missing or invalid status",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "silencer_status",
+      "value": null,
+      "problem": "missing or invalid status",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "grenade_launcher_status",
+      "value": null,
+      "problem": "missing or invalid status",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "default_to_ruck",
+      "value": null,
+      "problem": "missing or invalid bool",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "sprint_allowed",
+      "value": null,
+      "problem": "missing or invalid bool",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "zoom_enabled",
+      "value": null,
+      "problem": "missing or invalid bool",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "use_first_bullet",
+      "value": null,
+      "problem": "missing or invalid bool",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "hit_power",
+      "value": null,
+      "problem": "missing or invalid floatlist",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "hit_power_critical",
+      "value": null,
+      "problem": "missing or invalid floatlist",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "immunities_sect",
+      "value": null,
+      "problem": "missing or invalid section",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "hud",
+      "value": null,
+      "problem": "missing HUD section",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "light_range",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "light_var_color",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "light_var_range",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "light_time",
+      "value": null,
+      "problem": "missing or invalid number",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "section": "wpn_m4_ru556_rmr",
+      "key": "light_color",
+      "value": null,
+      "problem": "missing or invalid vec3",
+      "source": "D:\\GAMMA\\mods\\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\\gamedata\\configs\\mod_system_zz_3dss_ru556.ltx"
+    }
+  ],
+  "config_files": 1318,
+  "missing_includes": [],
+  "unparsed_headers": [],
+  "source_audit": {
+    "Weapon.cpp": {
+      "methods": "CWeapon::Load, LoadFireParams, UpdateXForm, UpdateZoomParams, UpdateUIScope",
+      "sha256": "beb31e0b07f5c340cb61ff851e8654fd35a9a195176a5cac0fdef35344522c8d"
+    },
+    "inventory_item.cpp": {
+      "methods": "CInventoryItem::Load",
+      "sha256": "04187aab5b7820d5e19e0a42d4799564796af28f37a7771cbaa1f7461180d61d"
+    },
+    "HudItem.cpp": {
+      "methods": "CHudItem::Load",
+      "sha256": "a1df229779305d68c23df2e48f82114d32902bdf3812e771e44ede2c0900fb56"
+    },
+    "ShootingObject.cpp": {
+      "methods": "CShootingObject::Load, LoadFireParams, LoadLights",
+      "sha256": "90f1fd1f791db1fa4ecbdcbca5336637df38157d799b5e8da0261486a4cc41a5"
+    },
+    "WeaponMagazined.cpp": {
+      "methods": "CWeaponMagazined::Load",
+      "sha256": "c21c93fff6318b7cfcbe501ca070ec7b5aa324e779e3ef607de5263585b2a681"
+    },
+    "WeaponMagazinedWGrenade.cpp": {
+      "methods": "CWeaponMagazinedWGrenade::Load",
+      "sha256": "07891f3870865a4fa869a0ebafacc4195088a70c0671b5b0264b351be39845fc"
+    },
+    "RocketLauncher.cpp": {
+      "methods": "CRocketLauncher::Load",
+      "sha256": "03e49865cb19deb7fda4914f2b9fe953f5f53c46f5efb737ff51a87c2e525219"
+    },
+    "WeaponRPG7.cpp": {
+      "methods": "CWeaponRPG7::Load",
+      "sha256": "5195c4fa5ce29d3d8137128854810698c8d5a587219fe991c0e7355e2696cbcf"
+    },
+    "WeaponAmmo.cpp": {
+      "methods": "CCartridge::Load, CWeaponAmmo::Load",
+      "sha256": "5ae8c51c8bc5b802cf6cf38146d17712331ddd55302fd83b1ac06d98caf631d8"
+    },
+    "first_bullet_controller.cpp": {
+      "methods": "first_bullet_controller::load",
+      "sha256": "7ebc2a678c6f49ba6255c9a0068e437ce7cdea084d950f357f0980c21115f58f"
+    },
+    "CustomRocket.cpp": {
+      "methods": "CCustomRocket::Load/reload",
+      "sha256": "92e05a82404dd9e891ed6c56fd7e2c45f04fe70946eb55309cb8607cafa4aea2"
+    },
+    "Explosive.cpp": {
+      "methods": "CExplosive::Load",
+      "sha256": "8a33af66a58a37223bdd1d7941a858dc4a84cd031f59b2844dd1afc481db676f"
+    },
+    "ExplosiveRocket.cpp": {
+      "methods": "CExplosiveRocket::Load",
+      "sha256": "d36999dabf408051f447aae39afb802f6d2d71910c4150dd6773f6c749e7bf87"
+    },
+    "../xrServerEntities/xrServer_Objects_ALife_Items.cpp": {
+      "methods": "CSE_ALifeItemWeapon constructor; unused get_ammo_limit is excluded",
+      "sha256": "80cf3050ea333789fd8e6df637b18826f75f6bd182aa5bfe63bf27ae500cc489"
+    },
+    "../xrCore/Xr_ini.cpp": {
+      "methods": "DLTX merge, atoi/atof/vector reading and empty string semantics",
+      "sha256": "b12ed216e96feaee687e0c0c005f39a2234db2ef954ce40afbef11df55364b02"
+    },
+    "../xrServerEntities/alife_space.h": {
+      "methods": "g_tfString2HitType accepted damage type tokens",
+      "sha256": "9eca20e7d49c26bab4694fe7de334f40b9d883f900e8fa18efb2e61861e8a209"
+    },
+    "hit_immunity.cpp": {
+      "methods": "CHitImmunity::LoadImmunities",
+      "sha256": "790664aa4267be80dceee1a8b9d47caa4ab649d6f3f628e2827198229567317a"
+    },
+    "player_hud.cpp": {
+      "methods": "hud_item_measures::load, attachable_hud_item::load",
+      "sha256": "0ade0ac6427f7f848424ea4d3749f490677afb04818f87a0ce06ac1eea808aa3"
+    },
+    "HudSound.cpp": {
+      "methods": "HUD_SOUND_COLLECTION_LAYERED::LoadSound",
+      "sha256": "5760fd0a5b6ea7c82a6073be316a21cc10e851742d6377eeef54ac637093bd33"
+    },
+    "HUDSound.cpp": {
+      "methods": "HUD_SOUND_ITEM::LoadSound",
+      "sha256": "5760fd0a5b6ea7c82a6073be316a21cc10e851742d6377eeef54ac637093bd33"
+    }
+  },
+  "limitations": [
+    "Static offline resolution; the running engine's system.ltx is authoritative.",
+    "HUD fields replayed from the historical 1.2.2 engine export; other required fields resolved from the current enabled configuration overlay.",
+    "Model internals, animation/bone validity, particle libraries, texture decoding and sound decoding require resource-level or engine testing; this audit is not an engine playtest."
+  ]
+}

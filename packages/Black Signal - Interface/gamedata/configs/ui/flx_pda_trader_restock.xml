@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<w>
+  <btn_restock x="298" y="103" width="224" height="24" stretch="1" hint="st_flx_restock_hint" frame_mode="0">
+    <texture>ui_flx_app_button</texture>
+    <text align="c" vert_align="c" font="letterica16" r="210" g="195" b="120">st_flx_restock_button</text>
+  </btn_restock>
+  <restock_dialog_bg x="150" y="220" width="520" height="300" stretch="1">
+    <texture>ui_flx_app_surface</texture>
+  </restock_dialog_bg>
+  <restock_dialog_text x="174" y="240" width="472" height="190" complex_mode="1">
+    <text font="letterica16" align="c" vert_align="c" r="214" g="214" b="214" a="255" />
+  </restock_dialog_text>
+  <restock_yes x="240" y="458" width="150" height="36" stretch="1" frame_mode="0">
+    <texture>ui_flx_app_button</texture>
+    <text font="letterica16" align="c" vert_align="c" r="210" g="195" b="120">st_flx_restock_yes</text>
+  </restock_yes>
+  <restock_no x="430" y="458" width="150" height="36" stretch="1" frame_mode="0">
+    <texture>ui_flx_app_button</texture>
+    <text font="letterica16" align="c" vert_align="c" r="210" g="195" b="120">st_flx_restock_no</text>
+  </restock_no>
+  <restock_close x="335" y="458" width="150" height="36" stretch="1" frame_mode="0">
+    <texture>ui_flx_app_button</texture>
+    <text font="letterica16" align="c" vert_align="c" r="210" g="195" b="120">st_flx_restock_close</text>
+  </restock_close>
+  <restock_blocker x="24" y="58" width="768" height="650" stretch="1" frame_mode="0">
+    <texture_e>ui_flx_app_clear</texture_e>
+    <texture_h>ui_flx_app_clear</texture_h>
+    <texture_t>ui_flx_app_clear</texture_t>
+    <texture_d>ui_flx_app_clear</texture_d>
+  </restock_blocker>
+</w>

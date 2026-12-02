@@ -1,0 +1,21 @@
+<w>
+	<file name="ui\Equipment_icons">
+		<texture id="ui_dyn_eq_army"			x="1"	y="1"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_bandit"			x="165"	y="1"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_csky"			x="330"	y="1"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_dolg"			x="495"	y="1"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_ecolog"			x="660"	y="1"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_isg"				x="825"	y="1"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_freedom"			x="1"	y="165"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_killer"			x="165"	y="165"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_monolith"		x="330"	y="165"	width="165"	height="165" />	
+		<texture id="ui_dyn_eq_stalker"			x="495"	y="165"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_greh"			x="660"	y="165"	width="165"	height="165" />
+		<texture id="ui_dyn_eq_renegade"		x="825"	y="165"	width="165"	height="165" />
+		<!-- weapon type tag -->
+		<texture id="ui_dyn_eq_repair_blue" 	x="330" y="495" width="80" height="80"	/>
+		<texture id="ui_dyn_eq_repair_green" 	x="330" y="575" width="80" height="80"	/>
+		<texture id="ui_dyn_eq_repair_red" 		x="330" y="655" width="80" height="80"	/>
+		<texture id="ui_dyn_eq_repair_yellow" 	x="330" y="735" width="80" height="80"	/>
+	</file>
+</w>

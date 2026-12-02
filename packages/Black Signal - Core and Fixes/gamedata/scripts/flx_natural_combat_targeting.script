@@ -1,0 +1,71 @@
+-- Keep an engaged stalker's attention on a visible opponent instead of
+-- immediately selecting a distant, unseen actor because of engine actor bias.
+-- on_enemy_eval is a boolean eligibility callback, NOT a numeric score hook.
+local CLOSE_DISTANCE_SQR = 12 * 12
+local HIT_REACTION_MS = 1200
+local RETALIATE_MS = 10000
+local hits = {}
+
+local function has_visible_opponent(npc, actor)
+    if npc:see(actor) then return false end
+    if npc:position():distance_to_sqr(actor:position()) <= CLOSE_DISTANCE_SQR then
+        return false
+    end
+    local current = npc:best_enemy()
+    return current and current:id() ~= actor:id() and current:alive()
+        and npc:see(current)
+end
+
+function on_enemy_eval(npc, enemy, flags)
+    -- Respect scripted story/companion/artefact overrides already supplied.
+    if flags.override or not (npc and enemy and db.actor) then return end
+    if enemy:id() ~= db.actor:id() or not IsStalker(npc) or not npc:alive() then return end
+    if not has_visible_opponent(npc, enemy) then return end
+
+    local now = time_global()
+    local hit = hits[npc:id()]
+    if hit then
+        if now < hit.started or now > hit.until_time then
+            hits[npc:id()] = nil
+        elseif now >= hit.ready then
+            -- A direct attacker becomes eligible even when behind cover.
+            -- Further hits extend retaliation, never restart the delay.
+            return
+        end
+    end
+    flags.override = true
+    flags.result = false
+end
+
+function npc_on_hit_callback(npc, amount, direction, who, bone)
+    if not (npc and who and db.actor and amount and amount > 0) then return end
+    if who:id() ~= db.actor:id() or not IsStalker(npc) or not npc:alive() then return end
+    local now = time_global()
+    local id = npc:id()
+    local hit = hits[id]
+    if hit and now >= hit.started and now <= hit.until_time then
+        hit.until_time = now + RETALIATE_MS
+        return
+    end
+    hits[id] = {
+        started = now,
+        ready = now + (has_visible_opponent(npc, who) and HIT_REACTION_MS or 0),
+        until_time = now + RETALIATE_MS,
+    }
+end
+
+function clear_npc(npc)
+    if npc then hits[npc:id()] = nil end
+end
+
+function reset()
+    hits = {}
+end
+
+function on_game_start()
+    RegisterScriptCallback("on_enemy_eval", on_enemy_eval)
+    RegisterScriptCallback("npc_on_hit_callback", npc_on_hit_callback)
+    RegisterScriptCallback("npc_on_death_callback", clear_npc)
+    RegisterScriptCallback("npc_on_net_destroy", clear_npc)
+    RegisterScriptCallback("on_game_load", reset)
+end

@@ -1,0 +1,9 @@
+-- MECH-005: keep the GAMMA Resolve survival mechanic, without discarding
+-- blast resistance when both a naked and a protected hit exceed current HP.
+function explosion_damage(power, premitigation, protection, health)
+    local base = math.max(0, power)
+    if health >= 0.65 and base >= health then
+        base = health - 0.25
+    end
+    return base * (1 - premitigation) * (1 - protection)
+end

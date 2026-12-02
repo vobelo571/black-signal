@@ -1,0 +1,37 @@
+SOTA UI v1.6.2.1 / FLX selected integration, 2026-11-20
+Official source: https://www.moddb.com/addons/ui-rework-gamma-style-by-sota
+Archive MD5 d9cfc78d28e7430fbe591b068019ab4e. Original archive and extraction untouched.
+343 selected payload files; selection-manifest.json records author source for every path.
+1080p GAMMA: main+GAMMA base, white modern font/psy bar, alternate white BHS,
+HUD+GAMMA HUD fixes, GAMMA BHS fix, required HTS/new sorting tabs, Russian fixes,
+author silent compatibility modules. No SVUI newgame/main menu, 21:9, 2K font,
+Anomaly choices or unrelated ammo wheel changes. Vertical equipment selected
+via use_inv_vert=true; other visual defaults retained. This matches visible
+reference layout; exact streamer MCM colors cannot be inferred from one screenshot.
+
+Compatibility modifications:
+- sota_stats_tweak_gamma.script private UI facade, never assigns combat ADB functions.
+  Installed ADB get_protection supplies all seven returns for supported hit types,
+  preserving body/head rules, condition, rounding, plates, caps and premitigation.
+  Snapshot/restore protects ADB scratch globals, including error paths and nil/false.
+  Radiation remains private SOTA display helper; separate protection map.
+  Tooltip functors routed to SOTA exported ui_get_* helpers; condition=0 returns0.
+- modxml_ui_pda_fixes.script / modxml_ui_pda_msg.script neutralized deliberately:
+  PDA OS1017 owns PDA screens and notification geometry; no direct path conflicts.
+- ui_inventory.script default use_inv_vert=true, original CP1252 encoding retained.
+- SOTA zz_ui_inventory_better_stats_bars neutralizer intentionally overrides1016
+  old BSB nil fix: obsolete BSB feature is removed by SOTA, not revived.
+
+Order: GRIP > Framework merged integration > SOTA > existing mods.
+Framework owns final utils_ui with SOTA + HD icons + meat sorting preservation.
+SOTA alone would overwrite Framework merged utils_ui; keep Framework above it.
+
+Validation: test_sota_compat.py5 PASS including all selected Lua scripts syntax,
+unchanged ADB function identities/state, head/body9 hit types x3 condition values,
+7-value parity and85% artifact cap case, zero-condition tooltip, exception restore.
+No in-game screenshot/runtime verification yet; check inventory/loot/trade/workshop,
+BHS, round minimap, PDA taskboard, fonts and tooltip/unit scaling in running game.
+MCM existing settings override defaults; exact proposed keys in sibling
+SOTA-reference-settings.json. Parent owns profile/config backup and activation.
+
+2026-11-21: UI-001 belt category export/container decoder and UI-002 armor-class preview corrected. See docs/ui-001-002.txt; compatibility suite now8 PASS.

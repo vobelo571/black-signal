@@ -1,0 +1,21 @@
+-- Presentation-only adapter. Native ranking strings, order and achievement checks stay intact.
+local installed
+function recolor(text)
+ if type(text)~="string" then return text end
+ local c=flx_pda_os_theme.current().colors.accent
+ local accent=string.format("%%c[255,%d,%d,%d]",c[1],c[2],c[3])
+ local replacements={
+  ["%c[255,255,1,1]"]="%c[255,210,122,107]",
+  ["%c[255,1,255,1]"]="%c[255,151,181,132]",
+  ["%c[255,255,255,1]"]="%c[255,203,173,107]",
+  ["%c[255,110,110,255]"]=accent,
+  ["%c[255,215,215,215]"]="%c[255,222,226,220]"}
+ return (text:gsub("%%c%[[^%]]+%]",function(token)return replacements[token] or token end))
+end
+local function install()
+ local original=pda and pda.coc_rankings_set_description
+ if type(original)~="function" or original==installed then return end
+ installed=function(...)return recolor(original(...))end
+ pda.coc_rankings_set_description=installed
+end
+function on_game_start()RegisterScriptCallback("actor_on_first_update",install)end

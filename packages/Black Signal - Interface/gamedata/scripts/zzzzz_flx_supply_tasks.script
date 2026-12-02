@@ -1,0 +1,73 @@
+local catalog = {
+  ["flx_supply_camp"] = {count=2,items={{"bandage",false}, {"medkit",false}, {"vodka",false}, {"tushonka",false}}},
+  ["flx_supply_repair"] = {count=2,items={{"prt_i_scrap",false}, {"prt_i_fasteners",false}, {"prt_i_wood",false}, {"sewing_thread",false}}},
+  ["flx_supply_electronics"] = {count=1,items={{"prt_i_copper",false}, {"prt_i_capacitors",false}, {"prt_i_resistors",false}, {"prop_keyboard",true}, {"prop_monitor",true}}},
+  ["flx_supply_lighting"] = {count=1,items={{"device_metal_torch",true}, {"device_gas_lamp",true}}},
+  ["flx_supply_storage"] = {count=1,items={{"weapon_rack_item",true}, {"pistol_shelf_item",true}, {"prop_med_case_1",true}, {"prop_ammo_box",true}}},
+  ["flx_supply_furniture"] = {count=1,items={{"prop_chair",true}, {"prop_mug",true}, {"prop_table_1",true}, {"prop_shelf_1",true}, {"prop_fan",true}, {"prop_clock_1",true}, {"prop_bed_1",true}}},
+}
+
+-- Own categories only. Native task cache, turn-in and rewards remain authoritative.
+local original_setup
+local wrapper
+local function valid_item(entry)
+    local sec = entry[1]
+    if not ini_sys:section_exist(sec) then return false end
+    if (ini_sys:r_float_ex(sec,"cost") or 0) <= 0 then return false end
+    local quest = ini_sys:r_string_ex(sec,"quest_item")
+    if quest == "true" or quest == "1" or ini_sys:r_string_ex(sec,"kind") == "i_quest" then return false end
+    if entry[2] then
+        if ini_sys:r_string_ex(sec,"class") ~= "II_ATTCH" then return false end
+        local placed = ini_sys:r_string_ex(sec,"placeable_section")
+        if not placed or not ini_sys:section_exist(placed) then return false end
+        if ini_sys:r_string_ex(placed,"item_section") ~= sec then return false end
+        if ini_sys:r_string_ex(sec,"use1_functor") ~= "placeable_furniture.place_item" then return false end
+    end
+    return true
+end
+function available_items(category)
+    local definition = catalog[category]
+    local result = {}
+    if not definition then return result end
+    for _,entry in ipairs(definition.items) do
+        if valid_item(entry) then result[#result+1] = entry[1] end
+    end
+    return result
+end
+function available(actor,npc,p)
+    return p and p[1] and #available_items(p[1]) > 0 or false
+end
+function install()
+    if wrapper then return true end
+    if not xr_effects or type(xr_effects.setup_fetch_task) ~= "function"
+        or type(xr_effects.setup_generic_fetch_task) ~= "function" or not xr_conditions then return false end
+    original_setup = xr_effects.setup_fetch_task
+    wrapper = function(actor,npc,p)
+        local definition = p and catalog[p[2]]
+        if not definition then return original_setup(actor,npc,p) end
+        local pool = available_items(p[2])
+        if #pool == 0 then return false end
+        local args = {p[1], tostring(definition.count)}
+        for _,sec in ipairs(pool) do args[#args+1] = sec end
+        -- Resolve at invocation: PDA preview hooks must see the generic call.
+        -- This function shares DIALOG_ID with native setup_fetch_task, preserving
+        -- per-NPC choices across preview, acceptance and save/reload.
+        local result = xr_effects.setup_generic_fetch_task(actor,npc,args)
+        -- Native generic setup omits _count for one item; explicitly record one
+        -- for the new namespace so previews cannot inherit an old count.
+        if definition.count == 1 then save_var(db.actor,p[1].."_count",1) end
+        return result
+    end
+    xr_effects.setup_fetch_task = wrapper
+    xr_conditions.flx_supply_available = available
+    return true
+end
+function on_game_start()
+    -- This late-loaded script normally finds both native effects immediately.
+    -- Keep the condition callable and retry on updates if another addon defers them.
+    if xr_conditions then xr_conditions.flx_supply_available = available end
+    if not install() then
+        RegisterScriptCallback("actor_on_first_update",install)
+        RegisterScriptCallback("actor_on_update",function() if not wrapper then install() end end)
+    end
+end

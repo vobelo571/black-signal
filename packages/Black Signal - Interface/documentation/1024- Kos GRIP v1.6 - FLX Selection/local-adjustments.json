@@ -1,0 +1,7 @@
+{
+  "omitted_non_icon_model_override": [
+    "gamedata\\configs\\mod_system_zzzzzzzzz_GRIP_scopes_pos.ltx",
+    "gamedata\\configs\\mod_system_zzzzzzzz_GRIP_ar.ltx"
+  ],
+  "reason": "Retain active weapon model configuration; GRIP icon install does not need to override item_visual."
+}

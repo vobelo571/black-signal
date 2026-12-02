@@ -1,0 +1,11 @@
+{
+  "source": "D:\\GAMMA\\mods\\452- Interaction Dot Marks - Catspaw\\gamedata\\scripts\\ui_hud_dotmarks.script",
+  "source_sha256": "3fad75b01dd7ce198b69c4ddd8076077f5bc533a99cd9e111542888887a0cc22",
+  "output_sha256": "9f9ef50878a87ade8a6c266a7a9b2dbd8a6f459d6cc421ad5027c949505394e8",
+  "changes": [
+    "reacquire live main HUD before optional quick-help hide",
+    "skip missing quick-help during native rebuild",
+    "refresh HUD during initial readiness check",
+    "rebuild HUD-owned fixed/tutorial prompts after native UI recreation; preserve object markers"
+  ]
+}

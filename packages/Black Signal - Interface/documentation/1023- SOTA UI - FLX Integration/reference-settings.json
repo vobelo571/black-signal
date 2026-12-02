@@ -1,0 +1,13 @@
+{
+  "efp_ui/use_inv_vert": true,
+  "efp_ui/use_inv_labels": true,
+  "efp_ui/use_small_icons": false,
+  "efp_ui/swap_wpn_slots": false,
+  "efp_ui/use_alt_inv": 1,
+  "efp_ui/use_alt_grid": 1,
+  "efp_ui/use_alt_hts": 1,
+  "efp_ui/num_stats_font": 4,
+  "efp_ui/show_stat_names": false,
+  "efp_ui/show_num_stats": false,
+  "efp_ui/show_num_stats_ext": false
+}

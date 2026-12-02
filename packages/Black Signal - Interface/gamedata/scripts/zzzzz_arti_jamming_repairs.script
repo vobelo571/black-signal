@@ -1,0 +1,60 @@
+if (not zzzz_arti_jamming_repairs) then
+	printf("original script not found, patch not activated")
+	return nil
+end
+
+local gc				= game.translate_string
+
+local remove_part		= zzzz_arti_jamming_repairs.remove_part
+local sort_parts		= zzzz_arti_jamming_repairs.sort_parts
+
+local is_part			= arti_jamming.is_part
+local is_barrel			= arti_jamming.is_barrel
+local get_jammed		= arti_jamming.get_jammed
+local set_jam_status	= arti_jamming.set_jam_status
+local reset_cgd			= arti_jamming.reset_cgd
+
+function zzzz_arti_jamming_repairs.act_fieldstrip(id, part_name)
+	
+	local wpn = level.object_by_id(id)
+	local parts = item_parts.get_parts_con(wpn)
+	local parts_removed = false
+	local str_msg = gc("st_news_fieldstrip")
+	
+	-- eject mag if applicable
+	if mag_support.using_mags() and mag_support.is_mag_loaded(wpn) then 
+		mag_support.eject_mag(wpn)
+	else
+		wpn:force_unload_magazine(true)
+	end
+	
+	if part_name and parts[part_name] then
+		-- Edited by Sota
+--		str_msg = str_msg .. "\\n -" .. ui_item.get_sec_name(part_name)
+		str_msg = str_msg .. "\\n • " .. ui_item.get_sec_name(part_name)
+		remove_part(part_name, parts)
+		parts_removed = true
+	else
+		for k,v in spairs(parts, sort_parts) do
+			if is_part(k) and v ~= -1 and not is_barrel(k) then
+				-- Edited by Sota
+--				str_msg = str_msg .. "\\n -" .. ui_item.get_sec_name(k)
+				str_msg = str_msg .. "\\n • " .. ui_item.get_sec_name(k)
+				remove_part(k, parts)
+				parts_removed = true
+			end
+		end
+	end
+	
+	item_parts.set_parts_con(id, parts)
+	if get_jammed(id) then
+		set_jam_status(id, nil)
+	end
+	
+	-- send msg
+	if parts_removed then
+		news_manager.send_tip(db.actor, str_msg, nil, "swiss_knife", 6000)
+	end
+	
+	reset_cgd()
+end

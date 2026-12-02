@@ -1,0 +1,131 @@
+[simulation_task_flx_supply_camp]
+icon = ui_inGame2_Pripasi
+storyline = false
+prior = 25
+sim_communities = stalker,csky,dolg,freedom,killer,army,ecolog,bandit
+repeat_timeout = 21600
+precondition = {=flx_supply_available(flx_supply_camp)} true, false
+title = st_flx_supply_camp_title
+title_functor = general_fetch_task
+descr = st_flx_supply_camp_descr
+descr_functor = general_fetch_task
+job_descr = st_flx_supply_camp_reason
+fetch_descr = st_flx_supply_camp_fetch
+task_complete_descr = st_flx_supply_finish
+stage_complete = 1
+target_functor = general_fetch_task
+status_functor = actor_has_fetch_item
+condlist_0 = {!task_giver_alive(simulation_task_flx_supply_camp)} fail
+fetch_func = %=setup_fetch_task(simulation_task_flx_supply_camp_fetch:flx_supply_camp:2:2)%
+on_complete = %=fetch_reward_and_remove(simulation_task_flx_supply_camp_fetch:0.5) =inc_task_stage(simulation_task_flx_supply_camp) =pstor_reset(simulation_task_flx_supply_camp_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_camp) =drx_sl_reset_stored_task(simulation_task_flx_supply_camp)%
+on_fail = %=pstor_reset(simulation_task_flx_supply_camp_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_camp) =drx_sl_reset_stored_task(simulation_task_flx_supply_camp)%
+
+[simulation_task_flx_supply_repair]
+icon = ui_inGame2_Pripasi
+storyline = false
+prior = 25
+sim_communities = stalker,csky,dolg,freedom,killer,army,ecolog,bandit
+repeat_timeout = 21600
+precondition = {=flx_supply_available(flx_supply_repair)} true, false
+title = st_flx_supply_repair_title
+title_functor = general_fetch_task
+descr = st_flx_supply_repair_descr
+descr_functor = general_fetch_task
+job_descr = st_flx_supply_repair_reason
+fetch_descr = st_flx_supply_repair_fetch
+task_complete_descr = st_flx_supply_finish
+stage_complete = 1
+target_functor = general_fetch_task
+status_functor = actor_has_fetch_item
+condlist_0 = {!task_giver_alive(simulation_task_flx_supply_repair)} fail
+fetch_func = %=setup_fetch_task(simulation_task_flx_supply_repair_fetch:flx_supply_repair:2:2)%
+on_complete = %=fetch_reward_and_remove(simulation_task_flx_supply_repair_fetch:0.5) =inc_task_stage(simulation_task_flx_supply_repair) =pstor_reset(simulation_task_flx_supply_repair_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_repair) =drx_sl_reset_stored_task(simulation_task_flx_supply_repair)%
+on_fail = %=pstor_reset(simulation_task_flx_supply_repair_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_repair) =drx_sl_reset_stored_task(simulation_task_flx_supply_repair)%
+
+[simulation_task_flx_supply_electronics]
+icon = ui_inGame2_Pripasi
+storyline = false
+prior = 25
+sim_communities = stalker,csky,dolg,freedom,killer,army,ecolog,bandit
+repeat_timeout = 21600
+precondition = {=flx_supply_available(flx_supply_electronics)} true, false
+title = st_flx_supply_electronics_title
+title_functor = general_fetch_task
+descr = st_flx_supply_electronics_descr
+descr_functor = general_fetch_task
+job_descr = st_flx_supply_electronics_reason
+fetch_descr = st_flx_supply_electronics_fetch
+task_complete_descr = st_flx_supply_finish
+stage_complete = 1
+target_functor = general_fetch_task
+status_functor = actor_has_fetch_item
+condlist_0 = {!task_giver_alive(simulation_task_flx_supply_electronics)} fail
+fetch_func = %=setup_fetch_task(simulation_task_flx_supply_electronics_fetch:flx_supply_electronics:1:1)%
+on_complete = %=fetch_reward_and_remove(simulation_task_flx_supply_electronics_fetch:0.6) =inc_task_stage(simulation_task_flx_supply_electronics) =pstor_reset(simulation_task_flx_supply_electronics_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_electronics) =drx_sl_reset_stored_task(simulation_task_flx_supply_electronics)%
+on_fail = %=pstor_reset(simulation_task_flx_supply_electronics_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_electronics) =drx_sl_reset_stored_task(simulation_task_flx_supply_electronics)%
+
+[simulation_task_flx_supply_lighting]
+icon = ui_inGame2_Pripasi
+storyline = false
+prior = 25
+sim_communities = stalker,csky,dolg,freedom,killer,army,ecolog,bandit
+repeat_timeout = 21600
+precondition = {=flx_supply_available(flx_supply_lighting)} true, false
+title = st_flx_supply_lighting_title
+title_functor = general_fetch_task
+descr = st_flx_supply_lighting_descr
+descr_functor = general_fetch_task
+job_descr = st_flx_supply_lighting_reason
+fetch_descr = st_flx_supply_lighting_fetch
+task_complete_descr = st_flx_supply_finish
+stage_complete = 1
+target_functor = general_fetch_task
+status_functor = actor_has_fetch_item
+condlist_0 = {!task_giver_alive(simulation_task_flx_supply_lighting)} fail
+fetch_func = %=setup_fetch_task(simulation_task_flx_supply_lighting_fetch:flx_supply_lighting:1:1)%
+on_complete = %=fetch_reward_and_remove(simulation_task_flx_supply_lighting_fetch:0.5) =inc_task_stage(simulation_task_flx_supply_lighting) =pstor_reset(simulation_task_flx_supply_lighting_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_lighting) =drx_sl_reset_stored_task(simulation_task_flx_supply_lighting)%
+on_fail = %=pstor_reset(simulation_task_flx_supply_lighting_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_lighting) =drx_sl_reset_stored_task(simulation_task_flx_supply_lighting)%
+
+[simulation_task_flx_supply_storage]
+icon = ui_inGame2_Pripasi
+storyline = false
+prior = 25
+sim_communities = stalker,csky,dolg,freedom,killer,army,ecolog,bandit
+repeat_timeout = 21600
+precondition = {=flx_supply_available(flx_supply_storage)} true, false
+title = st_flx_supply_storage_title
+title_functor = general_fetch_task
+descr = st_flx_supply_storage_descr
+descr_functor = general_fetch_task
+job_descr = st_flx_supply_storage_reason
+fetch_descr = st_flx_supply_storage_fetch
+task_complete_descr = st_flx_supply_finish
+stage_complete = 1
+target_functor = general_fetch_task
+status_functor = actor_has_fetch_item
+condlist_0 = {!task_giver_alive(simulation_task_flx_supply_storage)} fail
+fetch_func = %=setup_fetch_task(simulation_task_flx_supply_storage_fetch:flx_supply_storage:1:1)%
+on_complete = %=fetch_reward_and_remove(simulation_task_flx_supply_storage_fetch:0.5) =inc_task_stage(simulation_task_flx_supply_storage) =pstor_reset(simulation_task_flx_supply_storage_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_storage) =drx_sl_reset_stored_task(simulation_task_flx_supply_storage)%
+on_fail = %=pstor_reset(simulation_task_flx_supply_storage_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_storage) =drx_sl_reset_stored_task(simulation_task_flx_supply_storage)%
+
+[simulation_task_flx_supply_furniture]
+icon = ui_inGame2_Pripasi
+storyline = false
+prior = 25
+sim_communities = stalker,csky,dolg,freedom,killer,army,ecolog,bandit
+repeat_timeout = 21600
+precondition = {=flx_supply_available(flx_supply_furniture)} true, false
+title = st_flx_supply_furniture_title
+title_functor = general_fetch_task
+descr = st_flx_supply_furniture_descr
+descr_functor = general_fetch_task
+job_descr = st_flx_supply_furniture_reason
+fetch_descr = st_flx_supply_furniture_fetch
+task_complete_descr = st_flx_supply_finish
+stage_complete = 1
+target_functor = general_fetch_task
+status_functor = actor_has_fetch_item
+condlist_0 = {!task_giver_alive(simulation_task_flx_supply_furniture)} fail
+fetch_func = %=setup_fetch_task(simulation_task_flx_supply_furniture_fetch:flx_supply_furniture:1:1)%
+on_complete = %=fetch_reward_and_remove(simulation_task_flx_supply_furniture_fetch:0.5) =inc_task_stage(simulation_task_flx_supply_furniture) =pstor_reset(simulation_task_flx_supply_furniture_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_furniture) =drx_sl_reset_stored_task(simulation_task_flx_supply_furniture)%
+on_fail = %=pstor_reset(simulation_task_flx_supply_furniture_fetch) =drx_sl_unregister_task_giver(simulation_task_flx_supply_furniture) =drx_sl_reset_stored_task(simulation_task_flx_supply_furniture)%

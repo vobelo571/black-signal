@@ -1,0 +1,15 @@
+{
+  "version": "1.2.5",
+  "result": "PASS",
+  "game_launched": false,
+  "checks": [
+    "valid skin",
+    "invalid skin bone",
+    "invalid triangle index",
+    "missing resource",
+    "non-finite normal reported without automatically rejecting the weapon",
+    "truncated chunk rejected",
+    "LZO read and CRC accepted for correct data",
+    "incorrect packed resource CRC rejected"
+  ]
+}

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<w>
+  <boot_background x="24" y="7" width="768" height="701" stretch="1">
+    <texture>ui_flx_os_wallpaper</texture>
+  </boot_background>
+  <boot_rule x="68" y="148" width="680" height="1" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </boot_rule>
+  <boot_mark x="68" y="73" width="4" height="48" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </boot_mark>
+  <boot_brand x="90" y="69" width="590" height="55">
+    <text font="graffiti32" align="l" vert_align="c" r="214" g="214" b="214">st_flx_boot_brand</text>
+  </boot_brand>
+  <boot_subtitle x="90" y="116" width="590" height="25">
+    <text font="letterica16" align="l" vert_align="c" r="174" g="174" b="174">st_flx_boot_subtitle</text>
+  </boot_subtitle>
+  <boot_status x="188" y="303" width="440" height="42">
+    <text font="graffiti22" align="l" vert_align="c" r="214" g="214" b="214">st_flx_boot_power</text>
+  </boot_status>
+  <boot_progress_bg x="188" y="362" width="440" height="3" stretch="1">
+    <texture>ui_flx_app_card</texture>
+  </boot_progress_bg>
+  <boot_progress x="188" y="362" width="1" height="3" stretch="1">
+    <texture>ui_flx_app_accent</texture>
+  </boot_progress>
+  <boot_footer x="68" y="638" width="680" height="27">
+    <text font="letterica16" align="l" vert_align="c" r="174" g="174" b="174">st_flx_boot_footer</text>
+  </boot_footer>
+</w>

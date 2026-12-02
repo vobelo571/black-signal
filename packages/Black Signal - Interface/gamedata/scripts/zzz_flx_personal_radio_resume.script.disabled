@@ -1,0 +1,252 @@
+-- Restores the PDA music player after saves and level transitions without
+-- replacing ui_pda_radio_tab.script. The X-Ray sound API cannot seek inside
+-- an OGG file, therefore the remembered track begins from the start.
+
+local VAR_PREFIX = "flx_personal_radio_resume_"
+local restore_pending = true
+local restoring = false
+local last_signature = nil
+
+local function radio_api()
+	if not ui_pda_radio_tab then
+		return nil
+	end
+
+	if not ui_pda_radio_tab.get_plyr_param
+		or not ui_pda_radio_tab.action_plyr_start
+		or not ui_pda_radio_tab.action_plyr_stop
+		or not ui_pda_radio_tab.action_plyr_playlist
+		or not ui_pda_radio_tab.action_plyr_next
+		or not ui_pda_radio_tab.action_plyr_shuffle
+		or not ui_pda_radio_tab.action_plyr_loop
+		or not ui_pda_radio_tab.action_plyr_v_down
+		or not ui_pda_radio_tab.action_plyr_v_up
+	then
+		return nil
+	end
+
+	return ui_pda_radio_tab
+end
+
+local function equipped_pda()
+	if not db.actor then
+		return nil
+	end
+
+	return db.actor:item_in_slot(8)
+end
+
+local function pda_is_ready()
+	return item_device and item_device.is_pda_charged and item_device.is_pda_charged(true)
+end
+
+local function persist_player_state(api)
+	if restoring or not db.actor then
+		return
+	end
+
+	local info = api.get_plyr_param()
+	if not info then
+		return
+	end
+
+	local volume = info.now and tonumber(info.now.volume) or nil
+	local signature = table.concat({
+		tostring(info.state == true),
+		tostring(info.playlist or ""),
+		tostring(info.display or ""),
+		tostring(info.shuffle == true),
+		tostring(info.loop or 0),
+		tostring(volume or "")
+	}, "|")
+
+	if signature == last_signature then
+		return
+	end
+
+	if info.state then
+		local pda = equipped_pda()
+		save_var(db.actor, VAR_PREFIX .. "enabled", true)
+		save_var(db.actor, VAR_PREFIX .. "suspended", false)
+		save_var(db.actor, VAR_PREFIX .. "playlist", info.playlist or "")
+		save_var(db.actor, VAR_PREFIX .. "track", info.display or "")
+		save_var(db.actor, VAR_PREFIX .. "shuffle", info.shuffle == true)
+		save_var(db.actor, VAR_PREFIX .. "loop", info.loop or 0)
+		if volume then
+			save_var(db.actor, VAR_PREFIX .. "volume", volume)
+		end
+		if pda then
+			save_var(db.actor, VAR_PREFIX .. "pda_id", pda:id())
+		end
+	elseif not pda_is_ready() then
+		-- The player was forced off because its PDA was removed or discharged.
+		-- Preserve the intended playback state until that same PDA returns.
+		if load_var(db.actor, VAR_PREFIX .. "enabled", false) == true then
+			save_var(db.actor, VAR_PREFIX .. "suspended", true)
+		end
+	elseif load_var(db.actor, VAR_PREFIX .. "suspended", false) ~= true then
+		-- A stopped player with an equipped, charged PDA means the player
+		-- deliberately stopped it (or the playlist ended), so do not resume.
+		save_var(db.actor, VAR_PREFIX .. "enabled", false)
+		save_var(db.actor, VAR_PREFIX .. "pda_id", nil)
+	end
+	last_signature = signature
+end
+
+local function suspended_player_can_resume(api)
+	if not db.actor or load_var(db.actor, VAR_PREFIX .. "suspended", false) ~= true then
+		return false
+	end
+
+	local info = api.get_plyr_param()
+	local pda = equipped_pda()
+	local remembered_pda_id = tonumber(load_var(db.actor, VAR_PREFIX .. "pda_id", 0)) or 0
+	return load_var(db.actor, VAR_PREFIX .. "enabled", false) == true
+		and info and not info.state
+		and pda and pda_is_ready()
+		and remembered_pda_id ~= 0
+		and pda:id() == remembered_pda_id
+end
+
+local function select_playlist(api, wanted)
+	if wanted == "" then
+		return true
+	end
+
+	for _ = 1, 12 do
+		local info = api.get_plyr_param()
+		if info and info.playlist == wanted then
+			return true
+		end
+		api.action_plyr_playlist()
+	end
+
+	return false
+end
+
+local function select_track(api, wanted)
+	if wanted == "" then
+		return true
+	end
+
+	for _ = 1, 512 do
+		local info = api.get_plyr_param()
+		if info and info.display == wanted then
+			return true
+		end
+		if not (info and info.state) then
+			return false
+		end
+		api.action_plyr_next()
+	end
+
+	return false
+end
+
+local function restore_volume(api, wanted)
+	if not wanted then
+		return
+	end
+
+	for _ = 1, 8 do
+		local info = api.get_plyr_param()
+		local current = info and info.now and tonumber(info.now.volume) or nil
+		if not current or math.abs(current - wanted) < 0.01 then
+			return
+		end
+
+		if current < wanted then
+			api.action_plyr_v_up()
+		else
+			api.action_plyr_v_down()
+		end
+	end
+end
+
+local function restore_player_state(api)
+	if not restore_pending or not db.actor then
+		return
+	end
+
+	if load_var(db.actor, VAR_PREFIX .. "enabled", false) ~= true then
+		restore_pending = false
+		return
+	end
+
+	local current = api.get_plyr_param()
+	if current and current.state then
+		restore_pending = false
+		return
+	end
+
+	local pda = equipped_pda()
+	local remembered_pda_id = tonumber(load_var(db.actor, VAR_PREFIX .. "pda_id", 0)) or 0
+	if not pda or not pda_is_ready() then
+		return
+	end
+
+	-- Do not start on a replacement PDA. The saved player resumes only when
+	-- the exact PDA on which it was playing is equipped again.
+	if remembered_pda_id ~= 0 and pda:id() ~= remembered_pda_id then
+		return
+	end
+
+	restoring = true
+	api.action_plyr_start()
+	current = api.get_plyr_param()
+	if not (current and current.state) then
+		restoring = false
+		return
+	end
+
+	select_playlist(api, load_var(db.actor, VAR_PREFIX .. "playlist", ""))
+	select_track(api, load_var(db.actor, VAR_PREFIX .. "track", ""))
+
+	current = api.get_plyr_param()
+	local wanted_shuffle = load_var(db.actor, VAR_PREFIX .. "shuffle", false) == true
+	if current and current.shuffle ~= wanted_shuffle then
+		api.action_plyr_shuffle()
+	end
+
+	local wanted_loop = tonumber(load_var(db.actor, VAR_PREFIX .. "loop", 0)) or 0
+	for _ = 1, 3 do
+		current = api.get_plyr_param()
+		if current and current.loop == wanted_loop then
+			break
+		end
+		api.action_plyr_loop()
+	end
+
+	restore_volume(api, tonumber(load_var(db.actor, VAR_PREFIX .. "volume", nil)))
+
+	restoring = false
+	restore_pending = false
+	last_signature = nil
+	persist_player_state(api)
+end
+
+local function actor_on_update()
+	local api = radio_api()
+	if not api then
+		return
+	end
+
+	if (not restore_pending) and suspended_player_can_resume(api) then
+		restore_pending = true
+	end
+
+	restore_player_state(api)
+	if not restore_pending then
+		persist_player_state(api)
+	end
+end
+
+function on_game_start()
+	local function on_game_load()
+		restore_pending = true
+		last_signature = nil
+	end
+
+	RegisterScriptCallback("actor_on_update", actor_on_update)
+	RegisterScriptCallback("on_game_load", on_game_load)
+end

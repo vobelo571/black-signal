@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<w>
+
+ <restore_button x="10" y="0" width="420" height="32" stretch="1" frame_mode="0">
+
+  <texture>ui_flx_app_button</texture>
+
+  <text font="letterica16" align="c" vert_align="c" r="220" g="210" b="170">st_flx_invictus_restore_button</text>
+
+ </restore_button>
+
+ <restore_result x="10" y="38" width="420" height="38" complex_mode="1">
+
+  <text font="letterica16" align="l" vert_align="c" r="210" g="210" b="210"/>
+
+ </restore_result>
+
+</w>
+

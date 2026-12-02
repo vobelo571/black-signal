@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<w>
+  <npc_pda x="0" y="0" width="819" height="768" stretch="1">
+    <state x="0" y="0" width="819" height="768" stretch="1">
+      <text complex_mode="1" r="214" g="214" b="214" vert_align="c" align="c" font="graffiti32" a="255" />
+    </state>
+    <info x="0" y="0" width="819" height="768" stretch="1">
+      <border x="80" y="100" width="659" height="568" stretch="1">
+        <auto_frameline x="0" y="0" width="659" height="1" vertical="0">
+          <texture>ui_flx_app_line_hline</texture>
+        </auto_frameline>
+        <auto_frameline x="0" y="107" width="252" height="1" vertical="0">
+          <texture>ui_flx_app_line_hline</texture>
+        </auto_frameline>
+        <auto_frameline x="0" y="568" width="659" height="1" vertical="0">
+          <texture>ui_flx_app_line_hline</texture>
+        </auto_frameline>
+        <auto_frameline x="0" y="1" width="1" height="568" vertical="1">
+          <texture>ui_flx_app_line_vline</texture>
+        </auto_frameline>
+        <auto_frameline x="659" y="1" width="1" height="568" vertical="1">
+          <texture>ui_flx_app_line_vline</texture>
+        </auto_frameline>
+        <auto_frameline x="252" y="1" width="1" height="568" vertical="1">
+          <texture>ui_flx_app_line_vline</texture>
+        </auto_frameline>
+      </border>
+      <contact x="80" y="100" width="252" height="107">
+        <icon x="8" y="10" width="98" height="87" />
+        <name x="114" y="10" width="129" height="20">
+          <text complex_mode="1" r="214" g="214" b="214" vert_align="c" align="l" font="letterica16" a="255" />
+        </name>
+        <comm x="114" y="30" width="129" height="20">
+          <text complex_mode="1" r="174" g="174" b="174" vert_align="c" align="l" font="letterica16" a="255" />
+        </comm>
+        <rank x="114" y="50" width="129" height="20">
+          <text complex_mode="1" r="174" g="174" b="174" vert_align="c" align="l" font="letterica16" a="255" />
+        </rank>
+        <rep x="114" y="70" width="129" height="20">
+          <text complex_mode="1" r="174" g="174" b="174" vert_align="c" align="l" font="letterica16" a="255" />
+        </rep>
+      </contact>
+      <message_list x="80" y="208" width="252" height="461" item_height="60" can_select="1" always_show_scroll="0">
+        <font font="letterica16" r="174" g="174" b="174" a="255" />
+      </message_list>
+      <description x="332" y="100" width="407" height="568">
+        <scrollbar x="8" y="10" width="392" height="548" right_ident="0" left_ident="0" top_indent="0" bottom_indent="0" vert_interval="0" always_show_scroll="0" />
+        <information width="392" height="1">
+          <text font="letterica16" r="174" g="174" b="174" complex_mode="1" align="l" vert_align="t" x="4" y="6" a="255" />
+        </information>
+        <information2 width="392" height="1">
+          <text font="letterica16" r="174" g="174" b="174" complex_mode="1" align="l" vert_align="t" x="4" y="6" a="255" />
+        </information2>
+        <image_frame x="0" y="0" width="252" height="157" />
+        <image_container>
+          <image x="4" y="8" width="0" height="0" />
+        </image_container>
+      </description>
+    </info>
+  </npc_pda>
+  <hint_wnd x="0" y="0" width="240" height="100">
+    <background x="0" y="0" width="240" height="100">
+      <texture>ui_flx_app_popup</texture>
+    </background>
+    <text x="16" y="20" width="220" height="100">
+      <text font="letterica16" r="174" g="174" b="174" complex_mode="1" align="l" vert_align="t" a="255" />
+    </text>
+  </hint_wnd>
+</w>

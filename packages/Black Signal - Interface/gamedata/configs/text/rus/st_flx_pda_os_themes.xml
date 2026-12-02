@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_os_faction_stalker">
+    <text>Одиночки · личный КПК</text>
+  </string>
+  <string id="st_flx_os_faction_dolg">
+    <text>Долг · защищённая сеть</text>
+  </string>
+  <string id="st_flx_os_faction_freedom">
+    <text>Свобода · свободная сеть</text>
+  </string>
+  <string id="st_flx_os_faction_bandit">
+    <text>Бандиты · частный канал</text>
+  </string>
+  <string id="st_flx_os_faction_army">
+    <text>Военные · штатный терминал</text>
+  </string>
+  <string id="st_flx_os_faction_ecolog">
+    <text>Учёные · полевая лаборатория</text>
+  </string>
+  <string id="st_flx_os_faction_killer">
+    <text>Наёмники · контрактная сеть</text>
+  </string>
+  <string id="st_flx_os_faction_monolith">
+    <text>Монолит · ретранслятор</text>
+  </string>
+  <string id="st_flx_os_faction_clearsky">
+    <text>Чистое небо · экспедиция</text>
+  </string>
+  <string id="st_flx_os_faction_renegade">
+    <text>Ренегаты · вне реестра</text>
+  </string>
+  <string id="st_flx_os_faction_greh">
+    <text>Грех · закрытый канал</text>
+  </string>
+  <string id="st_flx_os_faction_isg">
+    <text>ИИГ · оперативная сеть</text>
+  </string>
+  <string id="st_flx_os_faction_zombied">
+    <text>Зомбированные · найденный КПК</text>
+  </string>
+  <string id="st_flx_os_faction_unknown">
+    <text>Полевая сеть · локальный КПК</text>
+  </string>
+  <string id="st_flx_os_faction_short_stalker">
+    <text>ОДИНОЧКИ</text>
+  </string>
+  <string id="st_flx_os_faction_short_dolg">
+    <text>ДОЛГ</text>
+  </string>
+  <string id="st_flx_os_faction_short_freedom">
+    <text>СВОБОДА</text>
+  </string>
+  <string id="st_flx_os_faction_short_bandit">
+    <text>БАНДИТЫ</text>
+  </string>
+  <string id="st_flx_os_faction_short_army">
+    <text>ВОЕННЫЕ</text>
+  </string>
+  <string id="st_flx_os_faction_short_ecolog">
+    <text>УЧЁНЫЕ</text>
+  </string>
+  <string id="st_flx_os_faction_short_killer">
+    <text>НАЁМНИКИ</text>
+  </string>
+  <string id="st_flx_os_faction_short_monolith">
+    <text>МОНОЛИТ</text>
+  </string>
+  <string id="st_flx_os_faction_short_clearsky">
+    <text>ЧИСТОЕ НЕБО</text>
+  </string>
+  <string id="st_flx_os_faction_short_renegade">
+    <text>РЕНЕГАТЫ</text>
+  </string>
+  <string id="st_flx_os_faction_short_greh">
+    <text>ГРЕХ</text>
+  </string>
+  <string id="st_flx_os_faction_short_isg">
+    <text>ИИГ</text>
+  </string>
+  <string id="st_flx_os_faction_short_zombied">
+    <text>ЗОМБИРОВАННЫЕ</text>
+  </string>
+  <string id="st_flx_os_faction_short_unknown">
+    <text>ПОЛЕВАЯ СЕТЬ</text>
+  </string>
+</string_table>

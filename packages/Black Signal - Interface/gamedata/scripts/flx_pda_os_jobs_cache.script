@@ -1,0 +1,14 @@
+-- Cache freshness is real time; never poll NPCs while the player reads a board.
+local seen, refreshed = false, nil
+local TTL = 120000
+function reset() seen, refreshed = false, nil end
+function mark(now) refreshed = now end
+function update(now, visible, refresh)
+    local entering = visible and not seen
+    seen = visible
+    if not entering then return false end
+    if refreshed and now >= refreshed and now - refreshed < TTL then return false end
+    if refresh() == false then return false end
+    mark(now)
+    return true
+end

@@ -1,0 +1,92 @@
+[
+  {
+    "key": "parkour",
+    "title": "Паркур",
+    "url": "https://www.twitch.tv/ycatan_/clip/RacyIntelligentHornetWow-CaU6u-aJo_ZZ60s0",
+    "duration_seconds": 22.826,
+    "hud_timer": "41:39:02",
+    "observation": "Смерть рядом с наружной лестницей на высоте. Контакт с землёй не показан. Захват лестницы/удар о геометрию — гипотезы.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\parkour.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\parkour.jpg"
+  },
+  {
+    "key": "bar-transition",
+    "title": "Переход в бар с ДТ",
+    "url": "https://www.twitch.tv/ycatan_/clip/BrightDelightfulTermiteRuleFive-oGkS7QBfU-Duixp2",
+    "duration_seconds": 49.6496,
+    "hud_timer": "03:44:14",
+    "observation": "Игрок уже ранен, маневрирует между бетонными плитами и погибает. Сам переход в клипе не показан.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\bar-transition.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\bar-transition.jpg"
+  },
+  {
+    "key": "dead-city",
+    "title": "Переход в мертвый город",
+    "url": "https://www.twitch.tv/ycatan_/clip/TransparentFriendlyPicklesDogFace-PlYov3gX3tGK-9d9",
+    "duration_seconds": 29.77975,
+    "hud_timer": "01:22:40–01:22:41",
+    "observation": "Загрузка, появление в окружении движущихся существ, почти немедленные красная вспышка и смерть. Точный тип смертельного урона не установлен.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\dead-city.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\dead-city.jpg"
+  },
+  {
+    "key": "pseudogiant",
+    "title": "Псевда топнула",
+    "url": "https://www.twitch.tv/ycatan_/clip/CooperativeSparklingDiscSpicyBoy-ImJ7ydwCNP4ZYK9A",
+    "duration_seconds": 29.8,
+    "hud_timer": "16:23:21",
+    "observation": "Видны несколько мутантов, лечение на ходу, затем контакт с крупным мутантом и смерть. Одного клипа недостаточно для вывода о неправильном уроне/оглушении.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\pseudogiant.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\pseudogiant.jpg"
+  },
+  {
+    "key": "bredik",
+    "title": "Бредик",
+    "url": "https://www.twitch.tv/ycatan_/clip/SweetAgileMoonOMGScoots-p6JiS2m6rlJgXxA8",
+    "duration_seconds": 30.016,
+    "hud_timer": "00:58:40–00:58:42",
+    "observation": "Ожидание у дверного проёма; непосредственно перед уроном виден вооружённый противник, вспышки и отход игрока. Баг стрельбы сквозь стену не доказан.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\bredik.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\bredik.jpg"
+  },
+  {
+    "key": "second",
+    "title": "Секунда",
+    "url": "https://www.twitch.tv/ycatan_/clip/RelatedUglyDoveWow-7hQyQSrUCR-h6zpK",
+    "duration_seconds": 30.016,
+    "hud_timer": "08:39:14–08:39:15",
+    "observation": "Прицеливание из-за дерева/камня, быстрое получение урона и смерть. Без лога попаданий неизвестны число пуль, кость, патрон и расчёт BHS.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\second.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\second.jpg"
+  },
+  {
+    "key": "chimera",
+    "title": "СмЭрть от Химеры",
+    "url": "https://www.twitch.tv/ycatan_/clip/DeliciousTubularVultureTheRinger-8YTKhLI9x-Rb7PJL",
+    "duration_seconds": 44.181,
+    "hud_timer": "03:38:56–03:39:00",
+    "observation": "Бой с мутантами на открытой местности, выраженное ранение, попытка лечения, смерть. Не установлено попадание сквозь препятствие или иной технический дефект.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\chimera.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\chimera.jpg"
+  },
+  {
+    "key": "ecologist",
+    "title": "ССП \"Эколог\"",
+    "url": "https://www.twitch.tv/ycatan_/clip/RelievedRepleteHeronMrDestructoid-Pv3ShM1z9awlAYC2",
+    "duration_seconds": 29.098,
+    "hud_timer": "35:45:11–35:45:12",
+    "observation": "Стрельба/прицеливание из-за края укрытия, попадания и смерть. Название клипа не доказывает ошибку защиты костюма; нужна конфигурация брони и лог BHS.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\ecologist.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\ecologist.jpg"
+  },
+  {
+    "key": "radar",
+    "title": "Радар",
+    "url": "https://www.twitch.tv/ycatan_/clip/BoxyObedientMeatloafM4xHeh-Uif7P_QlMTtB950V",
+    "duration_seconds": 60.01,
+    "hud_timer": "16:55:41",
+    "observation": "Движение и обыск тел на лестницах внутри здания; в конце сильный урон/падение камеры. Источник по выбранным кадрам не установлен; баг лестницы или пси-урона не подтверждён.",
+    "local_video": "D:\\GAMMA\\_work\\ycatan-review-20261120\\radar.mp4",
+    "contact_sheet": "D:\\GAMMA\\_work\\ycatan-review-20261120\\radar.jpg"
+  }
+]

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<w>
+	<file name="ui\ui_upgrade_indicator">
+		<texture id="ui_upgrade_arrow2_custom" x="0" y="0" width="50" height="50" />
+		<texture id="ui_upgrade_arrow1_custom" x="0" y="50" width="35" height="35" />
+	</file>
+</w>

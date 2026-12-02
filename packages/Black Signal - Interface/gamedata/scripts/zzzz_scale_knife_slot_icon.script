@@ -1,0 +1,80 @@
+--[[
+	Scale icons in equipment UI slot cell_1 (knife).
+	Separate scale for 2x2 and 3x2 only.
+	Does not change slot size or highlight.
+--]]
+
+-- ====================== SETTINGS ======================
+local SCALE_2x2   = 1.45   -- для 2x2 (~200x200)
+local SCALE_3x2   = 1.25   -- для 3x2 (~300x200)
+local TARGET_INDX = 1      -- cell_1 = knife в XML
+-- ======================================================
+
+local function get_cells(sec)
+	if not sec then return 0, 0 end
+	local gw = SYS_GetParam(2, sec, "inv_grid_width", 1) or 1
+	local gh = SYS_GetParam(2, sec, "inv_grid_height", 1) or 1
+	local sc = SYS_GetParam(2, sec, "inv_grid_scale", 1) or 1
+	if sc < 1 then sc = 1 end
+	return math.ceil(gw / sc), math.ceil(gh / sc)
+end
+
+local function get_scale_for(sec)
+	local w, h = get_cells(sec)
+	if w == 2 and h == 2 then return SCALE_2x2 end
+	if w == 3 and h == 2 then return SCALE_3x2 end
+	-- 2x3 тоже можно, если нужно:
+	-- if w == 2 and h == 3 then return SCALE_3x2 end
+	return nil
+end
+
+local function scale_icon(ci, scale)
+	if not (ci and ci.ico and ci.cell) then return end
+
+	local ico = ci.ico
+	local w = ico:GetWidth()
+	local h = ico:GetHeight()
+	if w <= 0 or h <= 0 then return end
+
+	ico:SetWndSize(vector2():set(w * scale, h * scale))
+	utils_xml.align_to_center(ico, ci.cell)
+
+	if ci.shadow then
+		local sw = ci.shadow:GetWidth()
+		local sh = ci.shadow:GetHeight()
+		if sw > 0 and sh > 0 then
+			ci.shadow:SetWndSize(vector2():set(sw * scale, sh * scale))
+			utils_xml.align_to_center(ci.shadow, ci.cell)
+			local ratio = utils_xml.screen_ratio()
+			local pos = ico:GetWndPos()
+			ci.shadow:SetWndPos(vector2():set(pos.x + 1 * ratio, pos.y + 1))
+		end
+	end
+end
+
+local base_Set = utils_ui.UICellItem.Set
+function utils_ui.UICellItem:Set(obj, area)
+	local res = base_Set(self, obj, area)
+	if not res then return res end
+
+	if self.manual
+		and self.container
+		and self.container.ID == "actor_equ"
+		and self.indx == TARGET_INDX
+	then
+		local sec = self.section
+		if not sec and obj then
+			sec = (type(obj) == "string") and obj or obj:section()
+		end
+		local scale = get_scale_for(sec)
+		if scale and scale ~= 1 then
+			scale_icon(self, scale)
+		end
+	end
+
+	return res
+end
+
+function on_game_start()
+	printf("=== Scale knife-slot icons loaded (2x2=x%.2f, 3x2=x%.2f) ===", SCALE_2x2, SCALE_3x2)
+end

@@ -1,0 +1,12 @@
+{
+  "version": "0.1.1",
+  "profile": "G.A.M.M.A",
+  "recoil_provider": "D:\\GAMMA\\mods\\G.A.M.M.A. Enhanced Recoil\\gamedata\\scripts\\grok_bo_enhanced_recoil.script",
+  "recoil_source_sha256": "3cd6e99eba51d0397cf2c9ffc76518d7d23325aa8072287d06dcdb96d7d68939",
+  "scope": "Active MO2 winning files only; loose base game API docs and base scripts used as engine reference.",
+  "changes": [
+    "XP x1.25 plus +2% per 2 levels",
+    "No extra carry weight or knife bonuses",
+    "ADS recoil replaces sway by user choice"
+  ]
+}

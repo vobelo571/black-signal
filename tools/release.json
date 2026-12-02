@@ -1,0 +1,133 @@
+{
+  "version": "0.2.0",
+  "date": "2026-12-02",
+  "repository": "https://github.com/vobelo571/black-signal",
+  "packages": [
+    {
+      "id": "core",
+      "name": "Black Signal - Core and Fixes",
+      "path": "packages/Black Signal - Core and Fixes",
+      "description": "Исправления механик, артефактов, урона, BHS и анимаций.",
+      "archive": "BLACK-SIGNAL-core-0.2.0.zip"
+    },
+    {
+      "id": "gameplay",
+      "name": "Black Signal - Gameplay",
+      "path": "packages/Black Signal - Gameplay",
+      "description": "Торговцы, проводник, тайники, навыки и ожидание без затемнения.",
+      "archive": "BLACK-SIGNAL-gameplay-0.2.0.zip"
+    },
+    {
+      "id": "equipment-world",
+      "name": "Black Signal - Equipment and World",
+      "path": "packages/Black Signal - Equipment and World",
+      "description": "Снаряжение, шлемы, арсенал NPC и погода.",
+      "archive": "BLACK-SIGNAL-equipment-world-0.2.0.zip"
+    },
+    {
+      "id": "interface",
+      "name": "Black Signal - Interface",
+      "path": "packages/Black Signal - Interface",
+      "description": "КПК, SOTA UI, HD-иконки, GRIP, радио и управление сохранениями.",
+      "archive": "BLACK-SIGNAL-interface-0.2.0.zip"
+    }
+  ],
+  "addons": [
+    {
+      "id": "footsteps-config",
+      "name": "Шаги NPC: конфигурация Oleh",
+      "path": "modules/footsteps-config",
+      "description": "Выделенная настройка step_params исходного конфига Oleh.",
+      "archive": "BLACK-SIGNAL-footsteps-config-1.0.0.zip",
+      "requires": [
+        "gamma"
+      ],
+      "notes": "Исходный автор oleh5230. Старый вариант; не является восстановленной звуковой частью Fireteam."
+    },
+    {
+      "id": "campfire-rest",
+      "name": "Отдых у костра",
+      "path": "modules/campfire-rest",
+      "description": "Посадка у костра, плавная камера и интеграция лечения.",
+      "archive": "BLACK-SIGNAL-campfire-rest-1.0.0.zip",
+      "requires": [
+        "gamma",
+        "lnct"
+      ],
+      "notes": "Ctrl+V; MCM для настроек необязателен. Включает override LNCT Campfire Healing."
+    },
+    {
+      "id": "rf-frequency-plus",
+      "name": "RF-Частота+",
+      "path": "modules/rf-frequency-plus",
+      "description": "Активные частоты заданий и районы поиска в подсказке ресивера.",
+      "archive": "BLACK-SIGNAL-rf-frequency-plus-1.0.2.zip",
+      "requires": [
+        "gamma"
+      ],
+      "notes": "RF-задания берутся из установленной GAMMA; собственных заданий не создаёт."
+    },
+    {
+      "id": "audible-footsteps",
+      "name": "Слышимые шаги врагов",
+      "path": "modules/audible-footsteps",
+      "description": "Пространственный звук движущихся врагов из звуковой части Fireteam.",
+      "archive": "BLACK-SIGNAL-audible-footsteps-1.0.0.zip",
+      "requires": [
+        "gamma",
+        "gamma-footsteps"
+      ],
+      "notes": "Не включать вместе с полным Fireteam AI; дополнительные шаги могут суммироваться с обычными."
+    },
+    {
+      "id": "merramun-casino",
+      "name": "Merramun: ноутбук-казино",
+      "path": "modules/merramun-casino",
+      "description": "Каскадный слот на ноутбуке в бункере учёных.",
+      "archive": "BLACK-SIGNAL-merramun-casino-0.3.0-laptop.zip",
+      "requires": [
+        "gamma",
+        "dltx"
+      ],
+      "notes": "Взята установленная версия. Использует изображения и звуки Welcome to the Game III; авторы оригинала сохраняются."
+    },
+    {
+      "id": "nasoska-photo",
+      "name": "Ycatan_: фотография",
+      "path": "modules/nasoska-photo",
+      "description": "Отдельная замена фотографии и её иконки.",
+      "archive": "BLACK-SIGNAL-nasoska-photo-1.0.zip",
+      "requires": [
+        "gamma",
+        "dltx"
+      ],
+      "notes": "Персональный мод для Ycatan_; материал пользователя. Необязательный компонент."
+    },
+    {
+      "id": "laser-fix",
+      "name": "Лазеры: исправление шейдеров",
+      "path": "modules/laser-fix",
+      "description": "Лазеры: исправление шейдеров. Совместимые файлы из исправленной локальной установки.",
+      "archive": "BLACK-SIGNAL-laser-fix-1.0.0.zip",
+      "requires": [
+        "gamma",
+        "laser-settings",
+        "sss"
+      ],
+      "notes": "DX11/r3. Проверять с той же версией базовых шейдеров. Диагностические скрипты и кэш не включены."
+    },
+    {
+      "id": "reticle-fix",
+      "name": "Ракурс и 1П76: исправление сеток",
+      "path": "modules/reticle-fix",
+      "description": "Ракурс и 1П76: исправление сеток. Совместимые файлы из исправленной локальной установки.",
+      "archive": "BLACK-SIGNAL-reticle-fix-1.0.0.zip",
+      "requires": [
+        "gamma",
+        "3dss",
+        "mark-switch"
+      ],
+      "notes": "DX11/r3. Проверять с той же версией базовых шейдеров. Диагностические скрипты и кэш не включены."
+    }
+  ]
+}

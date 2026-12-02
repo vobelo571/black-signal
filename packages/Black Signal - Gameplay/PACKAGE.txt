@@ -1,0 +1,22 @@
+Black Signal - Gameplay
+
+Consolidated from:
+1014- FLX Yantar Guide
+1012- FLX Yantar Hunter Trader
+1009- FLX Belt Presets
+1008- FLX Stash Network
+1008- FLX Arena Mutant Trader
+1004- FLX Repeat Loot
+FLX Skill Perks
+Duty and Military Career Ranks - FLX
+999- FLX QAW Auto Food Meds
+
+Runtime files are byte-identical to the previous effective G.A.M.M.A profile.
+Only winning files are shipped. Disabled features remain archived.
+Internal script names and save keys are unchanged.
+Original documentation and attribution: documentation/
+Full source archive: D:\GAMMA\_work\black-signal-consolidation-20261121-021318\original-mods
+
+2026-11-24: Visible item waiting added. gamedata/scripts/Wait.script overrides
+G.A.M.M.A. Books Pass Time; Gameplay must have higher MO2 priority.
+Black Signal runtime paths remain disjoint. See README.txt and CHANGELOG.txt.

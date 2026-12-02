@@ -1,0 +1,23 @@
+{
+  "version": "1.2.2",
+  "result": "PASS",
+  "engine": "AnomalyDX11.exe through G.A.M.M.A MO2 profile",
+  "runtime_catalogue": 367,
+  "reviewed_rules": 367,
+  "automatic_rules": 0,
+  "unreachable": 0,
+  "empty_pools": 0,
+  "hud_model_checks": 367,
+  "runtime_equipped_cases": [
+    "wpn_pm_custom_pm_upgr_kit",
+    "wpn_pm_pm_upgr_kit",
+    "wpn_pm_actor_pm_upgr_kit",
+    "wpn_pm_pm_upgr_kit_lazup_pl15",
+    "wpn_pm_actor_pm_upgr_kit_lazup_pl15",
+    "wpn_g36k_rwap"
+  ],
+  "saved_game_loaded": true,
+  "isolated_save_copy": true,
+  "original_save_hashes_unchanged": true,
+  "source_log": "D:\\GAMMA\\_work\\flx_npc_arsenal\\hud_fix\\hud-and-spawn-engine-final.log"
+}

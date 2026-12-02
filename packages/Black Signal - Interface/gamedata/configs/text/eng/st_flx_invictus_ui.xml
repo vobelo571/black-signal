@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_inv_title">
+    <text>INVICTUS</text>
+  </string>
+  <string id="st_flx_inv_back">
+    <text>Back to map</text>
+  </string>
+  <string id="st_flx_inv_achieved">
+    <text>Achieved</text>
+  </string>
+  <string id="st_flx_inv_failed">
+    <text>Requirements failed</text>
+  </string>
+  <string id="st_flx_inv_eligible">
+    <text>Eligible</text>
+  </string>
+  <string id="st_flx_inv_in_progress">
+    <text>In progress</text>
+  </string>
+  <string id="st_flx_inv_unknown">
+    <text>Unknown</text>
+  </string>
+  <string id="st_flx_inv_not_eligible">
+    <text>Not eligible</text>
+  </string>
+  <string id="st_flx_inv_pass">
+    <text>Passed</text>
+  </string>
+  <string id="st_flx_inv_pending">
+    <text>Pending</text>
+  </string>
+  <string id="st_flx_inv_fail">
+    <text>Failed</text>
+  </string>
+  <string id="st_flx_inv_row_story">
+    <text>Story mode</text>
+  </string>
+  <string id="st_flx_inv_row_ironman">
+    <text>Ironman</text>
+  </string>
+  <string id="st_flx_inv_row_gameplay">
+    <text>Gameplay difficulty</text>
+  </string>
+  <string id="st_flx_inv_row_economy">
+    <text>Economy difficulty</text>
+  </string>
+  <string id="st_flx_inv_row_debug">
+    <text>Debug mode disabled</text>
+  </string>
+  <string id="st_flx_inv_row_afterglow">
+    <text>Afterglow completion</text>
+  </string>
+  <string id="st_flx_inv_reasons">
+    <text>Check details</text>
+  </string>
+  <string id="st_flx_inv_reason_debug_active">
+    <text>Debug mode is currently enabled.</text>
+  </string>
+  <string id="st_flx_inv_reason_story_disabled">
+    <text>Story mode is disabled.</text>
+  </string>
+  <string id="st_flx_inv_reason_ironman_inactive">
+    <text>Ironman mode is not active.</text>
+  </string>
+  <string id="st_flx_inv_reason_ironman_turned_off">
+    <text>Ironman was disabled during this playthrough.</text>
+  </string>
+  <string id="st_flx_inv_reason_ironman_died_twice">
+    <text>The permitted death limit was exceeded.</text>
+  </string>
+  <string id="st_flx_inv_reason_gameplay_not_max">
+    <text>Gameplay difficulty is below the maximum.</text>
+  </string>
+  <string id="st_flx_inv_reason_gameplay_changed">
+    <text>Gameplay difficulty changed during this playthrough.</text>
+  </string>
+  <string id="st_flx_inv_reason_economy_not_max">
+    <text>Economy difficulty is below the maximum.</text>
+  </string>
+  <string id="st_flx_inv_reason_economy_changed">
+    <text>Economy difficulty changed during this playthrough.</text>
+  </string>
+  <string id="st_flx_inv_reason_debug_used">
+    <text>A record of debug use is present.</text>
+  </string>
+  <string id="st_flx_inv_reason_unknown">
+    <text>The reason could not be determined.</text>
+  </string>
+</string_table>

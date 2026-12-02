@@ -1,0 +1,92 @@
+-- Optional non-blocking desktop effects. Native bindings verified in
+-- script_sound_script.cpp, UIStatic_script.cpp and UIWindow_script.cpp.
+-- No sound handles are constructed or played while this module loads.
+local sounds, last_cue = {}, {}
+local options = {sounds = true, animations = true, volume = 0.65}
+local cue_volume = {boot = 0.65, app_open = 0.60, home = 0.55,
+    click = 0.45, error = 0.50, recover = 0.55}
+
+function configure(settings)
+    if type(settings) ~= "table" then return end
+    if settings.sounds ~= nil then options.sounds = not not settings.sounds end
+    if settings.animations ~= nil then options.animations = not not settings.animations end
+    if type(settings.volume) == "number" then options.volume = math.max(0, math.min(0.7, settings.volume)) end
+end
+
+function play(cue)
+    if not options.sounds or not db.actor or not cue_volume[cue] then return false end
+    local now = time_global()
+    local previous = last_cue[cue]
+    if previous and now >= previous and now - previous < 140 then return false end
+    sounds[cue] = sounds[cue] or sound_object("flx_pda_os\\" .. cue)
+    -- Explicit volume avoids the engine's default full-volume first sample.
+    sounds[cue]:play_no_feedback(db.actor, sound_object.s2d, 0,
+        vector():set(0, 0, 0), math.min(options.volume, cue_volume[cue]), 1)
+    last_cue[cue] = now
+    return true
+end
+
+local function capture(owner)
+    if owner.flx_fx_base then return end
+    owner.flx_fx_base = {}
+    for index, icon in ipairs(owner.icons) do
+        local pos = icon:GetWndPos()
+        owner.flx_fx_base[index] = {x = pos.x, y = pos.y,
+            color = owner.descriptions[index]:GetTextColor()}
+    end
+end
+
+local function restore(owner)
+    if not owner.flx_fx_base then return end
+    for index, base in ipairs(owner.flx_fx_base) do
+        owner.icons[index]:SetWndPos(vector2():set(base.x, base.y))
+        owner.descriptions[index]:SetTextColor(base.color)
+    end
+end
+
+function animate_desktop(owner)
+    capture(owner)
+    restore(owner)
+    owner.flx_fx_start = options.animations and time_global() or nil
+    if owner.flx_fx_start then update_desktop(owner) end
+end
+
+function enter_desktop(owner)
+    -- Power/standby audio belongs to the actual device opening lifecycle,
+    -- not get_ui()/Reset(), which may also run during a detached UI probe.
+    owner.flx_fx_boot_until = nil
+    owner.subtitle:SetText(game.translate_string("st_flx_fx_welcome"))
+    animate_desktop(owner)
+end
+
+function leave_desktop(owner)
+    -- The native router switches screens immediately. Restore visual state
+    -- before detaching; never defer a launch to wait for an exit animation.
+    restore(owner)
+    if owner.flx_fx_boot_until then owner.subtitle:SetText(game.translate_string("st_flx_fx_welcome")) end
+    owner.flx_fx_start = nil
+    owner.flx_fx_boot_until = nil
+end
+
+function update_desktop(owner)
+    local now = time_global()
+    if owner.flx_fx_boot_until and now >= owner.flx_fx_boot_until then
+        owner.subtitle:SetText(game.translate_string("st_flx_fx_welcome"))
+        owner.flx_fx_boot_until = nil
+    end
+    if not owner.flx_fx_start then return end
+    local elapsed = math.max(0, now - owner.flx_fx_start)
+    if not options.animations or elapsed >= 250 then
+        restore(owner)
+        owner.flx_fx_start = nil
+        return
+    end
+    for index, base in ipairs(owner.flx_fx_base) do
+        local progress = math.max(0, math.min(1, (elapsed - (index - 1) * 10) / 180))
+        local ease = 1 - (1 - progress) ^ 3
+        owner.icons[index]:SetWndPos(vector2():set(base.x, base.y + 6 * (1 - ease)))
+        local alpha = math.floor(base.color / 16777216) % 256
+        local rgb = base.color % 16777216
+        owner.descriptions[index]:SetTextColor(math.floor(alpha * (0.45 + 0.55 * ease)) * 16777216 + rgb)
+    end
+end

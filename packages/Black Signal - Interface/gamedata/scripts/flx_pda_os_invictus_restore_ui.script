@@ -1,0 +1,83 @@
+-- Each MCM row owns its native widgets. No singleton or global UI callbacks:
+-- rebuilding MCM after resize creates a fresh row and fresh message receiver.
+local function tr(key) return game.translate_string(key) end
+
+function guard()
+    if DEV_DEBUG or DEV_DEBUG_DEV then return false, "debug_active" end
+    if not (db and db.actor and db.actor:alive()) then return false, "actor_unavailable" end
+    if has_alife_info("story_mode_disabled") then return false, "story_disabled" end
+    if not (flx_pda_os_invictus and flx_pda_os_invictus.restore_eligibility) then
+        return false, "restore_unavailable"
+    end
+    return flx_pda_os_invictus.initial_setup_available()
+end
+
+class "UIInvictusRestore" (CUIScriptWnd)
+
+function UIInvictusRestore:__init(anchor) super()
+    self:SetAutoDelete(true)
+    self:SetWndPos(vector2():set(0,0))
+    self:SetWndSize(vector2():set(anchor:GetWidth(),76))
+    anchor:AttachChild(self)
+    local xml = CScriptXmlInit()
+    xml:ParseFile("flx_invictus_controls.xml")
+    self.button = xml:Init3tButton("restore_button",self)
+    self.button:SetWndSize(vector2():set(math.max(80,anchor:GetWidth()-20),32))
+    self.result = xml:InitTextWnd("restore_result",self)
+    self.result:SetWndSize(vector2():set(math.max(80,anchor:GetWidth()-20),38))
+    self.box = CUIMessageBoxEx()
+    self:Register(self.button,"restore")
+    self:Register(self.box,"confirm")
+    self:AddCallback("restore",ui_events.BUTTON_CLICKED,self.OnRestore,self)
+    self:AddCallback("confirm",ui_events.MESSAGE_BOX_YES_CLICKED,self.OnYes,self)
+    self:AddCallback("confirm",ui_events.MESSAGE_BOX_NO_CLICKED,self.OnCancel,self)
+    self:AddCallback("confirm",ui_events.MESSAGE_BOX_CANCEL_CLICKED,self.OnCancel,self)
+    self.pending = false
+    -- CUIDialogWnd starts hidden (m_bShowMe=false), even as an attached child.
+    -- Show the inline row, without pushing it onto the modal dialog stack.
+    self:Show(true)
+    self:Enable(true)
+end
+
+function UIInvictusRestore:__finalize()
+    self.pending = false
+    if self.box then pcall(function() self.box:HideDialog() end) end
+end
+
+function UIInvictusRestore:Report(reason)
+    self.result:SetText(tr("st_flx_invictus_restore_"..(reason or "restore_failed")))
+end
+
+function UIInvictusRestore:OnRestore()
+    if self.pending then return end
+    local ok, reason = guard()
+    if not ok then self:Report(reason); return end
+    self.pending = true
+    self.box:InitMessageBox("message_box_yes_no")
+    self.box:SetText(tr("st_flx_invictus_restore_confirm"))
+    self.box:ShowDialog(true)
+end
+
+function UIInvictusRestore:OnCancel()
+    self.pending = false
+    self.box:HideDialog()
+end
+
+function UIInvictusRestore:OnYes()
+    if not self.pending then return end
+    self:OnCancel()
+    local allowed, reason = guard()
+    if not allowed then self:Report(reason); return end
+    local called, ok, result = pcall(flx_pda_os_invictus.restore_eligibility)
+    self:Report(called and result or "restore_failed")
+end
+
+function mount(anchor, handlers)
+    if not anchor then return end
+    if handlers and handlers.desc then
+        handlers.desc:SetText("")
+        handlers.desc:SetWndSize(vector2():set(anchor:GetWidth(),88))
+    end
+    anchor:SetWndSize(vector2():set(anchor:GetWidth(),88))
+    return UIInvictusRestore(anchor)
+end

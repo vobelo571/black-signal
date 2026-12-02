@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    "Every two/five levels and caps",
+    "XP composition, existing modifiers and no negative XP",
+    "Trading uses completed price; excluded sale categories unchanged",
+    "Tool roll preserves only tool, never dismantled item or unrelated use",
+    "BHS medkit bonus is dynamic and leaves duration unchanged",
+    "Condition modifiers do not stack and restore before saving",
+    "External condition change adopted without multiplying earlier perk",
+    "Weapon factors, repeated updates, switch, save and NPC transfer restoration",
+    "Walking bias applies only on ground movement, restores on sprint/jump",
+    "Second wind triggers once per crossing and cooldown survives save/load",
+    "Medicine booster enhancement does not re-amplify stronger existing booster",
+    "Hunger reduction uses natural rate, not observed food/fast-travel drain",
+    "PDA dynamic descriptions, next milestone and unrelated articles preserved",
+    "Disabled addon restores baseline effects and XP, suppresses perks",
+    "LuaJIT 5.1 compilation and localized XML/texture mappings",
+    "CStringTable engine constraint: every localized text is nonempty"
+  ],
+  "limits": "Mocked engine behavior; in-game launch and PDA rendering not verified."
+}

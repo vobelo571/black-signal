@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+  <string id="st_flx_hx_sledopyt_name">
+    <text>Trailfinder Helmet</text>
+  </string>
+  <string id="st_flx_hx_sledopyt_descr">
+    <text>A light field helmet with padded suspension and protective goggles. Its low weight and modest fragment protection make it useful on long hikes. No gas mask is included.</text>
+  </string>
+  <string id="st_flx_hx_gorn_name">
+    <text>Forge Helmet</text>
+  </string>
+  <string id="st_flx_hx_gorn_descr">
+    <text>Industrial protective headgear adapted for work around thermal anomalies. A dense hood with a broad protective visor covers the head and neck. It offers little reassurance in a firefight.</text>
+  </string>
+  <string id="st_flx_hx_peleng_name">
+    <text>Bearing Helmet</text>
+  </string>
+  <string id="st_flx_hx_peleng_descr">
+    <text>A field helmet with a shielding liner and a full-face mask. A heavy kit for areas with weak psi activity. It does not replace the special psi helmet; keep clear of powerful emitters.</text>
+  </string>
+  <string id="st_flx_hx_ssh68_name">
+    <text>SSh-68 Steel Helmet</text>
+  </string>
+  <string id="st_flx_hx_ssh68_descr">
+    <text>An army steel helmet from surplus stocks. Worn paint and a replacement strap suggest several previous owners. An inexpensive defence against knocks and small fragments, with the face left exposed.</text>
+  </string>
+  <string id="st_flx_hx_zsh12m_name">
+    <text>ZSh-1-2M Helmet</text>
+  </string>
+  <string id="st_flx_hx_zsh12m_descr">
+    <text>An assault helmet with a large visor and nape protection. This example reached the Zone already worn, with replacement padding. Heavy, but it covers both head and face; no breathing mask is included.</text>
+  </string>
+  <string id="st_flx_hx_pasgt_name">
+    <text>PASGT Helmet</text>
+  </string>
+  <string id="st_flx_hx_pasgt_descr">
+    <text>An older army helmet made from aramid composite. In the Zone it is worn with a simple chin strap, often without its original cover. It offers protection from small fragments, while leaving the face and breathing unprotected.</text>
+  </string>
+  <string id="st_flx_hx_altyn_name">
+    <text>Altyn Helmet</text>
+  </string>
+  <string id="st_flx_hx_altyn_descr">
+    <text>A heavy titanium assault helmet with an armoured visor. Its worn shell and replacement padding suggest long service before it reached the Zone. Built for tight corridors and close firefights; no gas mask is included.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_sledopyt_name">
+    <text>Suspension adjustment</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_sledopyt_descr">
+    <text>A lighter chin strap and adjusted suspension modestly reduce weight and the burden of prolonged wear.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_sledopyt_name">
+    <text>Padded liner</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_sledopyt_descr">
+    <text>A denser liner modestly improves heat and claw protection at a small weight cost. The face remains open.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_gorn_name">
+    <text>Suspension adjustment</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_gorn_descr">
+    <text>A lighter chin strap and adjusted suspension modestly reduce weight and the burden of prolonged wear.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_gorn_name">
+    <text>Reflective thermal liner</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_gorn_descr">
+    <text>An additional reflective layer improves heat protection. It uses the space reserved for the enhanced filter.</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_gorn_name">
+    <text>Enhanced filter</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_gorn_descr">
+    <text>A denser filter improves chemical and radiation protection. It replaces the additional thermal liner.</text>
+  </string>
+  <string id="st_up_firste_flx_hx_gorn_name">
+    <text>Heat-resistant seams</text>
+  </string>
+  <string id="st_up_firste_flx_hx_gorn_descr">
+    <text>Heat-resistant seam finishing reduces thermal wear and adds a small amount of heat protection.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_peleng_name">
+    <text>Suspension adjustment</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_peleng_descr">
+    <text>A lighter chin strap and adjusted suspension modestly reduce weight and the burden of prolonged wear.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_peleng_name">
+    <text>Additional shielding</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_peleng_descr">
+    <text>An additional shielding layer improves ordinary psi resistance at a weight cost. It excludes the enhanced filter and does not replace the special psi helmet.</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_peleng_name">
+    <text>Enhanced filter</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_peleng_descr">
+    <text>A denser filter improves chemical and radiation protection, leaving no room for the additional shielding layer.</text>
+  </string>
+  <string id="st_up_firste_flx_hx_peleng_name">
+    <text>Shielding joint adjustment</text>
+  </string>
+  <string id="st_up_firste_flx_hx_peleng_descr">
+    <text>Adjusted shielding joints add a small amount of ordinary psi resistance. They do not bypass story psi barriers.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_ssh68_name">
+    <text>Suspension adjustment</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_ssh68_descr">
+    <text>A lighter chin strap and adjusted suspension modestly reduce weight and the burden of prolonged wear.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_ssh68_name">
+    <text>Reinforced fittings</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_ssh68_descr">
+    <text>Reinforced fittings and replacement padding reduce impact wear without changing shell penetration resistance.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_zsh12m_name">
+    <text>Suspension adjustment</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_zsh12m_descr">
+    <text>A lighter chin strap and adjusted suspension modestly reduce weight and the burden of prolonged wear.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_zsh12m_name">
+    <text>Reinforced fittings</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_zsh12m_descr">
+    <text>Reinforced fittings and replacement padding reduce impact wear without changing shell penetration resistance.</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_zsh12m_name">
+    <text>Shock-absorbing padding</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_zsh12m_descr">
+    <text>Thicker padding absorbs part of an impact and modestly improves blast protection. Heavier; replaces reinforced fittings.</text>
+  </string>
+  <string id="st_up_firste_flx_hx_zsh12m_name">
+    <text>Lightweight suspension</text>
+  </string>
+  <string id="st_up_firste_flx_hx_zsh12m_descr">
+    <text>A lighter suspension modestly reduces weight and burden while retaining the shell and clear visor.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_pasgt_name">
+    <text>Suspension adjustment</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_pasgt_descr">
+    <text>A lighter chin strap and adjusted suspension modestly reduce weight and the burden of prolonged wear.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_pasgt_name">
+    <text>Reinforced fittings</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_pasgt_descr">
+    <text>Reinforced fittings and replacement padding reduce impact wear without changing shell penetration resistance.</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_altyn_name">
+    <text>Suspension adjustment</text>
+  </string>
+  <string id="st_up_firsta_flx_hx_altyn_descr">
+    <text>A lighter chin strap and adjusted suspension modestly reduce weight and the burden of prolonged wear.</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_altyn_name">
+    <text>Reinforced fittings</text>
+  </string>
+  <string id="st_up_firstc_flx_hx_altyn_descr">
+    <text>Reinforced fittings and replacement padding reduce impact wear without changing shell penetration resistance.</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_altyn_name">
+    <text>Shock-absorbing padding</text>
+  </string>
+  <string id="st_up_firstd_flx_hx_altyn_descr">
+    <text>Thicker padding absorbs part of an impact and modestly improves blast protection at a weight cost. It replaces reinforced fittings.</text>
+  </string>
+  <string id="st_up_firste_flx_hx_altyn_name">
+    <text>Lighter internal fittings</text>
+  </string>
+  <string id="st_up_firste_flx_hx_altyn_descr">
+    <text>Lighter internal fittings reduce mass without changing the titanium shell or armoured visor.</text>
+  </string>
+</string_table>

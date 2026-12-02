@@ -1,0 +1,6 @@
+<w>
+	<file name="ui\ui_actor_hint_wnd">
+		<texture id="ui_inGame2_Patroni_HUD_gold_bar" x="678" y="179" width="138" height="8" />
+		<texture id="ui_inGame2_Patroni_HUD_bhs_bar"  x="678" y="179" width="70"  height="8" />
+	</file>
+</w>

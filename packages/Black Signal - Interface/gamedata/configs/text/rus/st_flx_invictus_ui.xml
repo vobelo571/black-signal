@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_inv_title">
+    <text>ИНВИКТУС</text>
+  </string>
+  <string id="st_flx_inv_back">
+    <text>Назад к карте</text>
+  </string>
+  <string id="st_flx_inv_achieved">
+    <text>Получено</text>
+  </string>
+  <string id="st_flx_inv_failed">
+    <text>Условия нарушены</text>
+  </string>
+  <string id="st_flx_inv_eligible">
+    <text>Условия соблюдены</text>
+  </string>
+  <string id="st_flx_inv_in_progress">
+    <text>В процессе</text>
+  </string>
+  <string id="st_flx_inv_unknown">
+    <text>Нет достоверных данных</text>
+  </string>
+  <string id="st_flx_inv_not_eligible">
+    <text>Недоступно</text>
+  </string>
+  <string id="st_flx_inv_pass">
+    <text>Выполнено</text>
+  </string>
+  <string id="st_flx_inv_pending">
+    <text>Ещё не выполнено</text>
+  </string>
+  <string id="st_flx_inv_fail">
+    <text>Нарушено</text>
+  </string>
+  <string id="st_flx_inv_row_story">
+    <text>Сюжетный режим</text>
+  </string>
+  <string id="st_flx_inv_row_ironman">
+    <text>Железная воля</text>
+  </string>
+  <string id="st_flx_inv_row_gameplay">
+    <text>Сложность игры</text>
+  </string>
+  <string id="st_flx_inv_row_economy">
+    <text>Сложность экономики</text>
+  </string>
+  <string id="st_flx_inv_row_debug">
+    <text>Без отладочного режима</text>
+  </string>
+  <string id="st_flx_inv_row_afterglow">
+    <text>Завершение «Послесвечения»</text>
+  </string>
+  <string id="st_flx_inv_reasons">
+    <text>Подробности проверки</text>
+  </string>
+  <string id="st_flx_inv_reason_debug_active">
+    <text>Сейчас включён отладочный режим.</text>
+  </string>
+  <string id="st_flx_inv_reason_story_disabled">
+    <text>Сюжетный режим отключён.</text>
+  </string>
+  <string id="st_flx_inv_reason_ironman_inactive">
+    <text>Режим «Железная воля» не активен.</text>
+  </string>
+  <string id="st_flx_inv_reason_ironman_turned_off">
+    <text>В этом прохождении отключали «Железную волю».</text>
+  </string>
+  <string id="st_flx_inv_reason_ironman_died_twice">
+    <text>Превышен допустимый предел смертей.</text>
+  </string>
+  <string id="st_flx_inv_reason_gameplay_not_max">
+    <text>Текущая сложность игры ниже максимальной.</text>
+  </string>
+  <string id="st_flx_inv_reason_gameplay_changed">
+    <text>Сложность игры менялась в этом прохождении.</text>
+  </string>
+  <string id="st_flx_inv_reason_economy_not_max">
+    <text>Текущая сложность экономики ниже максимальной.</text>
+  </string>
+  <string id="st_flx_inv_reason_economy_changed">
+    <text>Сложность экономики менялась в этом прохождении.</text>
+  </string>
+  <string id="st_flx_inv_reason_debug_used">
+    <text>Сохранена отметка об использовании отладки.</text>
+  </string>
+  <string id="st_flx_inv_reason_unknown">
+    <text>Причину не удалось определить.</text>
+  </string>
+</string_table>

@@ -1,0 +1,381 @@
+; Helmets Expansion 0.2.0: seven universal items, private effects, no stock preset mutations.
+
+[flx_hx_sledopyt]:helm_hardhat
+$spawn = "outfit\flx_hx\sledopyt"
+inv_name = st_flx_hx_sledopyt_name
+inv_name_short = st_flx_hx_sledopyt_name
+description = st_flx_hx_sledopyt_descr
+kind = o_helmet
+tier = 1
+visual = dynamics\helmets\flx_hx\flx_hx_sledopyt.ogf
+icons_texture = ui\ui_icon_flx_hx
+inv_grid_width = 2
+inv_grid_height = 2
+inv_grid_x = 0
+inv_grid_y = 0
+upgr_icon_path = ui\ui_upgrade_flx_hx
+upgr_icon_x = 0
+upgr_icon_y = 0
+upgr_icon_width = 150
+upgr_icon_height = 150
+repair_type = helmet_light
+upgrades = up_gr_firstab_flx_hx_sledopyt
+upgrade_scheme = up_scheme_helm_resp_1
+installed_upgrades = 
+nightvision_sect = 
+bones_koeff_protection = actor_flx_hx_sledopyt
+immunities_sect = flx_hx_sledopyt_immunities
+control_inertion_factor = 1.0
+inv_weight = 1.8
+cost = 7600
+power_loss = 0.04
+hit_fraction_actor = 0.82
+burn_protection = 0.008
+shock_protection = 0.035
+radiation_protection = 0
+chemical_burn_protection = 0
+telepatic_protection = 0.015
+strike_protection = 0
+explosion_protection = 0.16
+wound_protection = 0.025
+power_restore_speed = 0
+
+[flx_hx_sledopyt_headgear_hud]:helm_hardhat_headgear_hud
+item_visual = dynamics\weapons\wpn_headgear\flx_hx\flx_hx_sledopyt_hud.ogf
+
+[flx_hx_sledopyt_immunities]:sect_helm_hardhat_immunities
+
+[actor_flx_hx_sledopyt]:body_damage_absent
+bip01_neck = 1, 0.01
+bip01_head = 1, 0.15
+eyelid_1 = 1, 0.015
+eye_left = 1, 0.015
+eye_right = 1, 0.015
+jaw_1 = 1, 0
+ap_scale = 0.95
+
+[flx_hx_gorn]:helm_protective
+$spawn = "outfit\flx_hx\gorn"
+inv_name = st_flx_hx_gorn_name
+inv_name_short = st_flx_hx_gorn_name
+description = st_flx_hx_gorn_descr
+kind = o_helmet
+tier = 2
+visual = dynamics\helmets\flx_hx\flx_hx_gorn.ogf
+icons_texture = ui\ui_icon_flx_hx
+inv_grid_width = 2
+inv_grid_height = 2
+inv_grid_x = 2
+inv_grid_y = 0
+upgr_icon_path = ui\ui_upgrade_flx_hx
+upgr_icon_x = 150
+upgr_icon_y = 0
+upgr_icon_width = 150
+upgr_icon_height = 150
+repair_type = helmet_medium
+upgrades = up_gr_firstab_flx_hx_gorn
+upgrade_scheme = up_scheme_helm_resp_2
+installed_upgrades = 
+nightvision_sect = 
+bones_koeff_protection = actor_flx_hx_gorn
+immunities_sect = flx_hx_gorn_immunities
+control_inertion_factor = 1.0
+inv_weight = 3.8
+cost = 23500
+power_loss = 0.075
+hit_fraction_actor = 0.88
+burn_protection = 0.14
+shock_protection = 0.06
+radiation_protection = 0.02
+chemical_burn_protection = 0.07
+telepatic_protection = 0.03
+strike_protection = 0
+explosion_protection = 0.025
+wound_protection = 0.04
+power_restore_speed = 0
+
+[flx_hx_gorn_headgear_hud]:helm_protective_headgear_hud
+item_visual = dynamics\weapons\wpn_headgear\flx_hx\flx_hx_gorn_hud.ogf
+
+[flx_hx_gorn_immunities]:sect_helm_protective_immunities
+burn_immunity = 0.04
+
+[actor_flx_hx_gorn]:body_damage_absent
+bip01_neck = 1, 0.07
+bip01_head = 1, 0.11
+eyelid_1 = 1, 0.06
+eye_left = 1, 0.06
+eye_right = 1, 0.06
+jaw_1 = 1, 0.06
+ap_scale = 0.96
+
+[flx_hx_peleng]:helm_protective
+$spawn = "outfit\flx_hx\peleng"
+inv_name = st_flx_hx_peleng_name
+inv_name_short = st_flx_hx_peleng_name
+description = st_flx_hx_peleng_descr
+kind = o_helmet
+tier = 3
+visual = dynamics\helmets\flx_hx\flx_hx_peleng.ogf
+icons_texture = ui\ui_icon_flx_hx
+inv_grid_width = 2
+inv_grid_height = 2
+inv_grid_x = 4
+inv_grid_y = 0
+upgr_icon_path = ui\ui_upgrade_flx_hx
+upgr_icon_x = 300
+upgr_icon_y = 0
+upgr_icon_width = 150
+upgr_icon_height = 150
+repair_type = helmet_medium
+upgrades = up_gr_firstab_flx_hx_peleng
+upgrade_scheme = up_scheme_helm_resp_2
+installed_upgrades = 
+nightvision_sect = 
+bones_koeff_protection = actor_flx_hx_peleng
+immunities_sect = flx_hx_peleng_immunities
+control_inertion_factor = 1.0
+inv_weight = 4.2
+cost = 26000
+power_loss = 0.085
+hit_fraction_actor = 0.88
+burn_protection = 0.027
+shock_protection = 0.06
+radiation_protection = 0.025
+chemical_burn_protection = 0.095
+telepatic_protection = 0.12
+strike_protection = 0
+explosion_protection = 0.025
+wound_protection = 0.04
+power_restore_speed = 0
+
+[flx_hx_peleng_headgear_hud]:helm_hardhat_headgear_hud
+item_visual = dynamics\weapons\wpn_headgear\flx_hx\flx_hx_peleng_hud.ogf
+
+[flx_hx_peleng_immunities]:sect_helm_protective_immunities
+
+[actor_flx_hx_peleng]:body_damage_absent
+bip01_neck = 1, 0.05
+bip01_head = 1, 0.13
+eyelid_1 = 1, 0.08
+eye_left = 1, 0.08
+eye_right = 1, 0.08
+jaw_1 = 1, 0.06
+ap_scale = 0.94
+
+[flx_hx_ssh68]:helm_hardhat
+$spawn = "outfit\flx_hx\ssh68"
+inv_name = st_flx_hx_ssh68_name
+inv_name_short = st_flx_hx_ssh68_name
+description = st_flx_hx_ssh68_descr
+kind = o_helmet
+tier = 1
+visual = dynamics\helmets\flx_hx\flx_hx_ssh68.ogf
+icons_texture = ui\ui_icon_flx_hx
+inv_grid_width = 2
+inv_grid_height = 2
+inv_grid_x = 6
+inv_grid_y = 0
+upgr_icon_path = ui\ui_upgrade_flx_hx
+upgr_icon_x = 450
+upgr_icon_y = 0
+upgr_icon_width = 150
+upgr_icon_height = 150
+repair_type = helmet_light
+upgrades = up_gr_firstab_flx_hx_ssh68
+upgrade_scheme = up_scheme_helm_resp_1
+installed_upgrades = 
+nightvision_sect = 
+bones_koeff_protection = actor_flx_hx_ssh68
+immunities_sect = flx_hx_ssh68_immunities
+control_inertion_factor = 1.0
+inv_weight = 1.5
+cost = 3800
+power_loss = 0.045
+hit_fraction_actor = 0.9
+burn_protection = 0.004
+shock_protection = 0.008
+radiation_protection = 0
+chemical_burn_protection = 0
+telepatic_protection = 0
+strike_protection = 0
+explosion_protection = 0.1
+wound_protection = 0.018
+power_restore_speed = 0
+
+[flx_hx_ssh68_headgear_hud]:helm_hardhat_headgear_hud
+item_visual = dynamics\weapons\wpn_headgear\flx_hx\flx_hx_ssh68_hud.ogf
+
+[flx_hx_ssh68_immunities]:sect_helm_hardhat_immunities
+
+[actor_flx_hx_ssh68]:body_damage_absent
+bip01_neck = 1, 0
+bip01_head = 1, 0.1
+eyelid_1 = 1, 0
+eye_left = 1, 0
+eye_right = 1, 0
+jaw_1 = 1, 0
+ap_scale = 1.0
+
+[flx_hx_zsh12m]:helm_battle
+$spawn = "outfit\flx_hx\zsh12m"
+inv_name = st_flx_hx_zsh12m_name
+inv_name_short = st_flx_hx_zsh12m_name
+description = st_flx_hx_zsh12m_descr
+kind = o_helmet
+tier = 3
+visual = dynamics\helmets\flx_hx\flx_hx_zsh12m.ogf
+icons_texture = ui\ui_icon_flx_hx
+inv_grid_width = 2
+inv_grid_height = 2
+inv_grid_x = 8
+inv_grid_y = 0
+upgr_icon_path = ui\ui_upgrade_flx_hx
+upgr_icon_x = 600
+upgr_icon_y = 0
+upgr_icon_width = 150
+upgr_icon_height = 150
+repair_type = helmet_heavy
+upgrades = up_gr_firstab_flx_hx_zsh12m
+upgrade_scheme = up_scheme_helm_resp_2
+installed_upgrades = 
+nightvision_sect = 
+bones_koeff_protection = actor_flx_hx_zsh12m
+immunities_sect = flx_hx_zsh12m_immunities
+control_inertion_factor = 1.0
+inv_weight = 3.8
+cost = 19500
+power_loss = 0.1
+hit_fraction_actor = 0.72
+burn_protection = 0.012
+shock_protection = 0.015
+radiation_protection = 0
+chemical_burn_protection = 0
+telepatic_protection = 0
+strike_protection = 0
+explosion_protection = 0.24
+wound_protection = 0.07
+power_restore_speed = 0
+
+[flx_hx_zsh12m_headgear_hud]:helm_battle_headgear_hud
+item_visual = dynamics\weapons\wpn_headgear\flx_hx\flx_hx_zsh12m_hud.ogf
+
+[flx_hx_zsh12m_immunities]:sect_helm_battle_immunities
+
+[actor_flx_hx_zsh12m]:body_damage_absent
+bip01_neck = 1, 0.08
+bip01_head = 1, 0.26
+eyelid_1 = 1, 0.14
+eye_left = 1, 0.14
+eye_right = 1, 0.14
+jaw_1 = 1, 0.14
+ap_scale = 0.84
+
+[flx_hx_pasgt]:helm_ach7
+$spawn = "outfit\flx_hx\pasgt"
+inv_name = st_flx_hx_pasgt_name
+inv_name_short = st_flx_hx_pasgt_name
+description = st_flx_hx_pasgt_descr
+kind = o_helmet
+tier = 2
+visual = dynamics\helmets\flx_hx\flx_hx_pasgt.ogf
+icons_texture = ui\ui_icon_flx_hx
+inv_grid_width = 2
+inv_grid_height = 2
+inv_grid_x = 10
+inv_grid_y = 0
+upgr_icon_path = ui\ui_upgrade_flx_hx
+upgr_icon_x = 750
+upgr_icon_y = 0
+upgr_icon_width = 150
+upgr_icon_height = 150
+repair_type = helmet_medium
+upgrades = up_gr_firstab_flx_hx_pasgt
+upgrade_scheme = up_scheme_helm_resp_1
+installed_upgrades = 
+nightvision_sect = 
+bones_koeff_protection = actor_flx_hx_pasgt
+immunities_sect = flx_hx_pasgt_immunities
+control_inertion_factor = 1.0
+inv_weight = 1.5
+cost = 14500
+power_loss = 0.045
+hit_fraction_actor = 0.8
+burn_protection = 0.006
+shock_protection = 0.025
+radiation_protection = 0
+chemical_burn_protection = 0
+telepatic_protection = 0
+strike_protection = 0
+explosion_protection = 0.18
+wound_protection = 0.035
+power_restore_speed = 0
+
+[flx_hx_pasgt_headgear_hud]:helm_hardhat_headgear_hud
+item_visual = dynamics\weapons\wpn_headgear\flx_hx\flx_hx_pasgt_hud.ogf
+
+[flx_hx_pasgt_immunities]:sect_helm_ach7_immunities
+
+[actor_flx_hx_pasgt]:body_damage_absent
+bip01_neck = 1, 0
+bip01_head = 1, 0.22
+eyelid_1 = 1, 0
+eye_left = 1, 0
+eye_right = 1, 0
+jaw_1 = 1, 0
+ap_scale = 0.9
+
+[flx_hx_altyn]:helm_battle
+$spawn = "outfit\flx_hx\altyn"
+inv_name = st_flx_hx_altyn_name
+inv_name_short = st_flx_hx_altyn_name
+description = st_flx_hx_altyn_descr
+kind = o_helmet
+tier = 3
+visual = dynamics\helmets\flx_hx\flx_hx_altyn.ogf
+icons_texture = ui\ui_icon_flx_hx
+inv_grid_width = 2
+inv_grid_height = 2
+inv_grid_x = 12
+inv_grid_y = 0
+upgr_icon_path = ui\ui_upgrade_flx_hx
+upgr_icon_x = 900
+upgr_icon_y = 0
+upgr_icon_width = 150
+upgr_icon_height = 150
+repair_type = helmet_heavy
+upgrades = up_gr_firstab_flx_hx_altyn
+upgrade_scheme = up_scheme_helm_resp_2
+installed_upgrades = 
+nightvision_sect = 
+bones_koeff_protection = actor_flx_hx_altyn
+immunities_sect = flx_hx_altyn_immunities
+control_inertion_factor = 1.0
+inv_weight = 4.5
+cost = 25500
+power_loss = 0.11
+hit_fraction_actor = 0.68
+burn_protection = 0.012
+shock_protection = 0.01
+radiation_protection = 0
+chemical_burn_protection = 0
+telepatic_protection = 0
+strike_protection = 0
+explosion_protection = 0.29
+wound_protection = 0.085
+power_restore_speed = 0
+
+[flx_hx_altyn_headgear_hud]:helm_battle_headgear_hud
+item_visual = dynamics\weapons\wpn_headgear\flx_hx\flx_hx_altyn_hud.ogf
+
+[flx_hx_altyn_immunities]:sect_helm_battle_immunities
+
+[actor_flx_hx_altyn]:body_damage_absent
+bip01_neck = 1, 0.1
+bip01_head = 1, 0.3
+eyelid_1 = 1, 0.18
+eye_left = 1, 0.18
+eye_right = 1, 0.18
+jaw_1 = 1, 0.25
+ap_scale = 0.8
+

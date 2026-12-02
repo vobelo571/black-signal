@@ -1,0 +1,90 @@
+-- Cosmetic transitions only. Fixed widget pool; no input, routing or gameplay edits.
+local view, previous, began, next_frame
+local sections = {eptDesktop=true,eptTasks=true,eptTaskboard=true,eptRanking=true,
+    eptRelations=true,eptEncyclopedia=true,eptRadio=true,eptLogs=true}
+local function hide()
+    if view then for _,w in ipairs(view.all) do w:Show(false) end end
+    began=nil;next_frame=nil
+end
+local function create(menu)
+    local xml=CScriptXmlInit();xml:ParseFile("flx_pda_os_motion.xml")
+    view={all={},cards={}}
+    local function add(name)
+        local w=xml:InitStatic(name,menu);w:Enable(false);w:Show(false)
+        view.all[#view.all+1]=w;return w
+    end
+    view.veil=add("veil");view.edge=add("edge");view.trace=add("trace")
+    for i=1,8 do view.cards[i]=add("card_"..i) end
+end
+local function color(w,role,alpha)
+    w:SetTextureColor(flx_pda_os_theme.color(role,nil,math.floor(math.max(0,math.min(255,alpha)))))
+end
+local function suppressed()
+    if flx_pda_os_boot and flx_pda_os_boot.is_active() then return true end
+    if flx_pda_os_events and flx_pda_os_events.is_active() then return true end
+    return smr_amain_mcm and smr_amain_mcm.get_config
+        and smr_amain_mcm.get_config("smr_enabled") and smr_amain_mcm.get_config("glitched_pda")
+end
+function update(menu)
+    if not menu or not db.actor or not menu:IsShown() then hide();previous=nil;return end
+    local section=menu:GetActiveSection()
+    if not sections[section] or suppressed() then hide();previous=nil;return end
+    local now=time_global()
+    if previous~=section then
+        hide()
+        if not view then create(menu) end
+        -- A newly attached native subdialog must remain below the cosmetic layer.
+        for _,w in ipairs(view.all) do
+            w:SetAutoDelete(false);menu:DetachChild(w);menu:AttachChild(w);w:SetAutoDelete(true)
+        end
+        view.bounds=nil
+        if section=="eptDesktop" and ui_flx_pda_os and ui_flx_pda_os.motion_card_bounds then
+            view.bounds=ui_flx_pda_os.motion_card_bounds(menu)
+        end
+        previous=section;began=now
+    end
+    if not began then return end
+    local elapsed=math.max(0,now-began)
+    local home=section=="eptDesktop"
+    local duration=home and 400 or 220
+    if elapsed>=duration then hide();return end
+    if next_frame and now<next_frame then return end
+    next_frame=now+16
+    local t=math.min(1,elapsed/220)
+    local eased=1-(1-t)^3
+    -- The newly selected app is already usable underneath this translucent reveal.
+    view.veil:Show(not home and t<1)
+    if not home then
+        view.veil:SetWndPos(vector2():set(42,54+644*eased))
+        view.veil:SetWndSize(vector2():set(738,math.max(1,644*(1-eased))))
+        color(view.veil,"background",180*(1-t))
+    end
+    view.edge:Show(not home and t<1)
+    view.edge:SetWndPos(vector2():set(42,54+644*eased))
+    color(view.edge,"accent",100*(1-t))
+    view.trace:Show(true)
+    view.trace:SetWndSize(vector2():set(math.max(1,738*(1-(1-elapsed/duration)^3)),2))
+    color(view.trace,"accent",190*(1-elapsed/duration))
+    for i,w in ipairs(view.cards) do
+        local phase=math.max(0,math.min(1,(elapsed-(i-1)*24)/220))
+        local bounds=view.bounds and view.bounds[i]
+        w:Show(home and phase<1 and (not view.bounds or bounds~=nil))
+        if home then
+            bounds=bounds or {x=48,y=176+(i-1)*56,width=336,height=52}
+            local width=bounds.width*(1-phase)^3
+            w:SetWndPos(vector2():set(bounds.x+bounds.width-width,bounds.y))
+            w:SetWndSize(vector2():set(math.max(1,width),bounds.height))
+            color(w,"background",210*(1-phase))
+        end
+    end
+end
+function on_game_start()
+    RegisterScriptCallback("actor_on_update",function() update(ActorMenu.get_pda_menu()) end)
+    -- Native UnLoad already destroyed these children: never touch stale userdata.
+    RegisterScriptCallback("on_screen_resolution_changed",function()
+        view=nil;previous=nil;began=nil;next_frame=nil
+    end)
+    RegisterScriptCallback("actor_on_first_update",function()
+        view=nil;previous=nil;began=nil;next_frame=nil
+    end)
+end

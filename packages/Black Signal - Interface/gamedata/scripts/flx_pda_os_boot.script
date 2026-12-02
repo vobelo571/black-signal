@@ -1,0 +1,133 @@
+-- A real power cycle is distinct from returning to a suspended desktop.
+-- Actor pstor survives saves; object name prevents recycled numeric IDs from
+-- inheriting a different PDA's power state. No engine input locks are used.
+local DURATION = 2600
+local running, view, was_open, last_key
+local dispatch_wrapper
+local static_nodes = {"boot_background","boot_rule","boot_mark","boot_progress_bg","boot_progress"}
+local text_nodes = {"boot_brand","boot_subtitle","boot_status","boot_footer"}
+
+local function key(item) return "flx_os_power_v1:"..item:section()..":"..item:name() end
+local function powered(item)
+    return item and not (item_device.device_npc_pda or {})[item:section()]
+        and item_device.is_device_charged(item)
+end
+local function target(menu)
+    local actor=db.actor
+    if not actor or not actor:alive() or not menu:IsShown() or menu:GetActiveSection()=="eptNPC" then return nil end
+    if smr_amain_mcm and type(smr_amain_mcm.get_config)=="function"
+        and smr_amain_mcm.get_config("smr_enabled") and smr_amain_mcm.get_config("glitched_pda") then return nil end
+    local item=actor:item_in_slot(8)
+    if not powered(item) then return nil end
+    if get_console_cmd(1,"g_3d_pda") then
+        local active=actor:active_item()
+        if not active or active:id()~=item:id() then return nil end
+    end
+    return item
+end
+local function show(value)
+    if view then for _,widget in pairs(view) do widget:Show(value) end end
+end
+local function create(menu)
+    local xml=CScriptXmlInit();xml:ParseFile("flx_pda_os_boot.xml")
+    view={}
+    for _,name in ipairs(static_nodes) do view[name]=xml:InitStatic(name,menu) end
+    for _,name in ipairs(text_nodes) do view[name]=xml:InitTextWnd(name,menu) end
+    for _,widget in pairs(view) do widget:Enable(false) end
+end
+function is_active() return running~=nil end
+function get_status()
+    return {state=running and "booting" or "standby", started_at=running and running.start,
+        duration_ms=DURATION, reason=running and running.reason}
+end
+function reset()
+    running=nil;was_open=false;last_key=nil;show(false)
+end
+function update(menu)
+    local item=target(menu)
+    if not item then reset();return end
+    local device_key=key(item)
+    local opening=not was_open or last_key~=device_key
+    was_open=true;last_key=device_key
+    if opening then
+        local state=load_var(db.actor,device_key,"new")
+        if state~="ready" then
+            running={start=time_global(),key=device_key,reason=state}
+            -- A full boot always finishes at home, including explicit map links.
+            if menu:GetActiveSection()~="eptDesktop" then menu:SetActiveSubdialog("eptDesktop") end
+            if not view then create(menu) end
+            flx_pda_os_fx.play("boot")
+        else
+            flx_pda_os_fx.play("home")
+        end
+    end
+    if not running then show(false);return end
+    local elapsed=math.max(0,time_global()-running.start)
+    if elapsed>=DURATION then
+        save_var(db.actor,running.key,"ready")
+        running=nil;show(false);return
+    end
+    show(true)
+    local stage=elapsed<450 and "power" or elapsed<1000 and "backlight" or elapsed<2000 and "link" or "ready"
+    if running.stage~=stage then
+        view.boot_status:SetText(game.translate_string("st_flx_boot_"..stage));running.stage=stage
+    end
+    if not running.next_progress or time_global()>=running.next_progress then
+        view.boot_progress:SetWndSize(vector2():set(math.max(1,440*elapsed/DURATION),3))
+        running.next_progress=time_global()+40
+    end
+    local theme_id=flx_pda_os_theme and flx_pda_os_theme.current().id
+    if flx_pda_os_theme and running.theme_id~=theme_id then
+        for _,name in ipairs(text_nodes) do flx_pda_os_theme.apply_text(view[name],name=="boot_status" and "accent" or "text") end
+        for _,name in ipairs(static_nodes) do
+            local role=name=="boot_background" and "background" or name=="boot_progress_bg" and "border" or "accent"
+            flx_pda_os_theme.apply_static(view[name],role)
+        end
+        running.theme_id=theme_id
+    end
+end
+
+-- item_device's battery handler is local. Observe its public dispatch boundary
+-- without replacing/reordering any registered callback. Its verified predicates
+-- also cover a successful equal-charge swap, which a condition-delta poll misses.
+local function battery_candidate(battery,device,from,to)
+    if not db.actor or not battery or not device or not EDDListType then return nil end
+    if from~=EDDListType.iActorBag or (to~=EDDListType.iActorBag and to~=EDDListType.iActorSlot) then return nil end
+    local section=device:section()
+    if battery:section()~=item_device.device_battery or not item_device.dev_consumption[section]
+        or (item_device.device_npc_pda or {})[section] then return nil end
+    -- The inventory may contain several own PDAs; system item_class is the
+    -- authoritative discriminator, not an assumed section-name prefix.
+    local ini=system_ini()
+    if ini:r_string_ex(section,"class")~="D_PDA" then return nil end
+    local charge=battery:condition()
+    if device:condition()>charge then return nil end
+    local battery_id=battery:id()
+    if not alife_object(battery_id) then return nil end
+    return {key=key(device),charge=charge,device=device,battery_id=battery_id}
+end
+local function install()
+    if axr_main.make_callback==dispatch_wrapper then return end
+    local original=axr_main.make_callback
+    dispatch_wrapper=function(name,...)
+        local candidate=name=="ActorMenu_on_item_drag_drop" and battery_candidate(...) or nil
+        original(name,...)
+        -- ALife release synchronously unregisters the consumed server object
+        -- (CALifeSimulatorBase::release), even if client destruction is queued.
+        if candidate and not alife_object(candidate.battery_id)
+            and math.abs(candidate.device:condition()-candidate.charge)<0.00001 then
+            save_var(db.actor,candidate.key,"battery")
+            -- If replaced with the display still open, restart at the next
+            -- update rather than letting the old boot completion overwrite it.
+            if last_key==candidate.key then reset() end
+        end
+    end
+    axr_main.make_callback=dispatch_wrapper
+end
+function on_game_start()
+    RegisterScriptCallback("on_screen_resolution_changed",function()
+        -- Do not call Show/Hide on children already destroyed by native UnLoad.
+        view=nil;running=nil;was_open=false;last_key=nil
+    end)
+    RegisterScriptCallback("actor_on_first_update",function() reset();install() end)
+end

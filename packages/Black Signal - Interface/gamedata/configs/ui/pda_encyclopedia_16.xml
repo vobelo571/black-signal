@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<w>
+  <frame1 x="28" y="41" width="764" height="90" stretch="1">
+    <texture>ui_flx_app_surface</texture>
+    <caption x="28" y="100" width="764" height="30">
+      <text font="letterica18" align="c" x="0" y="0" r="174" g="174" b="174" a="255">pda_encyclopedia_title</text>
+    </caption>
+    <auto_static x="24" y="13.0" width="440" height="28">
+      <window_name>flx_app_heading</window_name>
+      <text font="graffiti22" r="218" g="218" b="218" vert_align="c">st_flx_app_title_encyclopedia</text>
+    </auto_static>
+  </frame1>
+  <frame2 x="28" y="137" width="764" height="571" stretch="1">
+    <texture>ui_flx_app_surface</texture>
+  </frame2>
+  <border x="42" y="162" width="738" height="520" stretch="1">
+    <auto_static flx_social="categories" x="0" y="0" width="144" height="520" stretch="1">
+      <texture>ui_flx_app_card</texture>
+    </auto_static>
+    <auto_static flx_social="categories-title" x="0" y="0" width="144" height="26" stretch="1">
+      <text font="letterica16" x="8" y="3" r="174" g="174" b="174">st_flx_social_categories</text>
+    </auto_static>
+    <auto_static flx_social="articles" x="146" y="0" width="176" height="520" stretch="1">
+      <texture>ui_flx_app_card</texture>
+    </auto_static>
+    <auto_static flx_social="articles-title" x="146" y="0" width="176" height="26" stretch="1">
+      <text font="letterica16" x="8" y="3" r="174" g="174" b="174">st_flx_social_articles</text>
+    </auto_static>
+    <auto_static flx_social="content" x="326" y="0" width="412" height="520" stretch="1">
+      <texture>ui_flx_app_surface</texture>
+    </auto_static>
+    <auto_static flx_social="content-title" x="326" y="0" width="412" height="26" stretch="1">
+      <text font="letterica16" x="8" y="3" r="174" g="174" b="174">st_flx_social_content</text>
+    </auto_static>
+  </border>
+  <image_checkbox x="-4096" y="-4096" width="1" height="1" stretch="1">
+    <texture>ui_flx_app_check</texture>
+  </image_checkbox>
+  <message_checkbox x="-4096" y="-4096" width="1" height="1" stretch="1">
+    <texture>ui_flx_app_check</texture>
+  </message_checkbox>
+  <article_list x="188" y="194" width="178" height="488" item_height="28" can_select="1" always_show_scroll="0">
+    <font font="letterica16" r="214" g="214" b="214" a="255" />
+  </article_list>
+  <category_list x="43" y="194" width="144" height="488" item_height="28" can_select="1" always_show_scroll="0">
+    <font font="letterica16" r="214" g="214" b="214" a="255" />
+  </category_list>
+  <description>
+    <scrollbar x="367" y="194" width="414" height="488" right_ident="0" left_ident="0" top_indent="0" bottom_indent="0" vert_interval="0" always_show_scroll="0" />
+    <information width="380" height="1">
+      <text font="letterica18" complex_mode="1" align="l" vert_align="t" x="5" y="6" r="174" g="174" b="174" a="255" />
+    </information>
+    <information2 width="380" height="1">
+      <text font="letterica18" complex_mode="1" align="l" vert_align="t" x="5" y="6" r="174" g="174" b="174" a="255" />
+    </information2>
+    <image_container>
+      <image x="4" y="8" width="0" height="0" />
+    </image_container>
+    <article_title width="380" height="28" complex_mode="1">
+      <text font="letterica18" align="l" vert_align="t" complex_mode="1" x="5" y="4" r="218" g="218" b="218" />
+    </article_title>
+  </description>
+  <empty_guidance x="391" y="308" width="360" height="130" complex_mode="1">
+    <text font="letterica18" align="l" vert_align="t" complex_mode="1" r="174" g="174" b="174">st_flx_app_knowledge_guidance</text>
+  </empty_guidance>
+</w>

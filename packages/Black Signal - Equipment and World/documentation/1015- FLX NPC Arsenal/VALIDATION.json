@@ -1,0 +1,90 @@
+{
+  "lua": "Lua 5.1",
+  "catalogue": 363,
+  "categories": {
+    "heavy": 5,
+    "rifle": 140,
+    "pistol": 77,
+    "smg": 37,
+    "shotgun": 48,
+    "sniper": 42,
+    "lmg": 14
+  },
+  "tiers": {
+    "4": 46,
+    "3": 184,
+    "2": 78,
+    "1": 55
+  },
+  "simulated_draws": 41600,
+  "reachable": 363,
+  "reviewed_models": 363,
+  "mapped_exo_visuals": 538,
+  "distribution_combinations": 226512,
+  "hud_configs_validated": 363,
+  "invalid_hud_creation_blocked": true,
+  "invalid_scoped_hud_fallback": true,
+  "version": "1.3.1",
+  "game_launched": false,
+  "rank_only": true,
+  "user_excluded_sections": [
+    "wpn_cz52",
+    "wpn_cz75",
+    "wpn_cz75_auto",
+    "wpn_type63"
+  ],
+  "addon_configs_validated": 363,
+  "addon_fields_per_model": 3,
+  "missing_addon_fields_in_historical_snapshot": [
+    [
+      "wpn_steyr_scout",
+      "scope_status"
+    ]
+  ],
+  "invalid_addon_regressions": 15,
+  "invalid_scoped_addon_fallback": true,
+  "scout_creation_simulated": true,
+  "unsafe_attachment_reads": false,
+  "repaired_scope_creation_simulations": 13,
+  "broken_scope_base_fallbacks": 2,
+  "binary_asset_scope_fallbacks": 5,
+  "missing_model_false_and_nil_rejected": true,
+  "generic_primary_loadout_cases": 104,
+  "faction_samples_per_community": 10000,
+  "faction_distributions": {
+    "army": {
+      "neutral": 322,
+      "shotgun": 511,
+      "east": 8979,
+      "rifle": 6235,
+      "west": 699,
+      "smg": 317,
+      "lmg": 1519,
+      "sniper": 1418
+    },
+    "freedom": {
+      "west": 7569,
+      "rifle": 5774,
+      "east": 1251,
+      "sniper": 1403,
+      "neutral": 1180,
+      "shotgun": 999,
+      "smg": 1227,
+      "lmg": 597
+    },
+    "bandit": {
+      "east": 7456,
+      "smg": 2344,
+      "neutral": 1870,
+      "shotgun": 3130,
+      "rifle": 3272,
+      "sniper": 832,
+      "west": 674,
+      "lmg": 422
+    }
+  },
+  "loaded_config_files": 1319,
+  "missing_system_includes": [],
+  "scope": "Rank-only eligibility, 95/5 standard/extra distribution and current DLTX repairs; no game launch for 1.3.1.",
+  "result": "PASS"
+}

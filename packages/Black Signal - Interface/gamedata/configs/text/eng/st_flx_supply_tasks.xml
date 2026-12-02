@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_supply_finish">
+    <text>That helps. Here is your payment.</text>
+  </string>
+  <string id="st_flx_supply_camp_title">
+    <text>Camp supplies: %s</text>
+  </string>
+  <string id="st_flx_supply_camp_reason">
+    <text>The camp is running low on food and medical supplies. We need a reserve for the next group.</text>
+  </string>
+  <string id="st_flx_supply_camp_descr">
+    <text>The camp is running low on food and medical supplies. We need a reserve for the next group. Bring: %s.</text>
+  </string>
+  <string id="st_flx_supply_camp_fetch">
+    <text>The camp is running low on food and medical supplies. We need a reserve for the next group. Can you find %s?</text>
+  </string>
+  <string id="st_flx_supply_repair_title">
+    <text>Repair materials: %s</text>
+  </string>
+  <string id="st_flx_supply_repair_reason">
+    <text>We are repairing gear and reinforcing the camp. We need some materials.</text>
+  </string>
+  <string id="st_flx_supply_repair_descr">
+    <text>We are repairing gear and reinforcing the camp. We need some materials. Bring: %s.</text>
+  </string>
+  <string id="st_flx_supply_repair_fetch">
+    <text>We are repairing gear and reinforcing the camp. We need some materials. Can you find %s?</text>
+  </string>
+  <string id="st_flx_supply_electronics_title">
+    <text>For the communications post: %s</text>
+  </string>
+  <string id="st_flx_supply_electronics_reason">
+    <text>We are setting up a communications post and need parts and equipment to repair the electronics.</text>
+  </string>
+  <string id="st_flx_supply_electronics_descr">
+    <text>We are setting up a communications post and need parts and equipment to repair the electronics. Bring: %s.</text>
+  </string>
+  <string id="st_flx_supply_electronics_fetch">
+    <text>We are setting up a communications post and need parts and equipment to repair the electronics. Can you find %s?</text>
+  </string>
+  <string id="st_flx_supply_lighting_title">
+    <text>Lighting for the shelter: %s</text>
+  </string>
+  <string id="st_flx_supply_lighting_reason">
+    <text>The shelter is dark and someone still has to keep watch at night. We need a portable light.</text>
+  </string>
+  <string id="st_flx_supply_lighting_descr">
+    <text>The shelter is dark and someone still has to keep watch at night. We need a portable light. Bring: %s.</text>
+  </string>
+  <string id="st_flx_supply_lighting_fetch">
+    <text>The shelter is dark and someone still has to keep watch at night. We need a portable light. Can you find %s?</text>
+  </string>
+  <string id="st_flx_supply_storage_title">
+    <text>Organising the stores: %s</text>
+  </string>
+  <string id="st_flx_supply_storage_reason">
+    <text>We need to organise the stores and make space for equipment. Bring the item in your inventory, before placing it.</text>
+  </string>
+  <string id="st_flx_supply_storage_descr">
+    <text>We need to organise the stores and make space for equipment. Bring the item in your inventory, before placing it. Bring: %s.</text>
+  </string>
+  <string id="st_flx_supply_storage_fetch">
+    <text>We need to organise the stores and make space for equipment. Bring the item in your inventory, before placing it. Can you find %s?</text>
+  </string>
+  <string id="st_flx_supply_furniture_title">
+    <text>Furnishing the shelter: %s</text>
+  </string>
+  <string id="st_flx_supply_furniture_reason">
+    <text>We are settling into a new shelter. We need everyday furnishings, not weapons. Bring the item in your inventory.</text>
+  </string>
+  <string id="st_flx_supply_furniture_descr">
+    <text>We are settling into a new shelter. We need everyday furnishings, not weapons. Bring the item in your inventory. Bring: %s.</text>
+  </string>
+  <string id="st_flx_supply_furniture_fetch">
+    <text>We are settling into a new shelter. We need everyday furnishings, not weapons. Bring the item in your inventory. Can you find %s?</text>
+  </string>
+</string_table>

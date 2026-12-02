@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="ui_mm_menu_mcm">
+		<text>Настройки MCM</text>
+	</string>
+	<string id="ui_mm_originals">
+		<text>Оригинальная трилогия</text>
+	</string>
+	<string id="ui_mm_disclaimer">
+		<text>S.T.A.L.K.E.R. G.A.M.M.A. — фанатская модификация, объединяющая работу сотен моддеров, основанная на играх S.T.A.L.K.E.R. от GSC Game World.</text>
+	</string>
+</string_table>

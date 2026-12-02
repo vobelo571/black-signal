@@ -1,0 +1,80 @@
+-- MECH-004: suppress self-authored, zero-impulse strike collision damage only
+-- during a recent accepted actor contact with an enabled CMincer anomaly.
+-- This does not infer contact from distance, nor block zone-authored damage.
+local CONTACT_TTL_MS = 300
+local contacts = {}
+local installed = false
+
+local function is_vortex(zone)
+    local class = zone:clsid()
+    -- All four registrations instantiate CMincer (object_factory_register.cpp).
+    -- Do not include zone_mosquito_bald / ZS_MBALD (the trampoline).
+    return class ~= nil and (
+        class == clsid.zone_mincer or class == clsid.zone_galantine
+        or class == clsid.zone_mincer_s or class == clsid.zone_galant_s)
+end
+
+local function record_contact(zone, obj, accepted)
+    if not (db.actor and zone and obj) or obj:id() ~= db.actor:id() then return end
+    local id = zone:id()
+    if accepted ~= true or not is_vortex(zone) then
+        contacts[id] = nil
+        return
+    end
+    contacts[id] = {name = zone:name(), time = time_global()}
+end
+
+function should_block_hit(s_hit, bone_id)
+    local actor = db.actor
+    if not (actor and actor:alive() and s_hit) then return false end
+    if s_hit.type ~= hit.strike or s_hit.impulse ~= 0 then return false end
+    local source = s_hit.draftsman
+    -- Static collision damage is attributed to the actor by the engine.
+    -- Anomaly, NPC and monster sources must retain their ordinary damage.
+    if not source or source:id() ~= actor:id() then return false end
+
+    local now = time_global()
+    local position = actor:position()
+    for id, contact in pairs(contacts) do
+        local age = now - contact.time
+        local zone = level.object_by_id(id)
+        if age < 0 or age > CONTACT_TTL_MS or not zone
+            or zone:name() ~= contact.name or not is_vortex(zone) then
+            contacts[id] = nil
+        elseif zone:inside(position) then
+            return true
+        end
+    end
+    return false
+end
+
+function actor_on_before_hit(s_hit, bone_id, flags)
+    if should_block_hit(s_hit, bone_id) then
+        s_hit.power = 0
+        if flags then flags.ret_value = false end
+    end
+end
+
+function clear()
+    contacts = {}
+end
+
+function on_game_start()
+    if installed then return end
+    local original = _G.CCustomZone_BeforeActivateCallback
+    if type(original) ~= "function" then
+        -- Fail open on an unsupported engine/script set: never grant immunity.
+        return
+    end
+    installed = true
+    _G.CCustomZone_BeforeActivateCallback = function(zone, obj)
+        -- Observe the final result after ALL anomaly callbacks. An early
+        -- observer could accidentally protect an actor that another mod excludes.
+        local accepted = original(zone, obj)
+        record_contact(zone, obj, accepted)
+        return accepted
+    end
+    RegisterScriptCallback("actor_on_before_hit", actor_on_before_hit)
+    RegisterScriptCallback("actor_on_net_destroy", clear)
+    RegisterScriptCallback("load_state", clear)
+end

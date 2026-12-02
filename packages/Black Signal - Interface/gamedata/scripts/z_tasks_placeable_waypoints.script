@@ -1,0 +1,49 @@
+if (not tasks_placeable_waypoints) then
+	printf("original script not found, patch not activated")
+	return nil
+end
+
+local og_pin_settings_wnd_init_controls = tasks_placeable_waypoints.UIPinSettingsWnd.InitControls
+tasks_placeable_waypoints.UIPinSettingsWnd.InitControls = function(self)
+	og_pin_settings_wnd_init_controls(self)
+	
+	local chk_lst = {
+		"pers",
+		"hud" ,
+		"text",
+		"lock",
+		"argb",
+	}
+	for _,chk in ipairs(chk_lst) do
+		chk = "check_" .. chk
+		
+		local pos = self[chk]:GetWndPos()
+		pos.x = pos.x + 5
+		self[chk]:SetWndPos(pos)
+		
+		local pos = self.cap[chk]:GetWndPos()
+		pos.x = pos.x - 5
+		self.cap[chk]:SetWndPos(pos)
+	end
+end
+
+local og_wp_settings_init_controls = tasks_placeable_waypoints.UIWPSettings.InitControls
+tasks_placeable_waypoints.UIWPSettings.InitControls = function(self)
+	og_wp_settings_init_controls(self)
+	
+	local chk_lst = {
+		"wpactive",
+		"wphud"   ,
+	}
+	for _,chk in ipairs(chk_lst) do
+		chk = "check_" .. chk
+		
+		local pos = self[chk]:GetWndPos()
+		pos.x = pos.x + 10
+		self[chk]:SetWndPos(pos)
+		
+		local pos = self.cap[chk]:GetWndPos()
+		pos.x = pos.x - 5
+		self.cap[chk]:SetWndPos(pos)
+	end
+end

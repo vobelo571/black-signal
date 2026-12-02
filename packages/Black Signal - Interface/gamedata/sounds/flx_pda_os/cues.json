@@ -1,0 +1,90 @@
+{
+  "format": "OGG Vorbis / 44100 Hz / mono",
+  "source": "Original procedural synthesis in tools/build_sounds.py; no source recordings.",
+  "playback": "Use as 2D UI cues; recommended runtime volume <= 0.7. No automatic playback during build.",
+  "cues": {
+    "boot": {
+      "path": "flx_pda_os\\boot",
+      "description": "Two relay contacts, a short warm power-on chord.",
+      "duration_seconds": 0.5,
+      "peak_dbfs": -19.914,
+      "rms_dbfs": -33.562,
+      "bytes": 6689,
+      "sha256": "cd1eda7bf61cadc66ec806f9e2dffed92ad2a69fb51673ac39e5d2a893cd6c06",
+      "xray_comment_version": 3,
+      "decoded_pcm_sha256": "173ea3048efc54a6e1489476ca7ed00c5ada7a17f145cb403fe2a4c47f80bbe1"
+    },
+    "app_open": {
+      "path": "flx_pda_os\\app_open",
+      "description": "Small relay contact followed by two warm notes.",
+      "duration_seconds": 0.2,
+      "peak_dbfs": -19.08,
+      "rms_dbfs": -33.572,
+      "bytes": 5265,
+      "sha256": "474617e726e38bc3dffbb4ba963d98f52f4b44b93c988d18ec9e2789e234e674",
+      "xray_comment_version": 3,
+      "decoded_pcm_sha256": "81e2da2786d2ca1e9a66decab673f1dab0515fbb09013411e2c0db6cb403acfc"
+    },
+    "home": {
+      "path": "flx_pda_os\\home",
+      "description": "Soft double relay with a descending warm note.",
+      "duration_seconds": 0.19,
+      "peak_dbfs": -21.269,
+      "rms_dbfs": -34.042,
+      "bytes": 5263,
+      "sha256": "7dc5a2188398e54a294fe279250ef6d1bececa8481636b3b77317284f8177d7e",
+      "xray_comment_version": 3,
+      "decoded_pcm_sha256": "1f2103a7ab5fa69e07d3cc08a520dc7805c2b26b5a140a2313a08eabaf24e307"
+    },
+    "click": {
+      "path": "flx_pda_os\\click",
+      "description": "Quiet tactile contact with a damped metal body.",
+      "duration_seconds": 0.075011,
+      "peak_dbfs": -22.77,
+      "rms_dbfs": -40.898,
+      "bytes": 4274,
+      "sha256": "09077fcbe58f857ea37b3c78202923e198016a61a92ba43b040297cf4866de57",
+      "xray_comment_version": 3,
+      "decoded_pcm_sha256": "89a5b7f2f15eda0a24edc07e0d5f09604af36da0e3f70492dda17679090cad2e"
+    },
+    "error": {
+      "path": "flx_pda_os\\error",
+      "description": "Two low, soft rejection notes; no alarm.",
+      "duration_seconds": 0.31,
+      "peak_dbfs": -19.986,
+      "rms_dbfs": -34.151,
+      "bytes": 5929,
+      "sha256": "38d2c3450b9fe0cc4439e560de17708a5b81bf4ce1ca5992e74c6d40590f1364",
+      "xray_comment_version": 3,
+      "decoded_pcm_sha256": "6d19b29a07d2808ed3c47afa0f326b0148163c2ac5d47c456445779996f00485"
+    },
+    "recover": {
+      "path": "flx_pda_os\\recover",
+      "description": "V7: two firm dry casing knocks with short plastic rebound at 1.80 and 3.30 seconds, second stronger; quiet reconnect at 4.65 seconds.",
+      "duration_seconds": 5.5,
+      "peak_dbfs": -15.807,
+      "rms_dbfs": -46.441,
+      "bytes": 8081,
+      "sha256": "9e0e9a0b2e9200389652e8a8a5290dd059537a9c6fab7c424e76e4db97510ce4",
+      "sync_events_seconds": {
+        "palm_knocks": [
+          1.8,
+          3.3
+        ],
+        "reconnect_tone": 4.65
+      },
+      "xray_comment_version": 3,
+      "decoded_pcm_sha256": "a3eb64a07d50f842c1dff34c86fa35cd44407d503ba94b47c3c12cd8d458eae3"
+    }
+  },
+  "xray_comment": {
+    "version": 3,
+    "layout": "little-endian u32,f32,f32,f32,u32,f32",
+    "min_distance": 1.0,
+    "max_distance": 300.0,
+    "base_volume": 1.0,
+    "game_type": 0,
+    "max_ai_distance": 300.0,
+    "source": "Verified xrSound/SoundRender_Source_loader.cpp and Source.cpp defaults"
+  }
+}

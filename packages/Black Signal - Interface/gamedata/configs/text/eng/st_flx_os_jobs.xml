@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_jobs_connecting">
+    <text>Receiving contracts...</text>
+  </string>
+  <string id="st_flx_jobs_loading">
+    <text>Receiving contracts  /  %d of %d</text>
+  </string>
+  <string id="st_flx_jobs_ready">
+    <text>Available contracts: %d</text>
+  </string>
+  <string id="st_flx_jobs_empty">
+    <text>No new contracts nearby</text>
+  </string>
+  <string id="st_flx_jobs_refresh">
+    <text>Refresh list</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_category">
+    <text>Turn in</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_ready">
+    <text>Ready to turn in: %d</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_empty">
+    <text>No contracts to turn in nearby</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_disabled">
+    <text>PDA turn-in is disabled in MCM / Taskboard</text>
+  </string>
+  <string id="st_flx_jobs_turn_in_changed">
+    <text>Contract can no longer be turned in from the PDA</text>
+  </string>
+  <string id="st_flx_jobs_action_accept">
+    <text>Accept</text>
+  </string>
+  <string id="st_flx_jobs_action_turn_in">
+    <text>Turn in</text>
+  </string>
+  <string id="st_flx_jobs_action_cancel">
+    <text>Cancel</text>
+  </string>
+</string_table>

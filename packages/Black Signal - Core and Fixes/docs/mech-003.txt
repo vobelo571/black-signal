@@ -1,0 +1,110 @@
+MECH-003 — Короткая защита после подтверждённого перехода
+
+Файл: gamedata/scripts/flx_transition_guard.script
+Тест: tests/test_transition_guard.py (Python + lupa.luajit21).
+Внешний интерфейс: flx_transition_guard.should_block_hit(shit, bone_id).
+Общие README/CHANGELOG обновляются интегратором.
+
+Контракт
+- Только настоящий межлокационный переход. Обычный save/load, повторная ручная
+  загрузка переходного autosave, новая игра и загрузка после перезапуска процесса
+  не получают эту дополнительную защиту. Телепорт внутри одной карты её не даёт.
+- Окно 3000 мс начинается после окончания precache (precache_frame == 0), когда
+  игра не на паузе. Событие попадания тоже может запустить окно, если пришло
+  раньше очередного обновления актёра. Активное окно не сохраняется.
+- Нейтрализуются только положительные попадания от объекта NPC/мутанта, который
+  не является актёром: fire_wound, wound, wound_2, strike, explosion, telepatic.
+  Химия, радиация, огонь, электричество, безымянные/акторские попадания и прямые
+  изменения здоровья от голода/кровотечения/артефактов не перехватываются.
+  Нельзя обещать защиту от атаки, у которой движок не указал NPC/мутанта автором.
+- Нажатие или удержание Fire, событие before_fire/fired и вторичный удар оружием
+  ближнего боя немедленно отменяют окно, даже до завершения precache. Простое
+  прицеливание огнестрельным оружием защиту не отменяет.
+- Фракции, память NPC, позиции/геометрия, health и godmode не изменяются.
+
+Достоверное различение перехода и обычной загрузки
+1. При save_state сравнивается текущий sim:level_id() с level_id игрового графа
+   серверного актёра. Движок уже переписал серверному актёру целевую карту перед
+   transition-save. Только различие этих ID создаёт одноразовый билет.
+2. Билет пишется одновременно в данные сохранения и отдельный runtime-ключ
+   system_ini(): [flx_mechanics_transition_runtime] ticket.
+3. system_ini() возвращает engine-owned pSettings. Он переживает пересоздание
+   Lua VM, в отличие от Lua globals. Никакой файл не записывается: нет save_as,
+   и сразу после каждой короткой операции записи восстанавливается readonly.
+   Восстановление readonly выполняется и при Lua-ошибке операции.
+4. load_state сначала удаляет runtime-билет, затем сравнивает его со снимком
+   сохранения. Проверяются различные source/target, время (не старше 5 минут,
+   без отката time_continual) и целевая карта после загрузки.
+5. Повторная загрузка того же autosave уже не имеет runtime-билета. При новом
+   процессе pSettings создан заново; при новой игре билет удаляется на первом
+   обновлении. Несовпавшая загрузка потребляет билет без выдачи защиты.
+6. Если переход прерван и старый актёр продолжает обновляться более следующего
+   кадра после save, билет удаляется. Один следующий кадр оставлен намеренно:
+   native M_CHANGE_LEVEL вызывает отложенный MakeReconnect, а не немедленное
+   уничтожение текущего кадра. Обычное сохранение также удаляет билет.
+7. Если другой мод вызывает reload_system_ini во время перехода, билет теряется:
+   защиты не будет. Это безопасный отказ, а не попытка восстановить её из save.
+   Без marshal save_state/load_state этот механизм не активируется.
+
+Почему не только actor_on_before_hit
+GAMMA Actor Damage Balancer и другие подписчики могут прямо менять здоровье и
+части тела до окончательного чтения flags.ret_value. Поэтому на on_game_start
+оборачивается _G.CActor__BeforeHitCallback: заблокированное попадание возвращает
+false до вызова оригинального обработчика. Все прочие попадания полностью
+делегируются оригиналу. Дополнительно зарегистрирован обычный callback, а
+should_block_hit предоставлен для ранней проверки в override ADB интегратором.
+
+Важно: исходная игра уже имеет собственную защиту при загрузке
+bind_stalker_ext.actor_on_first_update задаёт invulnerable_time = time_global()+7000.
+Базовый CActor__BeforeHitCallback отбрасывает не-strike попадания в этот период
+и сокращает его на 500 мс за такое попадание. MECH-003 не удаляет и не расширяет
+этот старый механизм. Нельзя считать всякую защиту на обычном load эффектом
+MECH-003; дополнительное окно этого исправления относится только к переходу.
+
+Проверенные локальные основания
+D:/GAMMA/_work/SeamlessZone/engine/src/xrGame/alife_update_manager.cpp:
+  CALifeUpdateManager::change_level: запись destination в server actor,
+  ClientSave и save(autoave_name). Native и script change_level проходят здесь.
+D:/GAMMA/_work/SeamlessZone/engine/src/xrGame/alife_simulator.cpp:
+  restart_all пересоздаёт Lua через script_engine().init().
+D:/GAMMA/_work/SeamlessZone/engine/src/xrGame/Level_network_messages.cpp:
+  M_CHANGE_LEVEL -> MakeReconnect.
+D:/GAMMA/_work/SeamlessZone/engine/src/xrEngine/x_ray.cpp:
+  pSettings = xr_new<CInifile>(fname, TRUE).
+D:/GAMMA/_work/SeamlessZone/engine/src/xrServerEntities/script_ini_file_script.cpp:
+  get_system_ini возвращает pSettings; exports set_readonly/w_string/remove_line.
+D:/GAMMA/_work/SeamlessZone/engine/src/xrCore/Xr_ini.cpp:
+  destructor записывает ini только при !readonly && save_at_end.
+D:/GAMMA/_work/SeamlessZone/engine/src/xrGame/Actor.cpp:
+  false из CActor__BeforeHitCallback прекращает обработку SHit.
+D:/GAMMA/_work/arena-trader/base/scripts/_g.script:
+  level_changing() использует тот же тест несовпадения level ID;
+  CActor__BeforeHitCallback/CActor_Fire и IsMelee — фактические функции.
+D:/GAMMA/_work/arena-trader/base/scripts/alife_storage_manager.script:
+  CALifeStorageManager_before_save -> save_state; загрузка -> load_state.
+D:/GAMMA/mods/1016- FLX Script Compatibility Fixes/gamedata/scripts/axr_main.script:
+  active registry требуемых callbacks.
+Строки system_ini, set_readonly, w_string, remove_line, time_continual проверены
+в установленном D:/Anomaly/bin/AnomalyDX11AVX.exe; изменения EXE не нужны.
+
+Автоматическая проверка
+16 LuaJIT-тестов: новые VM с общим mock engine INI, handshake и readonly,
+ordinary load, in-level teleport, повторная загрузка transition autosave,
+новый процесс/игра, несовпадение destination/save, просрочка/откат времени,
+прерывание перехода, precache/pause, точная граница 3 секунд, отмена атакой,
+whitelist/автор попадания, обход прямых health handlers, очистка при destroy.
+
+Игровая QA (ещё не выполнена)
+1. Native переход ДТ -> Бар и scripted переход через ChangeLevel: попадание
+   NPC/мутанта после precache, включая strike, в пределах и после 3 секунд.
+2. Сделать обычное сохранение/загрузку, отдельно перезагрузить transition autosave,
+   начать новую игру, перезапустить EXE и загрузить autosave: дополнительное окно
+   не должно появляться. Учитывать штатную invulnerable_time, описанную выше.
+3. Выстрелить, удерживать Fire при появлении, использовать основной/вторичный
+   удар ножом, бросить гранату: защита заканчивается при попытке атаки.
+4. Проверить радиацию, аномалию, Люцифер, кровотечение и голод: их механика не
+   отменяется этим модом. Проверить health и части тела с активным ADB/BHS.
+5. Сравнить system.ltx на диске до/после переходов: файл не должен меняться.
+6. Проверить переход при низком FPS и прерванную загрузку. Если конкретный
+   движок проводит более двух обновлений старого актёра до reconnect, механизм
+   безопасно откажет в защите; потребуются логи фактического lifecycle.

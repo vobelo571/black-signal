@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_dash_music_off">
+    <text>Player stopped</text>
+  </string>
+  <string id="st_flx_dash_music_track">
+    <text>Track: </text>
+  </string>
+  <string id="st_flx_dash_music_no_track">
+    <text>No track selected</text>
+  </string>
+  <string id="st_flx_dash_music_unavailable">
+    <text>Player unavailable</text>
+  </string>
+  <string id="st_flx_dash_map_unavailable">
+    <text>Map unavailable</text>
+  </string>
+  <string id="st_flx_dash_recovery_unavailable">
+    <text>Recovery unavailable</text>
+  </string>
+  <string id="st_flx_dash_recovery_frozen">
+    <text>Not responding...</text>
+  </string>
+  <string id="st_flx_dash_recovery_recovering">
+    <text>Restoring connection...</text>
+  </string>
+  <string id="st_flx_dash_recovery_recovered">
+    <text>Connection restored</text>
+  </string>
+  <string id="st_flx_dash_recovery_complete">
+    <text>Connection restored</text>
+  </string>
+  <string id="st_flx_dash_recovery_cancelled">
+    <text>Recovery interrupted</text>
+  </string>
+  <string id="st_flx_dash_recovery_ready">
+    <text>PDA ready</text>
+  </string>
+  <string id="st_flx_dash_recovery_no_actor">
+    <text>Action unavailable now</text>
+  </string>
+  <string id="st_flx_dash_recovery_requires_3d_pda">
+    <text>Gesture requires 3D PDA mode</text>
+  </string>
+  <string id="st_flx_dash_recovery_pda_closed">
+    <text>Open the PDA</text>
+  </string>
+  <string id="st_flx_dash_recovery_npc_pda">
+    <text>Gesture unavailable for an NPC PDA</text>
+  </string>
+  <string id="st_flx_dash_recovery_pda_not_active">
+    <text>Hold your equipped PDA</text>
+  </string>
+  <string id="st_flx_dash_recovery_battery_empty">
+    <text>Battery empty</text>
+  </string>
+  <string id="st_flx_dash_recovery_animation_unavailable">
+    <text>Gesture unavailable for this model</text>
+  </string>
+  <string id="st_flx_dash_recovery_pda_busy">
+    <text>PDA is busy</text>
+  </string>
+  <string id="st_flx_dash_recovery_hands_busy">
+    <text>Hands are busy</text>
+  </string>
+  <string id="st_flx_dash_recovery_cooldown">
+    <text>Wait before retrying</text>
+  </string>
+  <string id="st_flx_dash_recovery_item_changed">
+    <text>PDA put away: action cancelled</text>
+  </string>
+  <string id="st_flx_dash_recovery_animation_rejected">
+    <text>Gesture could not start</text>
+  </string>
+  <string id="st_flx_dash_recovery_animation_interrupted">
+    <text>Gesture interrupted</text>
+  </string>
+  <string id="st_flx_dash_recovery_animation_timeout">
+    <text>Gesture timed out</text>
+  </string>
+</string_table>

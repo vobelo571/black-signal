@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_music_title">
+    <text>Музыка</text>
+  </string>
+  <string id="st_flx_music_collection">
+    <text>ЛИЧНАЯ КОЛЛЕКЦИЯ</text>
+  </string>
+  <string id="st_flx_music_hint">
+    <text>«Плейлист» — выбор коллекции. «Повтор» и «Случайно» — режим воспроизведения.</text>
+  </string>
+  <string id="st_flx_music_prev">
+    <text>Назад</text>
+  </string>
+  <string id="st_flx_music_stop">
+    <text>Стоп</text>
+  </string>
+  <string id="st_flx_music_start">
+    <text>Слушать</text>
+  </string>
+  <string id="st_flx_music_next">
+    <text>Далее</text>
+  </string>
+  <string id="st_flx_music_playlist">
+    <text>Плейлист</text>
+  </string>
+  <string id="st_flx_music_loop">
+    <text>Повтор</text>
+  </string>
+  <string id="st_flx_music_shuffle">
+    <text>Случайно</text>
+  </string>
+  <string id="st_flx_music_v_down">
+    <text>Тише</text>
+  </string>
+  <string id="st_flx_music_v_up">
+    <text>Громче</text>
+  </string>
+</string_table>

@@ -1,0 +1,122 @@
+-- MECH-010: an extra long-gun destination in the small knife/pistol cell.
+-- Scope the UI slot map to the item being moved, never the whole weapon class.
+local allowed_kinds = {w_rifle=true, w_smg=true, w_shotgun=true, w_sniper=true}
+local machinegun_families = {
+    "wpn_rpk", "wpn_pkm", "wpn_pkp", "wpn_hk21", "wpn_m249",
+    "wpn_m60", "wpn_mg42", "wpn_mg3", "wpn_rpd", "wpn_minimi", "wpn_m240",
+}
+local installed, moving, next_check = false, false, 0
+
+local function base_slot(obj)
+    return (SYS_GetParam(2, obj:section(), "slot", -1) or -1) + 1
+end
+
+function is_supported_weapon(obj)
+    if not obj or not IsWeapon(obj) or base_slot(obj) ~= 3 then return false end
+    local sec = obj:section()
+    local kind = SYS_GetParam(0, sec, "kind", "")
+    if not allowed_kinds[kind] then return false end
+    if SYS_GetParam(0, sec, "weapon_class", "") == "heavy_weapon" then return false end
+    local class = SYS_GetParam(0, sec, "class", "")
+    if class == "WP_RPG7" or class == "WP_RG6" or class == "WP_PK" then return false end
+    local parent = SYS_GetParam(0, sec, "parent_section", "") or ""
+    for _, family in ipairs(machinegun_families) do
+        if sec:sub(1, #family) == family or parent:sub(1, #family) == family then return false end
+    end
+    return true
+end
+
+function has_exoskeleton()
+    local actor = db.actor
+    local outfit = actor and actor:item_in_slot(7)
+    return outfit ~= nil and outfit:condition() > 0
+        and SYS_GetParam(0, outfit:section(), "repair_type", "") == "outfit_exo"
+end
+
+function can_use_small_slot(obj)
+    return has_exoskeleton() and is_supported_weapon(obj)
+end
+
+function validate_equipment()
+    local actor = db.actor
+    if moving or not actor or not actor:alive() then return end
+    local obj = actor:item_in_slot(1)
+    -- Native knives/pistols retain their original placement rules.
+    if not obj or not IsWeapon(obj) or base_slot(obj) ~= 3 then return end
+    if can_use_small_slot(obj) then return end
+    moving = true
+    local ok, err = pcall(function() actor:move_to_ruck(obj) end)
+    moving = false
+    if not ok then error(err, 0) end
+end
+
+local function with_item_slots(self, obj, fn, ...)
+    if not can_use_small_slot(obj) then return fn(self, ...) end
+    local original = self.slot_cell
+    if not original or not original[3] then return fn(self, ...) end
+    local scoped, destinations = {}, {}
+    for key, value in pairs(original) do scoped[key] = value end
+    local has_small = false
+    for i, slot in ipairs(original[3]) do
+        destinations[i] = slot
+        if slot == 1 then has_small = true end
+    end
+    if not has_small then destinations[#destinations + 1] = 1 end
+    scoped[3] = destinations
+    self.slot_cell = scoped
+    local ok, result = pcall(fn, self, ...)
+    self.slot_cell = original
+    if not ok then error(result, 0) end
+    return result
+end
+
+function install()
+    if installed then return end
+    local cls = ui_inventory and ui_inventory.UIInventory
+    if not cls or not cls.Action_Equip or not cls.On_CC_DragDrop then return end
+    local equip, drag = cls.Action_Equip, cls.On_CC_DragDrop
+    cls.Action_Equip = function(self, obj, bag)
+        if bag ~= "actor_bag" then return equip(self, obj, bag) end
+        return with_item_slots(self, obj, equip, obj, bag)
+    end
+    cls.On_CC_DragDrop = function(self, bag, index)
+        local cc = self.CC and self.CC[bag]
+        local obj = cc and cc:GetObj(index)
+        local owner = bag
+        if obj and bag == "picker" then owner = self:Picker_Ownership(bag, index, obj) end
+        if owner ~= "actor_bag" and owner ~= "actor_equ" then return drag(self, bag, index) end
+        return with_item_slots(self, obj, drag, bag, index)
+    end
+    local hover = cls.On_CC_Hover
+    if hover then
+        cls.On_CC_Hover = function(self, bag, index)
+            local cc = self.CC and self.CC[bag]
+            local obj = cc and cc:GetObj(index)
+            if bag ~= "actor_bag" then return hover(self, bag, index) end
+            return with_item_slots(self, obj, hover, bag, index)
+        end
+    end
+    installed = true
+end
+
+local function first_update()
+    next_check = 0
+    install()
+    validate_equipment()
+end
+
+local function update()
+    local now = time_global()
+    if now < next_check then return end
+    next_check = now + 250
+    validate_equipment()
+end
+
+function on_game_start()
+    install()
+    RegisterScriptCallback("actor_on_first_update", first_update)
+    RegisterScriptCallback("actor_item_to_slot", validate_equipment)
+    RegisterScriptCallback("actor_item_to_ruck", validate_equipment)
+    RegisterScriptCallback("actor_on_update", update)
+    RegisterScriptCallback("actor_on_net_destroy", function() next_check = 0 end)
+end

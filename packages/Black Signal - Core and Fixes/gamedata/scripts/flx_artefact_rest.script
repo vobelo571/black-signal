@@ -1,0 +1,103 @@
+-- Freeze artefact simulation across sleep and level.change_game_time callers.
+-- Restore speeds are writable CArtefact bindings; condition/belt are untouched.
+local fields = {"m_fHealthRestoreSpeed", "m_fRadiationRestoreSpeed",
+    "m_fSatietyRestoreSpeed", "m_fPowerRestoreSpeed", "m_fBleedingRestoreSpeed"}
+local saved = {}
+local paused_at, deadline
+local excluded, updates = 0, 0
+local installed = false
+
+local function raw_clock()
+    return game.get_game_time():diffSec(level.get_start_time())
+end
+
+local function mute_inventory()
+    if not db.actor then return end
+    db.actor:iterate_inventory(function(owner, obj)
+        local art = obj:cast_Artefact()
+        if not art then return end
+        local id, name = obj:id(), obj:name()
+        local entry = saved[id]
+        if not entry or entry.name ~= name then
+            entry = {name = name, values = {}}
+            saved[id] = entry
+            for _, key in ipairs(fields) do entry.values[key] = art[key] end
+        end
+        for _, key in ipairs(fields) do art[key] = 0 end
+    end)
+end
+
+local function restore()
+    for id, entry in pairs(saved) do
+        local obj = level.object_by_id(id)
+        if obj and obj:name() == entry.name then
+            local art = obj:cast_Artefact()
+            if art then
+                for _, key in ipairs(fields) do art[key] = entry.values[key] end
+            end
+        end
+    end
+    saved = {}
+end
+
+function begin_pause()
+    if not db.actor then return end
+    paused_at = paused_at or raw_clock()
+    deadline, updates = time_global() + 1000, 0
+    mute_inventory()
+end
+
+function is_suspended()
+    if db.actor and db.actor:has_info("actor_is_sleeping") then
+        begin_pause()
+    end
+    return paused_at ~= nil
+end
+
+function clock()
+    return (paused_at or raw_clock()) - excluded
+end
+
+function actor_on_update()
+    if not is_suspended() then return end
+    mute_inventory()
+    updates = updates + 1
+    -- The native belt integrator consumes a large time delta on a later tick.
+    -- Wait through that tick and the sleep camera before restoring the rates.
+    if updates >= 3 and time_global() >= deadline then
+        excluded = excluded + math.max(0, raw_clock() - paused_at)
+        paused_at, deadline = nil, nil
+        restore()
+    end
+end
+
+function save_state(data)
+    data.flx_artefact_rest_excluded = excluded
+        + (paused_at and math.max(0, raw_clock() - paused_at) or 0)
+end
+
+function load_state(data)
+    restore()
+    paused_at, deadline = nil, nil
+    excluded, updates = data.flx_artefact_rest_excluded or 0, 0
+end
+
+function actor_on_net_destroy()
+    restore()
+    paused_at, deadline = nil, nil
+    excluded, updates = 0, 0 -- New games have no saved load_state callback.
+end
+
+function on_game_start()
+    if installed then return end
+    installed = true
+    local original = level.change_game_time
+    level.change_game_time = function(days, hours, minutes)
+        if (days * 86400 + hours * 3600 + minutes * 60) > 0 then begin_pause() end
+        return original(days, hours, minutes)
+    end
+    RegisterScriptCallback("actor_on_update", actor_on_update)
+    RegisterScriptCallback("actor_on_net_destroy", actor_on_net_destroy)
+    RegisterScriptCallback("save_state", save_state)
+    RegisterScriptCallback("load_state", load_state)
+end

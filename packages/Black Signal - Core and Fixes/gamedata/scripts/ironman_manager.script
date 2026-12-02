@@ -1,0 +1,9 @@
+-- FLX: compatibility name requested by the engine's Discord presence code.
+-- The real mode, deaths, lives and achievements remain in gamemode_ironman.
+function get_lives_left()
+    local ironman = alife_storage_manager.get_state().ironman
+    if type(ironman) ~= "table" then return 0 end
+    local limit, deaths = tonumber(ironman.death_limit), tonumber(ironman.death_count)
+    if not limit or not deaths then return 0 end
+    return limit - deaths
+end

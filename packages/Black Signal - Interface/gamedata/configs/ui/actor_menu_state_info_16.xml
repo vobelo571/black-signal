@@ -1,0 +1,49 @@
+<actor_state_info x="11" y="576" width="239" height="148">
+	
+	<icon x="0" y="0">
+		<normal width="21" height="28" stretch="1"/>
+		<active width="21" height="28" stretch="1" light_anim="ui_slow_blinking_alpha"/>
+	</icon>
+	
+	<txt x="19.5" y="5" width="28.5" height="18">
+		<text complex_mode="0" align="l" vert_align="c" font="graffiti22"/>
+	</txt>
+	<txt_bonus x="48" y="5" width="28.5" height="18">
+		<text complex_mode="0" align="l" vert_align="c" font="graffiti22"/>
+	</txt_bonus>
+	
+	<health_sensor x="0" y="4.25" width="21" height="28"/>
+	
+	<hunger_sensor x="59.625" y="4.25" width="21" height="28"/>
+	
+	<thirst_sensor x="119.25" y="4.25" width="21" height="28"/>
+	
+	<sleep_sensor x="178.875" y="4.25" width="21" height="28"/>
+	
+	<radia_sensor x="0" y="32" width="21" height="28"/>
+	
+	<acid_sensor x="0" y="60" width="21" height="28"/>
+	
+	<shock_sensor x="0" y="88.25" width="21" height="28"/>
+	
+	<fire_sensor x="0" y="116" width="21" height="28"/>
+	
+	<psi_sensor x="79.5" y="32" width="21" height="28"/>
+	
+	<wound_sensor x="79.5" y="60" width="21" height="28"/>
+	
+	<strike_sensor x="79.5" y="88.25" width="21" height="28"/>
+	
+	<explosion_sensor x="79.5" y="116" width="21" height="28"/>
+	
+	<head_fire_wound_sensor x="159" y="32" width="21" height="28"/>
+	
+	<head_br_class_sensor x="159" y="60" width="21" height="28"/>
+	
+	<fire_wound_sensor x="159" y="88.25" width="21" height="28"/>
+	
+	<br_class_sensor x="159" y="116" width="21" height="28"/>
+	
+	<power_sensor x="59.625" y="4.25" width="21" height="28"/>
+	
+</actor_state_info>

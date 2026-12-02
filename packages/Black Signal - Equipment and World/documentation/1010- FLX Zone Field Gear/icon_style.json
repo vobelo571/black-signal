@@ -1,0 +1,31 @@
+{
+  "selected_style": "A",
+  "approved_by_user": true,
+  "approved_on": "2026-10-27",
+  "name": "Классика GAMMA — фронтальный торс",
+  "scope": "All current faction variants and every subsequent Zone Field Gear outfit",
+  "renderer": "inventory_icon_renderer.py",
+  "entry_point": "render_icons.py",
+  "source_render": [
+    400,
+    600
+  ],
+  "inventory_sprite": [
+    100,
+    150
+  ],
+  "grid_cells": [
+    2,
+    3
+  ],
+  "alpha": true,
+  "dds_format": "DXT5",
+  "rules": [
+    "Render the actual custom outfit model with its faction materials.",
+    "Frontal torso, collar and belt; short sleeves; no head, hands, legs or backpack.",
+    "Retain garment-specific protective aprons such as Sapper blast panels.",
+    "Use the shared renderer: fixed orthographic camera, lighting and 9% total framing margin.",
+    "No captions, borders, background, external badges or mannequin.",
+    "All inventory, upgrade and portrait atlases must use the approved render."
+  ]
+}

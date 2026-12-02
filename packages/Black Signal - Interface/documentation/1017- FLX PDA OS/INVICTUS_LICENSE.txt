@@ -1,0 +1,10 @@
+Invictus Protect by RavenAscendant, 2020-12-02
+Source: https://www.moddb.com/mods/stalker-anomaly/addons/invictus-protect-rc1819
+License: Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+Original archive: InvictusProtect.zip, MD5 5af06169cb0329c11ac5fe5afd50efa9
+The adapted invictusprotect.script retains this license and attribution.
+Changes: shared MCM toggle, reversible difficulty option filtering, shared
+GAMMA status model, throttled polling and localized notifications.
+The explicit settings alignment action is a separate FLX feature. It does not
+restore disqualified runs, reset lives or grant achievements.

@@ -1,0 +1,12 @@
+<w>
+	<file name="ui\ui_actor_sleep_screen">
+		<texture id="gamma_burn"          x="958" y="471" width="19" height="19" />
+		<texture id="gamma_shock"         x="920" y="547" width="19" height="19" />
+		<texture id="gamma_telepatic"     x="958" y="433" width="19" height="19" />
+		<texture id="gamma_chemical_burn" x="958" y="452" width="19" height="19" />
+		<texture id="gamma_wound"         x="920" y="585" width="19" height="19" />
+		<texture id="gamma_fire_wound"    x="920" y="433" width="19" height="19" />
+		<texture id="gamma_explosion"     x="939" y="585" width="19" height="19" />
+		<texture id="gamma_strike"        x="958" y="585" width="19" height="19" />
+	</file>
+</w>

@@ -1,0 +1,13 @@
+<w>
+	<file name="ui\ui_actor_menu_stats_icons">
+		<!-- GAMMA BR Class -->
+		<texture id="ui_inGame2_inv_state_br_class"          x="840" y="0"   width="56" height="56" />
+		<texture id="ui_inGame2_inv_state_head_br_class"     x="840" y="0"   width="56" height="56" />
+		
+		<texture id="ui_inGame2_inv_state_P_br_class"        x="0"   y="56"  width="56" height="56" />
+		<texture id="ui_inGame2_inv_state_P_head_br_class"   x="0"   y="56"  width="56" height="56" />
+		
+		<texture id="ui_inGame2_inv_state_N_br_class"        x="0"   y="112" width="56" height="56" />
+		<texture id="ui_inGame2_inv_state_N_head_br_class"   x="0"   y="112" width="56" height="56" />
+	</file>
+</w>

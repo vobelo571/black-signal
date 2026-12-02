@@ -1,0 +1,184 @@
+
+local SINGLETON = nil
+function get_ui()
+	SINGLETON = SINGLETON or pda_relations_tab()
+	SINGLETON:Reset()
+	return SINGLETON
+end
+
+class "pda_relations_tab" (CUIScriptWnd)
+function pda_relations_tab:__init() super()
+	self.list = {
+		"stalker",
+		"dolg",
+		"freedom",
+		"csky",
+		"ecolog",
+		"killer",
+		"army",
+		"bandit",
+		"monolith"
+	}
+	
+	self.clr_red 	= GetARGB(255, 225, 110, 96) -- GetARGB(255, 255, 1, 1)
+	self.clr_green 	= GetARGB(255, 157, 205, 149) -- GetARGB(255, 1, 255, 1)
+	self.clr_yellow = GetARGB(255, 215, 196, 126) -- GetARGB(255, 255, 255, 1)
+	
+	-- Tronex: use these factions if player is one of them
+	local actor_comm = get_actor_true_community()
+	if (actor_comm == "renegade") then
+		self.list[9] = "renegade"
+	elseif (actor_comm == "greh") then
+		self.list[8] = "greh"
+	elseif (actor_comm == "isg") then
+		self.list[9] = "isg"
+	end
+	
+	
+	
+	self.to_text = true
+	self:InitControls()
+end
+
+function pda_relations_tab:__finalize()
+end
+
+function pda_relations_tab:InitControls()
+	self:SetWndRect(Frect():set(0, 0, 1024, 768))
+
+	local xml = CScriptXmlInit()
+	xml:ParseFile("pda_relations.xml")
+
+	xml:InitFrame("frame",self)
+	xml:InitStatic("center_background", self)
+	self.tab = xml:InitStatic("tab", self)
+	xml:InitStatic("tab:caption", self.tab)
+	
+	self.btn = xml:Init3tButton("btn_to_text", self)
+	self:Register(self.btn, "btn")
+	self:AddCallback("btn", ui_events.BUTTON_CLICKED, self.btn_to_text, self)
+
+	-- Relation Matrix
+	self.relations = {}
+	
+	local is_widescreen = true --utils_xml.is_widescreen()
+	local x = is_widescreen and 40 or 55
+	local c_width = is_widescreen and 75 or 90
+	local c_height = 35
+
+	for i=1, #self.list do
+		x = x + c_width
+		local iobj = xml:InitTextWnd("tab:faction", self.tab)
+		iobj:SetWndPos(vector2():set(x,65))
+		iobj:SetText(game.translate_string(self.list[i]))
+		
+		self.relations[i] = {}
+		local y = 60
+		for k=0, #self.list do
+			y = y + c_height
+			if (i == 1) then
+				local kobj = xml:InitTextWnd("tab:faction", self.tab)
+				kobj:SetWndPos(vector2():set(x - c_width, y))
+				if k > 0 then
+					kobj:SetText(game.translate_string(self.list[k]))
+				else 
+					--kobj:SetText(game.translate_string("st_actor_generic_name"))
+					kobj:SetText(game.translate_string("st_ui_goodwill_name"))
+				end
+			end
+			self.relations[i][k] = xml:InitTextWnd("tab:cell",self.tab)
+			self.relations[i][k]:SetWndPos(vector2():set(x,y))
+		end
+	end
+
+	self.ranking_title = xml:InitTextWnd("ranking_title", self)
+    self.ranking_rows = {}
+    for i=1,3 do
+        local row = {name=xml:InitTextWnd("ranking_name",self), detail=xml:InitTextWnd("ranking_detail",self)}
+        local x = 44 + (i-1)*248
+        row.name:SetWndPos(vector2():set(x,574))
+        row.detail:SetWndPos(vector2():set(x,603))
+        self.ranking_rows[i] = row
+    end
+end
+
+-- Uses the same public ranking providers as the native Stalkers page.
+-- The server scan is expensive: at most once per 30 seconds while this page is used.
+function pda_relations_tab:RefreshRanking()
+    local now = time_global()
+    if self.next_ranking and now < self.next_ranking then return end
+    self.next_ranking = now + 30000
+    pda.calculate_rankings()
+    for i,row in ipairs(self.ranking_rows) do
+        local visible = pda.coc_rankings_can_show(i)
+        row.name:SetText(visible and pda.coc_rankings_set_name(i) or "")
+        row.detail:SetText(visible and pda.coc_rankings_set_description(i) or "")
+        row.name:Show(visible)
+        row.detail:Show(visible)
+        if flx_pda_os_theme then flx_pda_os_theme.apply_text(row.name,"accent") end
+    end
+end
+
+function pda_relations_tab:Update()
+    CUIScriptWnd.Update(self)
+    self:RefreshRanking()
+end
+
+function pda_relations_tab:Reset()
+	for i=1, #self.list do
+		for k=0, #self.list do
+			local comm = self.list[k] or db.actor:character_community()
+			local r_val = relation_registry.community_relation(comm, self.list[i])
+			
+			--if first row then goodwill
+			if(k == 0) then
+				r_val = relation_registry.community_goodwill(self.list[i],AC_ID)
+				if r_val >= 2000 then
+					self.relations[i][k]:SetTextColor(self.clr_green)
+					self.relations[i][k]:SetText(game.translate_string("st_ui_goodwill_5"))
+				elseif r_val < 2000 and r_val >= 1500 then
+					self.relations[i][k]:SetTextColor(self.clr_yellow)
+					self.relations[i][k]:SetText(game.translate_string("st_ui_goodwill_4"))
+				elseif r_val < 1500 and r_val >= 1000 then
+					self.relations[i][k]:SetTextColor(self.clr_yellow)
+					self.relations[i][k]:SetText(game.translate_string("st_ui_goodwill_3"))
+				elseif r_val < 1000 and r_val >= 500 then
+					self.relations[i][k]:SetTextColor(self.clr_yellow)
+					self.relations[i][k]:SetText(game.translate_string("st_ui_goodwill_2"))
+				else
+					self.relations[i][k]:SetTextColor(self.clr_red)
+					self.relations[i][k]:SetText(game.translate_string("st_ui_goodwill_1"))
+				end
+			else
+				if r_val >= game_relations.FRIENDS then
+					self.relations[i][k]:SetTextColor(self.clr_green)
+					self.relations[i][k]:SetText(game.translate_string("st_goodwill_friendly"))
+
+				elseif r_val <= game_relations.ENEMIES then
+					self.relations[i][k]:SetTextColor(self.clr_red)
+					self.relations[i][k]:SetText(game.translate_string("st_goodwill_enemy"))
+				else
+					self.relations[i][k]:SetTextColor(self.clr_yellow)
+					self.relations[i][k]:SetText(game.translate_string("st_goodwill_indifferent"))
+				end
+			end
+			if not (self.to_text) then self.relations[i][k]:SetText(tostring(r_val)) end
+		end
+	end
+
+	self:RefreshRanking()
+end
+
+function pda_relations_tab:btn_to_text()
+	self.to_text = not self.to_text
+	if self.to_text then
+		self.btn:TextControl():SetText(game.translate_string("pda_table_value_off"))
+	else
+		self.btn:TextControl():SetText(game.translate_string("pda_table_value_on"))
+	end
+	
+	self:Reset()
+end
+
+---------------------------------------------------------------------------------------------------
+--

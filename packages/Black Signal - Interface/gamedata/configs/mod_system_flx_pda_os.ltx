@@ -1,0 +1,7 @@
+; Native PDA recovery gesture: invoked only by flx_pda_os_recovery.request().
+; Retain the actual held PDA model's existing idle cycle while its hand moves.
+![pda_hud]
+anm_bore = flx_pda_recover_hands, idle
+
+![device_pda]
+snd_bore = flx_pda_os\recover

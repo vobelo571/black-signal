@@ -1,0 +1,29 @@
+{
+  "version": "1.3.1",
+  "rule_revision": 8,
+  "result": "PASS",
+  "scenario_groups": 18,
+  "model_count": 363,
+  "rank_pool_draws": 10400,
+  "checks": [
+    "all 363 allowed reviewed models remain reachable; four user-excluded roots stay out of the pool",
+    "10400 primary/sidearm draws across 13 factions and 8 ranks, with no empty rank pools",
+    "experienced NPCs never receive Vintorez, masters reject double barrels, and novice armour gives no elite access",
+    "the same seeded rank choice is independent of the NPC visual",
+    "an unarmed ordinary NPC receives a primary once; subsequent checks keep its inventory IDs",
+    "weak master equipment is replaced only after attachment, retaining weapon condition and non-weapon items",
+    "story/unique NPCs, actual quest givers/targets, hostages and quest items are preserved individually",
+    "ordinary NPCs are never excluded because of squad flags, another member, bounty status or a missing task manager",
+    "ordinary bounty targets follow exactly the same rank replacement rule as other NPCs",
+    "unarmed combatants recover immediately; armed combatants finish combat before weapon replacement",
+    "a temporary wounded state postpones rather than permanently excludes an ordinary NPC",
+    "a done marker cannot keep an unarmed NPC permanently unarmed",
+    "the real periodic callback restores a gun lost after a previously successful check",
+    "creation failure retains the old inventory and allows a later retry",
+    "becoming a real quest target between phases cancels only the new weapons",
+    "attachment timeout never removes old weapons",
+    "death cleanup remains deferred, carries no game_object references, and survives corpse reload",
+    "new NPC creation always obtains a rank-valid primary, even without a legacy faction loadout"
+  ],
+  "engine_playtest": false
+}

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_os_faction_stalker">
+    <text>Loners · personal PDA</text>
+  </string>
+  <string id="st_flx_os_faction_dolg">
+    <text>Duty · secure network</text>
+  </string>
+  <string id="st_flx_os_faction_freedom">
+    <text>Freedom · open network</text>
+  </string>
+  <string id="st_flx_os_faction_bandit">
+    <text>Bandits · private channel</text>
+  </string>
+  <string id="st_flx_os_faction_army">
+    <text>Military · issued terminal</text>
+  </string>
+  <string id="st_flx_os_faction_ecolog">
+    <text>Scientists · field laboratory</text>
+  </string>
+  <string id="st_flx_os_faction_killer">
+    <text>Mercenaries · contract network</text>
+  </string>
+  <string id="st_flx_os_faction_monolith">
+    <text>Monolith · relay</text>
+  </string>
+  <string id="st_flx_os_faction_clearsky">
+    <text>Clear Sky · expedition</text>
+  </string>
+  <string id="st_flx_os_faction_renegade">
+    <text>Renegades · unlisted terminal</text>
+  </string>
+  <string id="st_flx_os_faction_greh">
+    <text>Sin · closed channel</text>
+  </string>
+  <string id="st_flx_os_faction_isg">
+    <text>UNISG · operations network</text>
+  </string>
+  <string id="st_flx_os_faction_zombied">
+    <text>Zombified · recovered PDA</text>
+  </string>
+  <string id="st_flx_os_faction_unknown">
+    <text>Field network · local PDA</text>
+  </string>
+  <string id="st_flx_os_faction_short_stalker">
+    <text>LONERS</text>
+  </string>
+  <string id="st_flx_os_faction_short_dolg">
+    <text>DUTY</text>
+  </string>
+  <string id="st_flx_os_faction_short_freedom">
+    <text>FREEDOM</text>
+  </string>
+  <string id="st_flx_os_faction_short_bandit">
+    <text>BANDITS</text>
+  </string>
+  <string id="st_flx_os_faction_short_army">
+    <text>MILITARY</text>
+  </string>
+  <string id="st_flx_os_faction_short_ecolog">
+    <text>SCIENTISTS</text>
+  </string>
+  <string id="st_flx_os_faction_short_killer">
+    <text>MERCENARIES</text>
+  </string>
+  <string id="st_flx_os_faction_short_monolith">
+    <text>MONOLITH</text>
+  </string>
+  <string id="st_flx_os_faction_short_clearsky">
+    <text>CLEAR SKY</text>
+  </string>
+  <string id="st_flx_os_faction_short_renegade">
+    <text>RENEGADES</text>
+  </string>
+  <string id="st_flx_os_faction_short_greh">
+    <text>SIN</text>
+  </string>
+  <string id="st_flx_os_faction_short_isg">
+    <text>UNISG</text>
+  </string>
+  <string id="st_flx_os_faction_short_zombied">
+    <text>ZOMBIFIED</text>
+  </string>
+  <string id="st_flx_os_faction_short_unknown">
+    <text>FIELD NETWORK</text>
+  </string>
+</string_table>

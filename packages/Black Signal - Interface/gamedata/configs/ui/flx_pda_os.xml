@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<w>
+  <main x="0" y="0" width="819" height="768" />
+  <background x="24" y="88" width="768" height="620" stretch="1">
+    <texture>ui_flx_os_wallpaper</texture>
+  </background>
+  <heading x="52" y="50" width="620" height="40">
+    <text font="graffiti32" r="202" g="220" b="219">st_flx_os_brand</text>
+  </heading>
+  <subtitle x="54" y="115" width="435" height="32">
+    <text font="letterica18" r="165" g="184" b="151">st_flx_os_subtitle</text>
+  </subtitle>
+  <btn_restock x="510" y="115" width="258" height="32" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="letterica18" align="c" vert_align="c">st_flx_os_restock</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </btn_restock>
+  <dashboard_frame x="408" y="166" width="360" height="470" stretch="1">
+    <texture>ui_flx_os_panel</texture>
+  </dashboard_frame>
+  <location x="428" y="179" width="320" height="28">
+    <text font="graffiti22" r="211" g="216" b="178" />
+  </location>
+  <map_preview x="428" y="220" width="320" height="245" stretch="1">
+    <texture>ui_flx_os_wallpaper</texture>
+  </map_preview>
+  <faction_identity x="428" y="476" width="320" height="28">
+    <text font="letterica18" r="170" g="190" b="185" />
+  </faction_identity>
+  <event_status x="428" y="604" width="320" height="28">
+    <text font="letterica16" r="211" g="188" b="137" />
+  </event_status>
+  <forecast_surge x="428" y="523" width="320" height="22">
+    <text font="letterica16" r="165" g="184" b="175" />
+  </forecast_surge>
+  <forecast_psi x="428" y="551" width="320" height="22">
+    <text font="letterica16" r="165" g="184" b="175" />
+  </forecast_psi>
+  <app_1 x="48" y="176" width="336" height="52" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="graffiti22" align="l" vert_align="c" x="72" y="-9">st_flx_os_app_1</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_1>
+  <icon_1 x="60" y="178" width="48" height="48" stretch="1">
+    <texture>ui_flx_os_icon_map</texture>
+  </icon_1>
+  <desc_1 x="120" y="206" width="250" height="20">
+    <text font="letterica16" r="143" g="161" b="148" align="l">st_flx_os_desc_1</text>
+  </desc_1>
+  <app_2 x="48" y="232" width="336" height="52" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="graffiti22" align="l" vert_align="c" x="72" y="-9">st_flx_os_app_2</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_2>
+  <icon_2 x="60" y="234" width="48" height="48" stretch="1">
+    <texture>ui_flx_os_icon_contracts</texture>
+  </icon_2>
+  <desc_2 x="120" y="262" width="250" height="20">
+    <text font="letterica16" r="143" g="161" b="148" align="l">st_flx_os_desc_2</text>
+  </desc_2>
+  <app_3 x="48" y="288" width="336" height="52" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="graffiti22" align="l" vert_align="c" x="72" y="-9">st_flx_os_app_3</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_3>
+  <icon_3 x="60" y="290" width="48" height="48" stretch="1">
+    <texture>ui_flx_os_icon_ranking</texture>
+  </icon_3>
+  <desc_3 x="120" y="318" width="250" height="20">
+    <text font="letterica16" r="143" g="161" b="148" align="l">st_flx_os_desc_3</text>
+  </desc_3>
+  <app_4 x="48" y="344" width="336" height="52" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="graffiti22" align="l" vert_align="c" x="72" y="-9">st_flx_os_app_4</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_4>
+  <icon_4 x="60" y="346" width="48" height="48" stretch="1">
+    <texture>ui_flx_os_icon_factions</texture>
+  </icon_4>
+  <desc_4 x="120" y="374" width="250" height="20">
+    <text font="letterica16" r="143" g="161" b="148" align="l">st_flx_os_desc_4</text>
+  </desc_4>
+  <app_5 x="48" y="400" width="336" height="52" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="graffiti22" align="l" vert_align="c" x="72" y="-9">st_flx_os_app_5</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_5>
+  <icon_5 x="60" y="402" width="48" height="48" stretch="1">
+    <texture>ui_flx_os_icon_contacts</texture>
+  </icon_5>
+  <desc_5 x="120" y="430" width="250" height="20">
+    <text font="letterica16" r="143" g="161" b="148" align="l">st_flx_os_desc_5</text>
+  </desc_5>
+  <app_6 x="48" y="456" width="336" height="52" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="graffiti22" align="l" vert_align="c" x="72" y="-9">st_flx_os_app_6</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_6>
+  <icon_6 x="60" y="458" width="48" height="48" stretch="1">
+    <texture>ui_flx_os_icon_knowledge</texture>
+  </icon_6>
+  <desc_6 x="120" y="486" width="250" height="20">
+    <text font="letterica16" r="143" g="161" b="148" align="l">st_flx_os_desc_6</text>
+  </desc_6>
+  <app_7 x="48" y="512" width="336" height="52" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="graffiti22" align="l" vert_align="c" x="72" y="-9">st_flx_os_app_7</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_7>
+  <icon_7 x="60" y="514" width="48" height="48" stretch="1">
+    <texture>ui_flx_os_icon_music</texture>
+  </icon_7>
+  <desc_7 x="120" y="542" width="250" height="20">
+    <text font="letterica16" r="143" g="161" b="148" align="l">st_flx_os_desc_7</text>
+  </desc_7>
+  <app_8 x="48" y="568" width="336" height="52" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="graffiti22" align="l" vert_align="c" x="72" y="-9">st_flx_os_app_8</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_8>
+  <icon_8 x="60" y="570" width="48" height="48" stretch="1">
+    <texture>ui_flx_os_icon_journal</texture>
+  </icon_8>
+  <desc_8 x="120" y="598" width="250" height="20">
+    <text font="letterica16" r="143" g="161" b="148" align="l">st_flx_os_desc_8</text>
+  </desc_8>
+  <status x="54" y="665" width="690" height="18">
+    <text font="letterica16" r="127" g="175" b="151" />
+  </status>
+  <app_prev x="120" y="632" width="40" height="25" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="letterica18" align="c" vert_align="c">&lt;</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_prev>
+  <page x="162" y="632" width="50" height="25">
+    <text font="letterica16" r="202" g="220" b="219" align="c">1 / 1</text>
+  </page>
+  <app_next x="218" y="632" width="40" height="25" stretch="1" frame_mode="0">
+    <texture>ui_flx_os_dock</texture>
+    <text font="letterica18" align="c" vert_align="c">&gt;</text>
+    <text_color>
+      <e r="210" g="225" b="223" />
+      <h r="255" g="223" b="158" />
+      <t r="255" g="255" b="255" />
+      <d r="95" g="110" b="113" />
+    </text_color>
+  </app_next>
+  <glitch_noise x="24" y="88" width="744" height="548" stretch="1">
+    <texture>ui_flx_glitch_noise_0</texture>
+  </glitch_noise>
+  <glitch_tear_1 x="24" y="200" width="744" height="18" stretch="1">
+    <texture>ui_flx_fault_tear</texture>
+  </glitch_tear_1>
+  <glitch_tear_2 x="24" y="430" width="744" height="10" stretch="1">
+    <texture>ui_flx_fault_tear</texture>
+  </glitch_tear_2>
+</w>

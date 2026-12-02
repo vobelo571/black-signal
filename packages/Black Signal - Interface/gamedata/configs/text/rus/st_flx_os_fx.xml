@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_fx_identity">
+    <text>СЕТЬ / 07</text>
+  </string>
+  <string id="st_flx_fx_welcome">
+    <text>ПРИЛОЖЕНИЯ</text>
+  </string>
+</string_table>

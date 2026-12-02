@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_forecast_surge">
+    <text>Next emission</text>
+  </string>
+  <string id="st_flx_forecast_psi">
+    <text>Next psi-storm</text>
+  </string>
+  <string id="st_flx_forecast_unknown">
+    <text>%s: ? (Unknown)</text>
+  </string>
+  <string id="st_flx_forecast_eta">
+    <text>%s: ~%s</text>
+  </string>
+  <string id="st_flx_forecast_range">
+    <text>%s: ~%s - %s</text>
+  </string>
+  <string id="st_flx_forecast_duration">
+    <text>%02dh %02dm</text>
+  </string>
+</string_table>

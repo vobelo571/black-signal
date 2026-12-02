@@ -1,0 +1,295 @@
+-- Read-only view of the effective GAMMA Invictus requirements. The achievement
+-- functor awards the achievement, so the PDA reads saved facts directly.
+local row_ids = {"story", "ironman", "gameplay", "economy", "debug", "afterglow"}
+
+local function read(fn, ...)
+    if type(fn) ~= "function" then return nil end
+    local ok, value = pcall(fn, ...)
+    if ok then return value end
+end
+
+local function read_bool(fn, ...)
+    local value = read(fn, ...)
+    if type(value) == "boolean" then return value end
+end
+
+function snapshot()
+    local result = {status = "unknown", rows = {}, reasons = {}}
+    local rows = {}
+    for _, id in ipairs(row_ids) do
+        local row = {id = id, status = "unknown"}
+        result.rows[#result.rows + 1] = row
+        rows[id] = row
+    end
+
+    -- The loader stamps the saved debug flag separately. Surface the current
+    -- launch state even before the first actor update.
+    local debug_active = not not (DEV_DEBUG or DEV_DEBUG_DEV)
+    if debug_active then
+        rows.debug.status = "fail"
+        result.reasons[#result.reasons + 1] = "debug_active"
+    end
+    if not db or not db.actor or not db.actor.afterFirstUpdate then return result end
+
+    local permanent_failure, current_failure = false, debug_active
+    local function check(id, failed, reason, permanent)
+        if failed == nil then return end
+        local row = rows[id]
+        if failed then
+            row.status = "fail"
+            result.reasons[#result.reasons + 1] = reason
+            if permanent then permanent_failure = true else current_failure = true end
+        elseif row.status ~= "fail" then
+            row.status = "pass"
+        end
+    end
+
+    local function difficulty_failed(fn)
+        local value = read(fn, "type")
+        if type(value) == "number" then return value ~= 3 end
+    end
+
+    -- For rows with more than one requirement, a passing sibling cannot
+    -- cover an unreadable one. The failure and all its reasons still win.
+    local function check_pair(id, first, first_reason, first_permanent, second, second_reason, second_permanent)
+        check(id, first, first_reason, first_permanent)
+        check(id, second, second_reason, second_permanent)
+        if rows[id].status == "pass" and (first == nil or second == nil) then
+            rows[id].status = "unknown"
+        end
+    end
+
+    check("story", read_bool(has_alife_info, "story_mode_disabled"), "story_disabled", true)
+    local hardcore_failed
+    if type(IsHardcoreMode) == "function" then
+        local ok, active = pcall(IsHardcoreMode)
+        if ok then hardcore_failed = not active end
+    end
+    check_pair("ironman", hardcore_failed, "ironman_inactive", false,
+        read_bool(has_alife_info, "ironman_flag_off"), "ironman_turned_off", true)
+    local died = read_bool(has_alife_info, "ironman_flag_died")
+    if died then
+        check("ironman", true, "ironman_died_twice", true)
+    elseif died == nil and rows.ironman.status == "pass" then
+        rows.ironman.status = "unknown"
+    end
+    check_pair("gameplay", difficulty_failed(game_difficulties and game_difficulties.get_game_factor),
+        "gameplay_not_max", false,
+        read_bool(has_alife_info, "diff_gameplay_flag_change"), "gameplay_changed", true)
+    check_pair("economy", difficulty_failed(game_difficulties and game_difficulties.get_eco_factor),
+        "economy_not_max", false,
+        read_bool(has_alife_info, "diff_economy_flag_change"), "economy_changed", true)
+    check("debug", read_bool(has_alife_info, "debug_mode_flag_on"), "debug_used", true)
+
+    local afterglow = read_bool(has_alife_info, "operation_afterglow_complete")
+    if afterglow ~= nil then rows.afterglow.status = afterglow and "pass" or "pending" end
+
+    local awarded = read_bool(game_statistics and game_statistics.has_actor_achievement, "invictus")
+    if awarded then
+        result.status = "achieved"
+    elseif permanent_failure then
+        result.status = "failed"
+    elseif current_failure then
+        result.status = "not_eligible"
+    elseif awarded == false then
+        for _, row in ipairs(result.rows) do
+            if row.status == "unknown" then return result end
+        end
+        result.status = afterglow and "eligible" or "in_progress"
+    end
+    return result
+end
+
+-- Native difficulty sliders stored in the save's diff_game and diff_eco tables.
+local gameplay_factors = {"actor_immunities", "hit_power", "dispersion_base",
+    "dispersion_factor", "power_loss_bias", "weight", "thirst", "sleep",
+    "radiation_day", "notify_geiger", "notify_anomaly"}
+local economy_factors = {"goodwill", "rewards", "repair", "upgrade", "buy", "sell",
+    "artefact", "loots", "money_loots", "stash_chance", "weapon_degradation",
+    "battery_consumption", "random_items", "scope_chance", "arty_chance", "restock",
+    "percentage_parts", "limited_bolts", "arty_degradation", "bkpk_degradation", "outfit_drops"}
+
+local function capture_overrides(settings, keys)
+    local overrides = {}
+    for _, key in ipairs(keys) do overrides[key] = settings[key] end
+    return overrides
+end
+
+local function replace_overrides(settings, keys, values)
+    -- Keep table identity: the native difficulty module keeps a reference.
+    for _, key in ipairs(keys) do settings[key] = values and values[key] end
+end
+
+local function plan_preset(settings, keys, old_type, setup, get)
+    if type(setup) ~= "function" or type(get) ~= "function" then return nil end
+    local overrides = capture_overrides(settings, keys)
+    local old_saved_type = settings.type
+    local current = {}
+    for _, key in ipairs(keys) do current[key] = read(get, key) end
+    replace_overrides(settings, keys)
+    local ok, defaults, changed = pcall(function()
+        setup(3)
+        local values, edits = {}, {}
+        for _, key in ipairs(keys) do
+            local value = get(key)
+            assert(type(value) == "number" or type(value) == "boolean")
+            values[key] = value
+            if current[key] ~= value then edits[#edits + 1] = key end
+        end
+        return values, edits
+    end)
+    replace_overrides(settings, keys, overrides)
+    if not pcall(setup, old_type) or not ok then return nil end
+    return {overrides = overrides, saved_type = old_saved_type, defaults = defaults,
+        edits = changed, needed = old_type ~= 3 or #changed > 0}
+end
+
+-- One saved allowance, only during the first three in-game hours of the run.
+-- Read the campaign origin, never time since loading or installing this mod.
+function initial_setup_available()
+    local state = read(alife_storage_manager and alife_storage_manager.get_state)
+    if type(state) ~= "table" then return false, "restore_unavailable" end
+    if state.flx_invictus_initial_setup_used then return false, "setup_used" end
+    local elapsed = read(function()
+        return game.get_game_time():diffSec(level.get_start_time())
+    end)
+    if type(elapsed) ~= "number" or elapsed ~= elapsed or elapsed < 0 then
+        return false, "restore_unavailable"
+    end
+    if elapsed > 10800 then return false, "setup_expired" end
+    return true
+end
+
+-- Explicit MCM action to apply the Hard and Survival preset defaults.
+function restore_eligibility()
+    if DEV_DEBUG or DEV_DEBUG_DEV then return false, "debug_active" end
+    local actor = db and db.actor
+    if not actor or not actor.afterFirstUpdate or not actor:alive() then
+        return false, "actor_unavailable"
+    end
+    local story_disabled = read_bool(has_alife_info, "story_mode_disabled")
+    if story_disabled then return false, "story_disabled" end
+
+    local state = read(alife_storage_manager and alife_storage_manager.get_state)
+    local difficulty = game_difficulties
+    local old_game = read(difficulty and difficulty.get_game_factor, "type")
+    local old_eco = read(difficulty and difficulty.get_eco_factor, "type")
+    if story_disabled == nil or type(old_game) ~= "number" or type(old_eco) ~= "number" then
+        return false, "restore_unavailable"
+    end
+    if type(state) ~= "table" or type(state.diff_game) ~= "table" or type(state.diff_eco) ~= "table"
+        or type(disable_info) ~= "function" or type(give_info) ~= "function" then
+        return false, "restore_unavailable"
+    end
+    local allowed, reason = initial_setup_available()
+    if not allowed then return false, reason end
+    local game_plan = plan_preset(state.diff_game, gameplay_factors, old_game,
+        difficulty.setup_game_factors, difficulty.get_game_factor)
+    local eco_plan = plan_preset(state.diff_eco, economy_factors, old_eco,
+        difficulty.setup_eco_factors, difficulty.get_eco_factor)
+    if not game_plan or not eco_plan then return false, "restore_unavailable" end
+    local game_changed = game_plan.needed
+    local eco_changed = eco_plan.needed
+    if not game_changed and not eco_changed then
+        state.flx_invictus_initial_setup_used = true
+        return true, "already_aligned"
+    end
+
+    local touched_flags = {}
+    if game_changed then touched_flags[#touched_flags + 1] = "diff_gameplay_flag_change" end
+    if eco_changed then touched_flags[#touched_flags + 1] = "diff_economy_flag_change" end
+    local old_flags = {}
+    for _, flag in ipairs(touched_flags) do
+        old_flags[flag] = read_bool(has_alife_info, flag)
+        if old_flags[flag] == nil then return false, "restore_unavailable" end
+    end
+    if game_changed then
+        for _, name in ipairs({"set_game_factor", "setup_game_factors", "set_actor_immunities",
+            "set_hit_power", "set_dispersion_base", "set_dispersion_factor", "set_actor_weight",
+            "set_actor_stamina"}) do
+            if type(difficulty[name]) ~= "function" then return false, "restore_unavailable" end
+        end
+        if not actor_status_thirst or type(actor_status_thirst.toggle_feature) ~= "function"
+            or not actor_status_sleep or type(actor_status_sleep.toggle_feature) ~= "function" then
+            return false, "restore_unavailable"
+        end
+    end
+    if eco_changed then
+        for _, name in ipairs({"set_eco_factor", "setup_eco_factors", "set_weapon_degradation"}) do
+            if type(difficulty[name]) ~= "function" then return false, "restore_unavailable" end
+        end
+        if not item_artefact or type(item_artefact.toggle_feature_arty_degradation) ~= "function" then
+            return false, "restore_unavailable"
+        end
+    end
+
+    local function apply_gameplay(value)
+        difficulty.setup_game_factors(value)
+        difficulty.set_actor_immunities()
+        difficulty.set_hit_power()
+        difficulty.set_dispersion_base()
+        difficulty.set_dispersion_factor()
+        difficulty.set_actor_weight()
+        difficulty.set_actor_stamina()
+        actor_status_thirst.toggle_feature(difficulty.get_game_factor("thirst"))
+        actor_status_sleep.toggle_feature(difficulty.get_game_factor("sleep"))
+    end
+    local function apply_economy(value)
+        difficulty.setup_eco_factors(value)
+        difficulty.set_weapon_degradation()
+        -- One hit callback handles both systems and reads each factor separately.
+        local degradation = difficulty.get_eco_factor("arty_degradation")
+            or difficulty.get_eco_factor("bkpk_degradation")
+        item_artefact.toggle_feature_arty_degradation(not not degradation)
+    end
+
+    local function set_preset(settings, keys, old_type, plan, setter)
+        if old_type ~= 3 then setter("type", 3) end
+        for _, key in ipairs(plan.edits) do setter(key, plan.defaults[key]) end
+        -- Native setters still use the preset cached on load. Pin its new
+        -- defaults so a later slider edit cannot undo unrelated settings.
+        replace_overrides(settings, keys, plan.defaults)
+    end
+
+    local function restore_flag(flag)
+        if has_alife_info(flag) ~= old_flags[flag] then
+            if old_flags[flag] then give_info(flag) else disable_info(flag) end
+        end
+        assert(has_alife_info(flag) == old_flags[flag])
+    end
+
+    local game_started, eco_started = false, false
+    local ok = pcall(function()
+        if game_changed then
+            game_started = true
+            set_preset(state.diff_game, gameplay_factors, old_game, game_plan, difficulty.set_game_factor)
+            apply_gameplay(3)
+        end
+        if eco_changed then
+            eco_started = true
+            set_preset(state.diff_eco, economy_factors, old_eco, eco_plan, difficulty.set_eco_factor)
+            apply_economy(3)
+        end
+        assert(difficulty.get_game_factor("type") == 3 and difficulty.get_eco_factor("type") == 3)
+        -- Only undo flags created by this synchronous initial setup action.
+        -- Flags present before it (including deaths/debug) are never forgiven.
+        for _, flag in ipairs(touched_flags) do restore_flag(flag) end
+    end)
+    if ok then
+        state.flx_invictus_initial_setup_used = true
+        return true, "settings_aligned"
+    end
+
+    if game_started then
+        state.diff_game.type = game_plan.saved_type
+        replace_overrides(state.diff_game, gameplay_factors, game_plan.overrides)
+        pcall(apply_gameplay, old_game)
+    end
+    if eco_started then
+        state.diff_eco.type = eco_plan.saved_type
+        replace_overrides(state.diff_eco, economy_factors, eco_plan.overrides)
+        pcall(apply_economy, old_eco)
+    end
+    for _, flag in ipairs(touched_flags) do pcall(restore_flag, flag) end
+    return false, "restore_failed"
+end

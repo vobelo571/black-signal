@@ -1,0 +1,59 @@
+-- Extend the final live router after Taskboard's on_game_load overrides.
+local installed_router
+local first_open = true
+local was_shown = false
+
+local function install()
+    local original = pda and pda.set_active_subdialog
+    if not original or original == installed_router then return end
+    installed_router = function(section)
+        if section == "eptDesktop" then
+            -- Preserve forced broken-PDA screens returned by ZCP/SMR.
+            local forced = original(section)
+            if forced then return forced end
+            return ui_flx_pda_os.get_ui()
+        end
+        return original(section)
+    end
+    pda.set_active_subdialog = installed_router
+end
+
+local function on_first_update()
+    install()
+    first_open = true
+    was_shown = false
+end
+
+local function on_update()
+    if not db.actor then return end
+    local menu = ActorMenu.get_pda_menu()
+    local shown = menu:IsShown()
+    if flx_pda_os_theme then flx_pda_os_theme.update_chrome(menu) end
+    if shown then
+        local tabs = menu:GetTabControl()
+        local section = menu:GetActiveSection()
+        if tabs:GetButtonById(section) and tabs:GetActiveId() ~= section then
+            tabs:SetActiveTab(section)
+        end
+    end
+    if shown and not was_shown and first_open then
+        local section = menu:GetActiveSection()
+        -- NPC devices must retain their decoder. Explicit links to apps also
+        -- retain their target; only the engine's default Tasks opening changes.
+        if section ~= "eptNPC" then
+            first_open = false
+            if section == "eptTasks" then
+                menu:GetTabControl():SetActiveTab("eptDesktop")
+                if menu:GetActiveSection() ~= "eptDesktop" then menu:SetActiveSubdialog("eptDesktop") end
+            end
+        end
+    end
+    was_shown = shown
+    -- Attach/update the non-interactive power screen after the desktop router.
+    if flx_pda_os_boot then flx_pda_os_boot.update(menu) end
+end
+
+function on_game_start()
+    RegisterScriptCallback("actor_on_first_update", on_first_update)
+    RegisterScriptCallback("actor_on_update", on_update)
+end

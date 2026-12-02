@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_boot_brand">
+    <text>СЕТЬ / 07</text>
+  </string>
+  <string id="st_flx_boot_subtitle">
+    <text>ПОЛЕВОЙ ТЕРМИНАЛ</text>
+  </string>
+  <string id="st_flx_boot_power">
+    <text>Подача питания…</text>
+  </string>
+  <string id="st_flx_boot_backlight">
+    <text>Подсветка дисплея…</text>
+  </string>
+  <string id="st_flx_boot_link">
+    <text>Подключение модулей…</text>
+  </string>
+  <string id="st_flx_boot_ready">
+    <text>Загрузка рабочего стола…</text>
+  </string>
+  <string id="st_flx_boot_footer">
+    <text>ЛОКАЛЬНАЯ СИСТЕМА  /  КПК</text>
+  </string>
+</string_table>

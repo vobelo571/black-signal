@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_forecast_surge">
+    <text>След. выброс</text>
+  </string>
+  <string id="st_flx_forecast_psi">
+    <text>След. пси-шторм</text>
+  </string>
+  <string id="st_flx_forecast_unknown">
+    <text>%s: ? (Неизвестно)</text>
+  </string>
+  <string id="st_flx_forecast_eta">
+    <text>%s: ~%s</text>
+  </string>
+  <string id="st_flx_forecast_range">
+    <text>%s: ~%s — %s</text>
+  </string>
+  <string id="st_flx_forecast_duration">
+    <text>%02d ч %02d мин</text>
+  </string>
+</string_table>

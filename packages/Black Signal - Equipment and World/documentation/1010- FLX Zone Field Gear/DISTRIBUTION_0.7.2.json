@@ -1,0 +1,272 @@
+{
+  "before_after": {
+    "0.7.1": {
+      "south": {
+        "outfits_per_1000_stashes": 0,
+        "family_weights_percent": {},
+        "family_probability_percent": {}
+      },
+      "central": {
+        "outfits_per_1000_stashes": 10,
+        "family_weights_percent": {
+          "kontur": 19,
+          "horizon": 12,
+          "termit": 8,
+          "zaslon": 8,
+          "dozor": 8,
+          "jaeger": 45
+        },
+        "family_probability_percent": {
+          "kontur": 0.19,
+          "horizon": 0.12,
+          "termit": 0.08,
+          "zaslon": 0.08,
+          "dozor": 0.08,
+          "jaeger": 0.45
+        }
+      },
+      "north": {
+        "outfits_per_1000_stashes": 20,
+        "family_weights_percent": {
+          "sapper": 23,
+          "kontur": 19,
+          "horizon": 12,
+          "bastion": 7,
+          "termit": 8,
+          "zaslon": 8,
+          "dozor": 8,
+          "jaeger": 15
+        },
+        "family_probability_percent": {
+          "sapper": 0.46,
+          "kontur": 0.38,
+          "horizon": 0.24,
+          "bastion": 0.14,
+          "termit": 0.16,
+          "zaslon": 0.16,
+          "dozor": 0.16,
+          "jaeger": 0.3
+        }
+      },
+      "rare": {
+        "outfits_per_1000_stashes": 40,
+        "family_weights_percent": {
+          "sapper": 23,
+          "kontur": 19,
+          "horizon": 12,
+          "bastion": 7,
+          "termit": 8,
+          "zaslon": 8,
+          "dozor": 8,
+          "jaeger": 15
+        },
+        "family_probability_percent": {
+          "sapper": 0.92,
+          "kontur": 0.76,
+          "horizon": 0.48,
+          "bastion": 0.28,
+          "termit": 0.32,
+          "zaslon": 0.32,
+          "dozor": 0.32,
+          "jaeger": 0.6
+        }
+      }
+    },
+    "0.7.2": {
+      "south": {
+        "outfits_per_1000_stashes": 15,
+        "family_weights_percent": {
+          "dozor": 100
+        },
+        "family_probability_percent": {
+          "dozor": 1.5
+        }
+      },
+      "central": {
+        "outfits_per_1000_stashes": 20,
+        "family_weights_percent": {
+          "kontur": 16,
+          "horizon": 10,
+          "termit": 8,
+          "zaslon": 8,
+          "dozor": 20,
+          "jaeger": 38
+        },
+        "family_probability_percent": {
+          "kontur": 0.32,
+          "horizon": 0.2,
+          "termit": 0.16,
+          "zaslon": 0.16,
+          "dozor": 0.4,
+          "jaeger": 0.76
+        }
+      },
+      "north": {
+        "outfits_per_1000_stashes": 30,
+        "family_weights_percent": {
+          "sapper": 20,
+          "kontur": 16,
+          "horizon": 9,
+          "bastion": 7,
+          "termit": 8,
+          "zaslon": 8,
+          "dozor": 20,
+          "jaeger": 12
+        },
+        "family_probability_percent": {
+          "sapper": 0.6,
+          "kontur": 0.48,
+          "horizon": 0.27,
+          "bastion": 0.21,
+          "termit": 0.24,
+          "zaslon": 0.24,
+          "dozor": 0.6,
+          "jaeger": 0.36
+        }
+      },
+      "rare": {
+        "outfits_per_1000_stashes": 60,
+        "family_weights_percent": {
+          "sapper": 20,
+          "kontur": 16,
+          "horizon": 9,
+          "bastion": 7,
+          "termit": 8,
+          "zaslon": 8,
+          "dozor": 20,
+          "jaeger": 12
+        },
+        "family_probability_percent": {
+          "sapper": 1.2,
+          "kontur": 0.96,
+          "horizon": 0.54,
+          "bastion": 0.42,
+          "termit": 0.48,
+          "zaslon": 0.48,
+          "dozor": 1.2,
+          "jaeger": 0.72
+        }
+      }
+    }
+  },
+  "native": {
+    "scat": [
+      {
+        "pool_count": 1,
+        "tier": 4,
+        "section": "military_outfit",
+        "kind": "o_heavy"
+      },
+      {
+        "pool_count": 1,
+        "tier": 4,
+        "section": "military_bandit_outfit",
+        "kind": "o_heavy"
+      },
+      {
+        "pool_count": 1,
+        "tier": 4,
+        "section": "military_freedom_outfit",
+        "kind": "o_heavy"
+      },
+      {
+        "pool_count": 1,
+        "tier": 4,
+        "section": "military_merc_outfit",
+        "kind": "o_heavy"
+      },
+      {
+        "pool_count": 1,
+        "tier": 4,
+        "section": "military_monolit_outfit",
+        "kind": "o_heavy"
+      },
+      {
+        "pool_count": 1,
+        "tier": 4,
+        "section": "military_sky_outfit",
+        "kind": "o_heavy"
+      }
+    ],
+    "light": [
+      {
+        "repair": "outfit_light",
+        "mass": 8.5,
+        "section": "zfg_dozor_stalker_outfit",
+        "kind": "o_light"
+      },
+      {
+        "repair": "outfit_light",
+        "mass": 8,
+        "section": "zfg_dozor_freedom_outfit",
+        "kind": "o_light"
+      },
+      {
+        "repair": "outfit_light",
+        "mass": 10,
+        "section": "zfg_dozor_killer_outfit",
+        "kind": "o_light"
+      },
+      {
+        "repair": "outfit_light",
+        "mass": 9,
+        "section": "zfg_dozor_csky_outfit",
+        "kind": "o_light"
+      }
+    ],
+    "version": "0.7.2",
+    "pool_samples": {
+      "dolg_pantsir_outfit": 2348,
+      "dolg_exolight_outfit": 2340,
+      "exo_merc_wood_outfit": 2257,
+      "isg_exolight_outfit": 2336,
+      "exolight_outfit": 2372,
+      "dolg_heavy_outfit": 2258,
+      "light_isg_outfit": 2396,
+      "light_dolg_outfit": 2346,
+      "light_voen_outfit": 2377,
+      "ecolog_proto_exo_outfit": 2249,
+      "monolith_proto_exo_outfit": 2311,
+      "svoboda_exolight_outfit": 2323,
+      "merc_nighthunter_outfit": 2287,
+      "light_loner_outfit": 2320,
+      "military_exolight_outfit": 2312,
+      "exo_merc_grass_outfit": 2381,
+      "exo_wood_outfit": 2420,
+      "light_monolit_outfit": 2225,
+      "merc_exolight_outfit": 2415,
+      "svoboda_light_proto_exo_outfit": 2283,
+      "stalker_proto_exo_outfit": 2369,
+      "dolg_proto_exo_outfit": 2324,
+      "cs_exolight_outfit": 2295,
+      "exo_dolg_red_outfit": 2336,
+      "dolg_heavy_redline_outfit": 2367,
+      "military_bandit_outfit": 2361,
+      "military_sky_outfit": 2335,
+      "cs_stalker_proto_exo_outfit": 2346,
+      "military_outfit": 2332,
+      "isg_proto_exo_outfit": 2388,
+      "freedom_exo_vineleaf_outfit": 2244,
+      "bandit_exolight_outfit": 2271,
+      "exo_merc_urban_outfit": 2348,
+      "monolith_exolight_outfit": 2323,
+      "military_merc_outfit": 2314,
+      "military_freedom_outfit": 2273,
+      "exo_dolg_wood_outfit": 2357,
+      "military_monolit_outfit": 2386,
+      "exo_dolg_urban_outfit": 2246,
+      "exo_dolg_outfit": 2297,
+      "light_freedom_outfit": 2213,
+      "cs_heavy_outfit": 2338,
+      "light_merc_outfit": 2381
+    },
+    "heavy_pool_size": 43,
+    "passed": true,
+    "settings": {
+      "stash_south_chance": 15,
+      "stash_north_chance": 30,
+      "stash_common_chance": 20,
+      "stash_rare_chance": 60
+    }
+  }
+}

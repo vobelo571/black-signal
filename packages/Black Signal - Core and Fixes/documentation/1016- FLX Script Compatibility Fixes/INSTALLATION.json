@@ -1,0 +1,20 @@
+{
+  "version": "1.0.1",
+  "enabled_on_disk": true,
+  "effective_winner_checks": 7,
+  "profile": "D:\\GAMMA\\profiles\\G.A.M.M.A\\modlist.txt",
+  "source_files": {
+    "a_faction_prices.script": "2833f4e413458aa7794b185e217454c6c753c9d99664b8d82e82ac0c6d63d36c",
+    "axr_main.script": "f422facf3c49c188358b2da6da3375af7aad433cb1837bda3104e685d9c9ae24",
+    "grok_loot_claim.script": "0683ea8da7d5ee79be4409adbc88bd39a7c6ee6b141a4407958e806f91fa3e07",
+    "ironman_manager.script": "bbc15e7b1f947267afd44d98c933a2e7a8b79cc1956cec5764d76d359ff7159b",
+    "mags_patches.script": "a3d3a61418eea61e9afb399bc46d985304addf844fd7d25d743597e00cbffbed",
+    "zz_ui_inventory_better_stats_bars.script": "babe2381707bed200a22bffb508857ebcb94a89b530566a9bae38c2eccdab37c",
+    "zzz_mspizza_godis_zoomcalc.script": "05c2ee6049e197c7c015e9c08da3667a71f905b4fe5ee6fabd4ac9a122066a82"
+  },
+  "original_sources_unchanged": true,
+  "save_scop_unchanged": true,
+  "save_scoc_unchanged": true,
+  "requires_game_restart": true,
+  "mo2_ui_refresh_required": true
+}

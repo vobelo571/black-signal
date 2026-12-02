@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_os_home">
+    <text>Домой</text>
+  </string>
+  <string id="st_flx_os_subtitle">
+    <text>ПЕРСОНАЛЬНЫЙ ТЕРМИНАЛ  /  ПРИЛОЖЕНИЯ</text>
+  </string>
+  <string id="st_flx_os_app_1">
+    <text>Карта и задачи</text>
+  </string>
+  <string id="st_flx_os_app_2">
+    <text>Заказы</text>
+  </string>
+  <string id="st_flx_os_app_3">
+    <text>Рейтинг</text>
+  </string>
+  <string id="st_flx_os_app_4">
+    <text>Группировки</text>
+  </string>
+  <string id="st_flx_os_app_5">
+    <text>Контакты</text>
+  </string>
+  <string id="st_flx_os_app_6">
+    <text>База знаний</text>
+  </string>
+  <string id="st_flx_os_app_7">
+    <text>Музыка</text>
+  </string>
+  <string id="st_flx_os_app_8">
+    <text>Журнал</text>
+  </string>
+  <string id="st_flx_os_brand">
+    <text>СЕТЬ / 07</text>
+  </string>
+  <string id="st_flx_os_restock">
+    <text>Обновить ассортимент</text>
+  </string>
+  <string id="st_flx_os_open_map">
+    <text>Открыть карту района</text>
+  </string>
+  <string id="st_flx_os_open_music">
+    <text>Личный плеер</text>
+  </string>
+  <string id="st_flx_os_app_custom">
+    <text>Приложение</text>
+  </string>
+  <string id="st_flx_os_refresh_jobs">
+    <text>Обновить заказы</text>
+  </string>
+  <string id="st_flx_os_desc_1">
+    <text>Маршруты и цели</text>
+  </string>
+  <string id="st_flx_os_desc_2">
+    <text>Работа в Зоне</text>
+  </string>
+  <string id="st_flx_os_desc_3">
+    <text>Сталкеры и статистика</text>
+  </string>
+  <string id="st_flx_os_desc_4">
+    <text>Отношения и рейтинг</text>
+  </string>
+  <string id="st_flx_os_desc_5">
+    <text>Связь и торговцы</text>
+  </string>
+  <string id="st_flx_os_desc_6">
+    <text>Справочник выживания</text>
+  </string>
+  <string id="st_flx_os_desc_7">
+    <text>Личная коллекция</text>
+  </string>
+  <string id="st_flx_os_desc_8">
+    <text>Новости и события</text>
+  </string>
+  <string id="st_flx_os_dock_0">
+    <text>Домой</text>
+  </string>
+  <string id="st_flx_os_dock_1">
+    <text>Карта</text>
+  </string>
+  <string id="st_flx_os_dock_2">
+    <text>Заказы</text>
+  </string>
+  <string id="st_flx_os_dock_3">
+    <text>Рейтинг</text>
+  </string>
+  <string id="st_flx_os_dock_4">
+    <text>Связи</text>
+  </string>
+  <string id="st_flx_os_dock_5">
+    <text>Люди</text>
+  </string>
+  <string id="st_flx_os_dock_6">
+    <text>База</text>
+  </string>
+  <string id="st_flx_os_dock_7">
+    <text>Музыка</text>
+  </string>
+  <string id="st_flx_os_dock_8">
+    <text>Журнал</text>
+  </string>
+</string_table>

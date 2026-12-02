@@ -1,0 +1,108 @@
+local wait_allowed = true
+
+local items = {
+	["porn"]    = {minutes = 180},
+	["porn2"]   = {minutes = 180},
+	["journal"] = {minutes = 120},
+	["cards"]   = {minutes = 60},
+}
+
+-- Black Signal: visible incremental waiting; no camera or postprocess effect.
+-- One game minute per 50 ms, capped at one step per rendered update.
+local remaining, next_step = 0, 0
+local installed = false
+
+function allowing_wait()
+    wait_allowed = remaining == 0
+    return true
+end
+
+function cancel_wait()
+    remaining, next_step = 0, 0
+    wait_allowed = true
+end
+
+function wait(obj)
+    if not wait_allowed or not obj or not db.actor or not db.actor:alive() then return end
+    local parent = obj:parent()
+    local entry = items[obj:section()]
+    if not entry or not parent or parent:id() ~= AC_ID then return end
+    wait_allowed = false
+    remaining = entry.minutes
+    next_step = time_global() + 50
+    hide_hud_inventory()
+    alife_release_id(obj:id())
+end
+
+function actor_on_update()
+    if remaining <= 0 then return end
+    if not db.actor or not db.actor:alive() then cancel_wait(); return end
+    local now = time_global()
+    if now < next_step then return end
+    -- Use the public wrapper: MECH-001 suspends ordinary artefact effects,
+    -- while Lucifer still sees every elapsed game minute and drains normally.
+    level.change_game_time(0, 0, 1)
+    remaining = remaining - 1
+    next_step = now + 50
+    if remaining == 0 then allowing_wait() end
+end
+
+function save_state(data)
+    data.flx_visible_wait_remaining = remaining
+end
+
+function load_state(data)
+    cancel_wait()
+    local value = tonumber(data.flx_visible_wait_remaining) or 0
+    remaining = math.floor(math.max(0, math.min(180, value)))
+    wait_allowed = remaining == 0
+    next_step = time_global() + 50
+end
+
+function on_game_start()
+    if installed then return end
+    installed = true
+    RegisterScriptCallback("actor_on_update", actor_on_update)
+    RegisterScriptCallback("actor_on_net_destroy", cancel_wait)
+    RegisterScriptCallback("save_state", save_state)
+    RegisterScriptCallback("load_state", load_state)
+end
+
+function menu_wait(obj)
+	local p = obj:parent()
+	if not (p and p:id() == AC_ID) then return end
+	return game.translate_string("st_wait")
+end
+
+function func_wait(obj)
+	local p = obj:parent()
+	if not (p and p:id() == AC_ID) then return end
+	wait(obj)
+end
+
+NameCustom = ui_inventory.UIInventory.Name_Custom
+
+function ui_inventory.UIInventory:Name_Custom(obj, bag, temp, i)
+	obj = self:CheckItem(obj,"Name_Custom " .. i)
+	if obj then
+		local sec = obj:section()
+		if i == 9 and items[sec] and wait_allowed then
+			return menu_wait(obj)
+		else
+			return NameCustom(self, obj, bag, temp, i)
+		end
+	end
+end
+
+ActionCustom = ui_inventory.UIInventory.Action_Custom
+function ui_inventory.UIInventory:Action_Custom(obj, bag, temp, i)
+	obj = self:CheckItem(obj,"Action_Custom " .. i)
+	if obj then
+		local sec = obj:section()
+		if i == 9 and items[sec] and wait_allowed then
+			func_wait(obj)
+		else
+			ActionCustom(self, obj, bag, temp, i)
+		end
+	end
+end

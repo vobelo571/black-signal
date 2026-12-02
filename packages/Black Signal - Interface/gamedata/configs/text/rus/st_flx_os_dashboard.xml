@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_dash_music_off">
+    <text>Плеер выключен</text>
+  </string>
+  <string id="st_flx_dash_music_track">
+    <text>Трек: </text>
+  </string>
+  <string id="st_flx_dash_music_no_track">
+    <text>Трек не выбран</text>
+  </string>
+  <string id="st_flx_dash_music_unavailable">
+    <text>Плеер недоступен</text>
+  </string>
+  <string id="st_flx_dash_map_unavailable">
+    <text>Карта недоступна</text>
+  </string>
+  <string id="st_flx_dash_recovery_unavailable">
+    <text>Перезапуск недоступен</text>
+  </string>
+  <string id="st_flx_dash_recovery_frozen">
+    <text>Нет ответа…</text>
+  </string>
+  <string id="st_flx_dash_recovery_recovering">
+    <text>Восстановление связи…</text>
+  </string>
+  <string id="st_flx_dash_recovery_recovered">
+    <text>Связь восстановлена</text>
+  </string>
+  <string id="st_flx_dash_recovery_complete">
+    <text>Связь восстановлена</text>
+  </string>
+  <string id="st_flx_dash_recovery_cancelled">
+    <text>Восстановление прервано</text>
+  </string>
+  <string id="st_flx_dash_recovery_ready">
+    <text>КПК готов</text>
+  </string>
+  <string id="st_flx_dash_recovery_no_actor">
+    <text>Сейчас действие недоступно</text>
+  </string>
+  <string id="st_flx_dash_recovery_requires_3d_pda">
+    <text>Для жеста нужен режим 3D-КПК</text>
+  </string>
+  <string id="st_flx_dash_recovery_pda_closed">
+    <text>Откройте КПК</text>
+  </string>
+  <string id="st_flx_dash_recovery_npc_pda">
+    <text>Для чужого КПК жест недоступен</text>
+  </string>
+  <string id="st_flx_dash_recovery_pda_not_active">
+    <text>Возьмите свой КПК в руки</text>
+  </string>
+  <string id="st_flx_dash_recovery_battery_empty">
+    <text>Аккумулятор разряжен</text>
+  </string>
+  <string id="st_flx_dash_recovery_animation_unavailable">
+    <text>Жест для этой модели недоступен</text>
+  </string>
+  <string id="st_flx_dash_recovery_pda_busy">
+    <text>КПК ещё занят</text>
+  </string>
+  <string id="st_flx_dash_recovery_hands_busy">
+    <text>Руки заняты</text>
+  </string>
+  <string id="st_flx_dash_recovery_cooldown">
+    <text>Подождите перед повтором</text>
+  </string>
+  <string id="st_flx_dash_recovery_item_changed">
+    <text>КПК убран: действие прервано</text>
+  </string>
+  <string id="st_flx_dash_recovery_animation_rejected">
+    <text>Жест не удалось запустить</text>
+  </string>
+  <string id="st_flx_dash_recovery_animation_interrupted">
+    <text>Жест прерван</text>
+  </string>
+  <string id="st_flx_dash_recovery_animation_timeout">
+    <text>Жест не завершился вовремя</text>
+  </string>
+</string_table>

@@ -1,0 +1,132 @@
+--[[
+	Companion to zzzz_scale_knife_slot_icon.script
+
+	That script scales ico+shadow for 2x2 / 3x2 in knife slot (indx 1).
+	This script:
+	  1) applies the SAME scale to attachments (sil/scope/gl/layers)
+	  2) restores the drop shadow for every item in that slot
+	Does not recompute silencer_x. Does not resize the ico itself.
+--]]
+
+local SCALE_2x2   = 1.45
+local SCALE_3x2   = 1.25
+local TARGET_INDX = 1
+
+local function get_cells(sec)
+	if not sec then return 0, 0 end
+	local gw = SYS_GetParam(2, sec, "inv_grid_width", 1) or 1
+	local gh = SYS_GetParam(2, sec, "inv_grid_height", 1) or 1
+	local sc = SYS_GetParam(2, sec, "inv_grid_scale", 1) or 1
+	if sc < 1 then sc = 1 end
+	return math.ceil(gw / sc), math.ceil(gh / sc)
+end
+
+local function get_scale_for(sec)
+	local w, h = get_cells(sec)
+	if w == 2 and h == 2 then return SCALE_2x2 end
+	if w == 3 and h == 2 then return SCALE_3x2 end
+	if w == 2 and h == 3 then return SCALE_3x2 end
+	return nil
+end
+
+local function is_knife_cell(self)
+	return self
+		and self.manual
+		and self.container
+		and self.container.ID == "actor_equ"
+		and self.indx == TARGET_INDX
+end
+
+local function scale_child(ele, k)
+	if not (ele and k and k ~= 1) then return end
+	local ok_pos, pos = pcall(function() return ele:GetWndPos() end)
+	local ok_w, w = pcall(function() return ele:GetWidth() end)
+	local ok_h, h = pcall(function() return ele:GetHeight() end)
+	if not (ok_pos and ok_w and ok_h and pos and w and h) then return end
+	if w <= 0 or h <= 0 then return end
+	ele:SetWndSize(vector2():set(w * k, h * k))
+	ele:SetWndPos(vector2():set(pos.x * k, pos.y * k))
+end
+
+local function restore_shadow(self)
+	local ico = self.ico
+	local sh  = self.shadow
+	if not (ico and sh) then return end
+
+	local w = ico:GetWidth()
+	local h = ico:GetHeight()
+	if not (w and h) or w <= 0 or h <= 0 then return end
+
+	pcall(function()
+		if ico.GetTextureName and sh.InitTexture then
+			local tex = ico:GetTextureName()
+			if tex then sh:InitTexture(tex) end
+		end
+	end)
+	pcall(function()
+		if ico.GetTextureRect and sh.SetTextureRect then
+			sh:SetTextureRect(ico:GetTextureRect())
+		end
+	end)
+
+	sh:SetStretchTexture(true)
+	sh:SetWndSize(vector2():set(w, h))
+	if sh.SetTextureColor then
+		sh:SetTextureColor(GetARGB(200, 20, 20, 20))
+	end
+	sh:Show(true)
+
+	if utils_xml and utils_xml.align_to_center then
+		utils_xml.align_to_center(sh, self.cell)
+	end
+	local pos = ico:GetWndPos()
+	local ratio = (utils_xml and utils_xml.screen_ratio and utils_xml.screen_ratio()) or 1
+	sh:SetWndPos(vector2():set(pos.x + 1 * ratio, pos.y + 1))
+end
+
+local function scale_addons(self, k)
+	if not k or k == 1 then return end
+	scale_child(self.ico_sil, k)
+	scale_child(self.shadow_sil, k)
+	scale_child(self.ico_scope, k)
+	scale_child(self.shadow_ico_scope, k)
+	scale_child(self.ico_gl, k)
+	scale_child(self.shadow_gl, k)
+	if self.layer then
+		for i = 1, #self.layer do
+			scale_child(self.layer[i], k)
+		end
+	end
+end
+
+local function after_set(self)
+	if not is_knife_cell(self) then return end
+	local sec = self.section
+	local k = get_scale_for(sec)
+	if k then
+		scale_addons(self, k)
+	end
+	restore_shadow(self)
+end
+
+local function install()
+	if not (utils_ui and utils_ui.UICellItem and utils_ui.UICellItem.Set) then return end
+	if utils_ui.UICellItem._hd_knife_hook then return end
+	utils_ui.UICellItem._hd_knife_hook = true
+
+	local prev_Set = utils_ui.UICellItem.Set
+	utils_ui.UICellItem.Set = function(self, obj, area)
+		local ok = prev_Set(self, obj, area)
+		if ok then
+			pcall(after_set, self)
+		end
+		return ok
+	end
+end
+
+function on_game_start()
+	install()
+	if RegisterScriptCallback then
+		RegisterScriptCallback("actor_on_first_update", install)
+	end
+end

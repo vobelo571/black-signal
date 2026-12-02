@@ -1,0 +1,151 @@
+-- Direct playlist buttons for the PDA radio. This extends the existing UI
+-- module and does not replace ui_pda_radio_tab.script or enumerate sound files.
+
+local patched = false
+local min_volume = 0.12
+local page_up = DIK_keys.DIK_PRIOR
+local page_down = DIK_keys.DIK_NEXT
+
+local function radio_api()
+	if not ui_pda_radio_tab
+		or not ui_pda_radio_tab.get_plyr_param
+		or not ui_pda_radio_tab.action_plyr_start
+		or not ui_pda_radio_tab.action_plyr_playlist
+		or not ui_pda_radio_tab.action_plyr_shuffle
+		or not ui_pda_radio_tab.action_plyr_v_down
+		or not ui_pda_radio_tab.action_plyr_next
+		or not ui_pda_radio_tab.action_plyr_previous
+	then
+		return nil
+	end
+
+	return ui_pda_radio_tab
+end
+
+local function apply_player_defaults(pick_random_track)
+	local api = radio_api()
+	if not api then
+		return
+	end
+
+	local info = api.get_plyr_param()
+	if not (info and info.state) then
+		return
+	end
+
+	if not info.shuffle then
+		api.action_plyr_shuffle()
+	end
+
+	for _ = 1, 8 do
+		info = api.get_plyr_param()
+		local volume = info and info.now and tonumber(info.now.volume) or nil
+		if not volume or volume <= min_volume then
+			break
+		end
+		api.action_plyr_v_down()
+	end
+
+	if pick_random_track then
+		api.action_plyr_next()
+	end
+end
+
+local function select_playlist(target)
+	local api = radio_api()
+	if not api then
+		return
+	end
+
+	local wanted = ui_options.get("sound/radio/playlist_name_" .. target)
+	local info = api.get_plyr_param()
+	if not (info and info.state) then
+		api.action_plyr_start()
+	end
+
+	-- The stock player exposes a "next playlist" action only. Cycle it until
+	-- the displayed playlist matches the selected quick button.
+	for _ = 1, 12 do
+		info = api.get_plyr_param()
+		if not (info and info.state) or info.playlist == wanted then
+			break
+		end
+		api.action_plyr_playlist()
+	end
+
+	apply_player_defaults(true)
+end
+
+local function add_buttons(tab)
+	if not tab or tab.flx_playlist_buttons then
+		return
+	end
+
+	local xml = CScriptXmlInit()
+	xml:ParseFile("flx_pda_radio_playlists.xml")
+	tab.flx_playlist_buttons = {}
+	for i = 1, 6 do
+		local target = i
+		local id = "flx_playlist_" .. i
+		tab.flx_playlist_buttons[i] = xml:Init3tButton(id, tab)
+		tab:Register(tab.flx_playlist_buttons[i], id)
+		tab:AddCallback(id, ui_events.BUTTON_CLICKED, function()
+			select_playlist(target)
+		end, tab)
+	end
+end
+
+local function install_patch()
+	if patched or not ui_pda_radio_tab or not ui_pda_radio_tab.get_ui then
+		return
+	end
+
+	local original_get_ui = ui_pda_radio_tab.get_ui
+	ui_pda_radio_tab.get_ui = function(...)
+		local tab = original_get_ui(...)
+		add_buttons(tab)
+		return tab
+	end
+
+	local original_start = ui_pda_radio_tab.action_plyr_start
+	ui_pda_radio_tab.action_plyr_start = function(...)
+		original_start(...)
+		apply_player_defaults(true)
+	end
+
+	local original_playlist = ui_pda_radio_tab.action_plyr_playlist
+	ui_pda_radio_tab.action_plyr_playlist = function(...)
+		original_playlist(...)
+		apply_player_defaults(true)
+	end
+
+	patched = true
+end
+
+local function actor_on_update()
+	install_patch()
+	apply_player_defaults(false)
+end
+
+local function on_key_release(key)
+	local api = radio_api()
+	if not api then
+		return
+	end
+
+	local info = api.get_plyr_param()
+	if not (info and info.state) then
+		return
+	end
+
+	if key == page_up then
+		api.action_plyr_next()
+	elseif key == page_down then
+		api.action_plyr_previous()
+	end
+end
+
+function on_game_start()
+	RegisterScriptCallback("actor_on_update", actor_on_update)
+	RegisterScriptCallback("on_key_release", on_key_release)
+end

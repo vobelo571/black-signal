@@ -1,0 +1,113 @@
+-- Purely visual LCD interference during the simulated fault. No input/state edits.
+function init(owner, xml)
+    owner.flx_glitch = {}
+    for _, name in ipairs({"glitch_noise", "glitch_tear_1", "glitch_tear_2"}) do
+        local widget = xml:InitStatic(name, owner)
+        widget:Enable(false)
+        widget:Show(false)
+        owner.flx_glitch[#owner.flx_glitch+1] = widget
+    end
+end
+function hide(owner)
+    for _, widget in ipairs(owner.flx_glitch or {}) do widget:Show(false) end
+    owner.flx_glitch_tick = nil
+end
+function update(owner)
+    if not owner.flx_glitch then return end
+    local event = flx_pda_os_events.get_status()
+    if event.state ~= "frozen" and event.state ~= "recovering" then hide(owner);return end
+    local now = time_global()
+    local tick = math.floor(now / 100)
+    if tick == owner.flx_glitch_tick then return end
+    owner.flx_glitch_tick = tick
+    local impact = false
+    if event.state == "recovering" then
+        local recovery = flx_pda_os_recovery.get_status()
+        local elapsed = now - (recovery.started_at or now)
+        for _, impact_at in ipairs(flx_pda_os_recovery.get_timing().impact_ms) do
+            if math.abs(elapsed-impact_at)<110 then impact=true;break end
+        end
+    end
+    local noise, first, second = unpack(owner.flx_glitch)
+    -- Hold damaged rows briefly: digital stutter, distinct from storm snow.
+    local hold = math.floor(tick / 3)
+    noise:InitTexture("ui_flx_glitch_noise_" .. (hold % 3))
+    noise:SetTextureColor(GetARGB(impact and 170 or 125, 230,235,225))
+    first:SetWndPos(vector2():set(24, 108 + (hold*37)%490))
+    second:SetWndPos(vector2():set(24, 108 + (hold*71+193)%490))
+    first:SetTextureColor(GetARGB(impact and 190 or 140, 220,230,220))
+    second:SetTextureColor(GetARGB(impact and 160 or 100, 220,230,220))
+    noise:Show(true);first:Show(true);second:Show(impact or tick%3==0)
+end
+
+-- Current storm state only: no forecast timers, damage, weather or input changes.
+local storm_view
+local ended = {}
+local storm_sections = {eptDesktop=true,eptTasks=true,eptTaskboard=true,eptRanking=true,
+    eptRelations=true,eptEncyclopedia=true,eptRadio=true,eptLogs=true}
+function storm_state()
+    local surge = surge_manager and surge_manager.SurgeManager
+    local psi = psi_storm_manager and psi_storm_manager.PsiStormManager
+    if surge and surge.started and surge.finished ~= true and not ended.emission then
+        return "emission", (surge.ui_disabled or surge.blowout_sound) and 1 or 0.72
+    end
+    if psi and psi.started and psi.finished ~= true and not ended.psi then
+        return "psi", psi.next_vortex_at and 1 or (psi.task_given and 0.85 or 0.70)
+    end
+    return nil, 0
+end
+local function hide_storm()
+    if not storm_view or not storm_view.shown then return end
+    for _,w in ipairs(storm_view.widgets) do w:Show(false) end
+    storm_view.shown=false;storm_view.tick=nil
+end
+function update_storm(menu)
+    if not db.actor or not db.actor:alive() or not menu or not menu:IsShown()
+        or not storm_sections[menu:GetActiveSection()] then hide_storm();return end
+    local kind, intensity=storm_state()
+    if not kind then hide_storm();return end
+    if not storm_view then
+        local xml=CScriptXmlInit();xml:ParseFile("flx_pda_os_storm.xml")
+        storm_view={widgets={}}
+        for _,name in ipairs({"storm_noise","storm_tear_1","storm_tear_2","storm_drop"}) do
+            local w=xml:InitStatic(name,menu);w:Enable(false);w:Show(false)
+            storm_view.widgets[#storm_view.widgets+1]=w
+        end
+    end
+    local tick=math.floor(time_global()/100)
+    if tick==storm_view.tick and kind==storm_view.kind then return end
+    storm_view.tick=tick;storm_view.kind=kind;storm_view.shown=true
+    local noise,a,b,drop=unpack(storm_view.widgets)
+    local burst=tick%19<4
+    local alpha=math.floor((burst and 245 or 180)*intensity)
+    local r,g,blue=kind=="psi" and 177 or 225,kind=="psi" and 205 or 190,kind=="psi" and 230 or 150
+    noise:InitTexture("ui_flx_storm_noise_"..tick%3)
+    noise:SetTextureColor(GetARGB(alpha,r,g,blue));noise:Show(true)
+    a:SetWndPos(vector2():set(24,75+(tick*43)%550))
+    b:SetWndPos(vector2():set(24,75+(tick*83+179)%550))
+    a:SetTextureColor(GetARGB(230,r,g,blue));b:SetTextureColor(GetARGB(200,r,g,blue))
+    a:Show(true);b:Show(true)
+    drop:SetWndPos(vector2():set(24,65+(tick*59)%550))
+    drop:SetTextureColor(GetARGB(math.floor(220*intensity),255,255,255))
+    drop:Show(burst)
+end
+
+-- Managers emit *_end before their `started` flag is cleared. Clear graphics
+-- in that callback itself, without waiting for another actor update/frame.
+-- A pause or scene transition cannot leave the previous noise on the LCD.
+function storm_visual_status()
+    return {shown=storm_view and storm_view.shown or false, kind=storm_view and storm_view.kind}
+end
+local function storm_interaction(category, object, event)
+    local kind = event=="emission_end" and "emission" or event=="psi_storm_end" and "psi"
+    if kind then
+        ended[kind]=true
+        if not storm_view or storm_view.kind==kind then hide_storm() end
+    elseif event=="emission_start" then ended.emission=nil
+    elseif event=="psi_storm_start" then ended.psi=nil end
+end
+function on_game_start()
+    RegisterScriptCallback("on_screen_resolution_changed",function() storm_view=nil end)
+    RegisterScriptCallback("actor_on_interaction",storm_interaction)
+    RegisterScriptCallback("actor_on_first_update",function() ended={};hide_storm() end)
+end

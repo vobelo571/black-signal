@@ -1,0 +1,86 @@
+-- Invictus Protect, RavenAscendant (2020-12-02).
+-- Adaptation for FLX PDA OS: shared MCM switch, reversible option filtering,
+-- read-only GAMMA status model, throttled polling. No eligibility restoration
+-- occurs here; that is a separate explicit, confirmed MCM action.
+-- CC BY-NC-SA 3.0: https://creativecommons.org/licenses/by-nc-sa/3.0/
+-- https://www.moddb.com/mods/stalker-anomaly/addons/invictus-protect-rc1819
+local removed = {}
+local next_poll, next_warning = 0, 0
+
+local function enabled()
+    return flx_pda_os_mcm.invictus_enabled()
+end
+
+function check_debug()
+    if enabled() and (DEV_DEBUG or DEV_DEBUG_DEV) then
+        abort("INVICTUS PROTECT: debug launch blocked before loading the save. Disable debug or disable the Invictus module for testing.")
+        error("INVICTUS PROTECT: debug launch rejected")
+    end
+end
+
+local function options_group()
+    if not ui_options then return end
+    if not ui_options.options or #ui_options.options == 0 then
+        if ui_options.init_opt_base then ui_options.init_opt_base() end
+    end
+    for _, group in ipairs(ui_options.options or {}) do
+        if group.id == "gameplay" then return group.gr end
+    end
+end
+
+function sync_options()
+    local group = options_group()
+    if not group then return end
+    if enabled() then
+        for index = #group, 1, -1 do
+            local entry = group[index]
+            if entry.id == "gameplay_diff" or entry.id == "economy_diff" then
+                removed[entry.id] = {entry=entry, index=index, group=group}
+                table.remove(group,index)
+            end
+        end
+    else
+        local entries = {}
+        for _, record in pairs(removed) do
+            if record.group == group then entries[#entries+1] = record end
+        end
+        table.sort(entries,function(a,b) return a.index < b.index end)
+        for _,record in ipairs(entries) do
+            local present = false
+            for _,entry in ipairs(group) do
+                if entry.id == record.entry.id then present=true;break end
+            end
+            if not present then table.insert(group,math.min(record.index,#group+1),record.entry) end
+        end
+        removed = {}
+    end
+end
+
+function update()
+    if not enabled() then next_poll=0;next_warning=0;return end
+    local now = time_global()
+    if now < next_poll and next_poll-now <= 1000 then return end
+    next_poll = now + 1000
+    local state = flx_pda_os_invictus.snapshot()
+    if state.status ~= "failed" and state.status ~= "not_eligible" then
+        next_warning=0;return
+    end
+    if now < next_warning and next_warning-now <= 60000 then return end
+    next_warning = now + 60000
+    actor_menu.set_fade_msg(game.translate_string("st_flx_invictus_protect_warning"),
+        15,{R=255,G=90,B=70},"device\\pda\\pda_alarm")
+end
+
+local function options_changed()
+    flx_pda_os_mcm.reload()
+    sync_options()
+end
+
+function on_game_start()
+    flx_pda_os_mcm.reload()
+    check_debug()
+    sync_options()
+    RegisterScriptCallback("on_option_change",options_changed)
+    RegisterScriptCallback("actor_on_update",update)
+    RegisterScriptCallback("on_game_load",function() next_poll=0;next_warning=0;sync_options() end)
+end

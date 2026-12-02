@@ -1,0 +1,154 @@
+-- Live desktop cards. Map textures come from the same level.ltx section as
+-- native UIMap.cpp; no simulated marker, connection count or invented telemetry.
+local function tr(id) return game.translate_string(id) end
+
+local function texture_exists(fs, name)
+    if type(name) ~= "string" or name == "" then return nil end
+    name = name:gsub("%.dds$", "")
+    return fs:exist("$game_textures$", name .. ".dds") and name or nil
+end
+
+function map_texture(level_name)
+    local fs = getFS()
+    -- GAMMA's shipped level maps use this native filename convention. Prefer
+    -- it to reading level.ltx when the conventional texture is available.
+    local standard = texture_exists(fs, "map\\map_" .. level_name)
+    if standard then return standard end
+    local config_path = level_name .. "\\level.ltx"
+    if fs:exist("$game_levels$", config_path) then
+        -- The fifth constructor argument is an explicit path, bypassing the
+        -- default $game_config$ prefix (script_ini_file.cpp).
+        -- ReadOnly/LoadAtStart/SaveAtEnd are C++ BOOL (integers), NOT bool.
+        -- Lua booleans fail overload matching and can crash release luabind;
+        -- pcall cannot catch that native access violation.
+        local ok, ini = pcall(ini_file, "", 1, 1, 0, fs:update_path("$game_levels$", config_path))
+        if ok and ini and ini:section_exist("level_map") and ini:line_exist("level_map", "texture") then
+            local texture = texture_exists(fs, ini:r_string("level_map", "texture"))
+            if texture then return texture end
+        end
+    end
+    return texture_exists(fs, "ui\\ui_global_map")
+end
+
+local function fit_map(owner)
+    local preview, bounds = owner.map_preview, owner.dashboard_map_bounds
+    local rect = preview:GetTextureRect()
+    local width, height = rect.x2 - rect.x1, rect.y2 - rect.y1
+    if width <= 0 or height <= 0 then preview:Show(false); return false end
+    local scale = math.min(bounds.width / width, bounds.height / height)
+    width, height = width * scale, height * scale
+    preview:SetStretchTexture(true)
+    preview:SetWndSize(vector2():set(width, height))
+    preview:SetWndPos(vector2():set(bounds.x + (bounds.width - width) / 2,
+        bounds.y + (bounds.height - height) / 2))
+    preview:Show(true)
+    return true
+end
+
+function music_text()
+    local radio = ui_pda_radio_tab
+    if not radio or type(radio.get_plyr_param) ~= "function" then return tr("st_flx_dash_music_unavailable") end
+    local ok, info = pcall(radio.get_plyr_param)
+    if not ok or type(info) ~= "table" then return tr("st_flx_dash_music_unavailable") end
+    if not info.state then return tr("st_flx_dash_music_off") end
+    -- This is the player's selected track, not a claim of uninterrupted audio.
+    if type(info.display) == "string" and info.display ~= "" then
+        return tr("st_flx_dash_music_track") .. info.display
+    end
+    return tr("st_flx_dash_music_no_track")
+end
+
+local function reason_text(reason)
+    local id = "st_flx_dash_recovery_" .. tostring(reason or "unavailable")
+    local translated = tr(id)
+    if translated == id then return tr("st_flx_dash_recovery_cancelled") end
+    return translated
+end
+
+function init(owner, xml)
+    owner.dashboard_frame = xml:InitFrame("dashboard_frame", owner)
+    owner.dashboard_frame:Enable(false)
+    owner.map_preview = xml:InitStatic("map_preview", owner)
+    owner.map_preview:Enable(false)
+    local pos = owner.map_preview:GetWndPos()
+    owner.dashboard_map_bounds = {x=pos.x, y=pos.y,
+        width=owner.map_preview:GetWidth(), height=owner.map_preview:GetHeight()}
+    owner.location = xml:InitTextWnd("location", owner)
+    owner.event_status = xml:InitTextWnd("event_status", owner)
+    owner.forecast_surge = xml:InitTextWnd("forecast_surge", owner)
+    owner.forecast_psi = xml:InitTextWnd("forecast_psi", owner)
+    owner.btn_restock = xml:Init3tButton("btn_restock", owner)
+    owner.btn_restock:Show(false)
+    owner:Register(owner.btn_restock, "btn_restock")
+    owner:AddCallback("btn_restock", ui_events.BUTTON_CLICKED, function()
+        if flx_pda_os_events and flx_pda_os_events.is_active() then return end
+        zzz_flx_pda_trader_restock.open(owner)
+    end, owner)
+    if flx_pda_os_invictus_ui then flx_pda_os_invictus_ui.init(owner) end
+    owner.event_status:SetText("")
+    owner.dashboard_events_available = not not getFS():exist("$game_scripts$", "flx_pda_os_events.script")
+end
+
+function refresh(owner)
+    if not db.actor then return end
+    local name = level.name()
+    owner.location:SetText(tr(name))
+    if owner.dashboard_level ~= name then
+        local texture = map_texture(name)
+        if texture then
+            owner.dashboard_map_missing = false
+            owner.map_preview:InitTexture(texture)
+            owner.map_preview:SetStretchTexture(true)
+            owner.map_preview:Show(true)
+            -- Direct-file textures acquire their actual rect on first Render,
+            -- not InitTexture. The next frame can safely read those dimensions.
+            owner.dashboard_fit_after = time_global() + 1
+        else
+            owner.dashboard_map_missing = true
+            owner.map_preview:Show(false)
+            if not owner.dashboard_showing_event then owner.event_status:SetText(tr("st_flx_dash_map_unavailable")) end
+            owner.dashboard_fit_after = nil
+        end
+        owner.dashboard_level = name
+    end
+    owner.btn_restock:Show(zzz_flx_pda_trader_restock.available())
+    owner.forecast_surge:SetText(flx_pda_os_forecast.text("surge"))
+    owner.forecast_psi:SetText(flx_pda_os_forecast.text("psi"))
+    if flx_pda_os_invictus_ui then flx_pda_os_invictus_ui.update(owner) end
+end
+
+function update(owner)
+    -- Native tab control now contains the persistent left-edge Home strip.
+    if not db.actor then return end
+    local menu = ActorMenu.get_pda_menu()
+    if menu:GetActiveSection() == "eptDesktop" then
+        menu:GetTabControl():Show(true)
+        -- Poll actual automatic-event state every frame, so the 600ms freeze
+        -- cue appears immediately rather than waiting for the 1s card refresh.
+        if owner.dashboard_events_available then
+            local events = flx_pda_os_events
+            if events and type(events.get_status) == "function" then
+                local status = events.get_status()
+                local key = tostring(status.state) .. ":" .. tostring(status.reason)
+                if key ~= owner.dashboard_event_key then
+                    if status.state == "idle" then
+                        if owner.dashboard_showing_event then
+                            owner.event_status:SetText(owner.dashboard_map_missing and tr("st_flx_dash_map_unavailable") or "")
+                        end
+                        owner.dashboard_showing_event = false
+                    else
+                        local reason = (status.state == "frozen" or status.state == "recovering") and status.state or status.reason
+                        owner.event_status:SetText(reason_text(reason))
+                        owner.dashboard_showing_event = true
+                    end
+                    owner.dashboard_event_key = key
+                end
+            end
+        end
+        if owner.dashboard_fit_after and time_global() >= owner.dashboard_fit_after then
+            fit_map(owner)
+            owner.dashboard_fit_after = nil
+        end
+        if flx_pda_os_invictus_ui then flx_pda_os_invictus_ui.update(owner) end
+    end
+end

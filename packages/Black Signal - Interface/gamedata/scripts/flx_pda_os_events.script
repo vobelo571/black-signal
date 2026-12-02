@@ -1,0 +1,158 @@
+-- Rare simulated software freeze, never an exception handler or real Lua error.
+-- No global controls are disabled. Desktop launchers may consult is_active().
+local GRACE_MS, COOLDOWN_MS, CUE_MS = 60000, 3600000, 1800
+local DANGER_MS, OPEN_SETTLE_MS = 30000, 700
+local session_start, last_event, last_hit, last_shot
+local was_home = false
+local pending_open
+local event = {state = "idle", reason = "ready"}
+
+function status() return event.state end
+function is_active() return event.state == "frozen" or event.state == "recovering" end
+function get_status()
+    local result = {}
+    for key, value in pairs(event) do result[key] = value end
+    return result
+end
+
+local function recently(timestamp, now, interval)
+    return timestamp and (now - timestamp) % 4294967296 < interval
+end
+
+local function home_shown()
+    if not db.actor or not db.actor:alive() then return false end
+    local menu = ActorMenu.get_pda_menu()
+    return menu:IsShown() and menu:GetActiveSection() == "eptDesktop"
+end
+
+local function danger_reason(now)
+    if recently(last_hit, now, DANGER_MS) then return "recent_hit" end
+    if recently(last_shot, now, DANGER_MS) then return "recent_shot" end
+    -- This registry is maintained by the existing xr_combat_ignore scheme and
+    -- includes stalkers and mutants actively fighting the actor.
+    local fighting = xr_combat_ignore and xr_combat_ignore.fighting_with_actor_npcs
+    if type(fighting) ~= "table" then return "combat_state_unavailable" end
+    for id in pairs(fighting) do
+        local entry = db.storage and db.storage[id]
+        local npc = entry and entry.object
+        if npc and npc:alive() then return "combat" end
+    end
+end
+
+local function finish(state, reason)
+    event.state, event.reason, event.finished_at = state, reason, time_global()
+end
+
+local function safe_start()
+    if flx_pda_os_boot and flx_pda_os_boot.is_active() then return false, "booting" end
+    if not home_shown() then return false, "home_required" end
+    local reason = danger_reason(time_global())
+    if reason then return false, reason end
+    return flx_pda_os_recovery.can_request()
+end
+
+local function start_freeze(test_only)
+    if is_active() then return false, "event_active" end
+    local ok, reason = safe_start()
+    if not ok then return false, reason end
+    local now = time_global()
+    event = {state = "frozen", reason = "software_freeze", started_at = now,
+        recover_at = now + CUE_MS, item_id = db.actor:active_item():id(),
+        deadline = now + CUE_MS + flx_pda_os_recovery.get_timing().timeout_ms + 1000,
+        test_only = test_only or false}
+    last_event = now
+    pending_open = nil
+    return true, "frozen"
+end
+
+-- Developer QA only: no button, hotkey, MCM option or player-facing command.
+-- Bypasses chance, initial grace and hourly cooldown; retains all safety guards.
+function trigger_freeze_for_test()
+    return start_freeze(true)
+end
+
+local function cancel(reason)
+    flx_pda_os_recovery.cancel(reason)
+    finish("cancelled", reason)
+end
+
+local function update_active(now)
+    if not home_shown() then cancel("home_closed"); return end
+    local actor = db.actor
+    local item = actor:active_item()
+    local equipped = actor:item_in_slot(8)
+    if not item or not equipped or item:id() ~= event.item_id or item:id() ~= equipped:id() then
+        cancel("item_changed"); return
+    end
+    if not item_device.is_device_charged(item) then cancel("battery_empty"); return end
+    local danger = danger_reason(now)
+    if danger then cancel(danger); return end
+    if event.state == "frozen" then
+        if now < event.started_at or now - event.started_at > 5000 then cancel("clock_changed"); return end
+        if now >= event.recover_at then
+            local ok, reason = flx_pda_os_recovery.request("software_freeze")
+            if ok then event.state = "recovering"
+            else finish("cancelled", reason) end
+        end
+    else
+        local recovery = flx_pda_os_recovery.get_status()
+        if recovery.state == "complete" then finish("complete", "recovered")
+        elseif recovery.state == "cancelled" or recovery.state == "failed" or recovery.state == "idle" then
+            finish("cancelled", recovery.reason or "recovery_interrupted")
+        elseif now >= event.deadline or now < event.started_at then
+            cancel("event_timeout")
+        end
+    end
+end
+
+local function update()
+    local now = time_global()
+    local home = home_shown()
+    if is_active() then
+        update_active(now)
+        was_home = home
+        return
+    end
+    if event.finished_at and now - event.finished_at >= 1800 then
+        event = {state = "idle", reason = "ready"}
+    end
+    if home and not was_home then
+        -- A single candidate per home visit. Let the native drawing animation
+        -- settle, instead of retrying a random roll on every frame.
+        if session_start and not recently(session_start, now, GRACE_MS)
+            and not recently(last_event, now, COOLDOWN_MS) then
+            pending_open = {at = now, expires = now + 3500}
+        end
+    end
+    was_home = home
+    if not home then pending_open = nil; return end
+    if not pending_open then return end
+    if now > pending_open.expires then pending_open = nil; return end
+    if now - pending_open.at < OPEN_SETTLE_MS then return end
+    local safe = safe_start()
+    if not safe then return end
+    pending_open = nil
+    -- Exactly 50 / 10000 = 0.5% for this safe opening.
+    if math.random(1, 10000) <= 50 then start_freeze(false) end
+end
+
+local function hit(_, amount)
+    if amount and amount > 0 then last_hit = time_global() end
+end
+local function shot() last_shot = time_global() end
+local function first_update()
+    if not session_start then session_start = time_global() end
+end
+local function reset()
+    -- Keep the hourly/session clocks across save reloads. No save data changes.
+    pending_open, was_home = nil, false
+    event = {state = "idle", reason = "ready"}
+end
+
+function on_game_start()
+    RegisterScriptCallback("actor_on_first_update", first_update)
+    RegisterScriptCallback("actor_on_update", update)
+    RegisterScriptCallback("actor_on_hit_callback", hit)
+    RegisterScriptCallback("actor_on_weapon_fired", shot)
+    RegisterScriptCallback("on_game_load", reset)
+end

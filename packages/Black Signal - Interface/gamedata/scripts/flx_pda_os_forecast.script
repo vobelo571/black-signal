@@ -1,0 +1,205 @@
+-- Forecasts learned only from successfully delivered dynamic-news warnings.
+-- No access to surge/psi managers, _delta, last-event timers or future weather.
+local PREFIX = "flx_os_forecast_v1_"
+local known, pending, delayed = {}, {}, {}
+local loaded_actor_id
+local context
+local installed = false
+local fallbacks = {
+    st_flx_forecast_surge="Next emission", st_flx_forecast_psi="Next psi-storm",
+    st_flx_forecast_unknown="%s: ? (Unknown)", st_flx_forecast_eta="%s: ~%s",
+    st_flx_forecast_range="%s: ~%s - %s", st_flx_forecast_duration="%02dh %02dm"
+}
+local function tr(id)
+    local value = game.translate_string(id)
+    return value ~= id and value or fallbacks[id] or id
+end
+local function valid(kind) return kind == "surge" or kind == "psi" end
+local function persist(kind, record)
+    if not db.actor then return end
+    save_ctime(db.actor, PREFIX .. kind .. "_lo", record and record.lo)
+    save_ctime(db.actor, PREFIX .. kind .. "_hi", record and record.hi)
+end
+local function load_known()
+    if not db.actor then return end
+    local id = db.actor:id()
+    if loaded_actor_id == id then return end
+    known = {}
+    for _, kind in ipairs({"surge", "psi"}) do
+        local lo = load_ctime(db.actor, PREFIX .. kind .. "_lo")
+        local hi = load_ctime(db.actor, PREFIX .. kind .. "_hi")
+        if lo and hi then known[kind] = {lo=lo, hi=hi} end
+    end
+    loaded_actor_id = id
+end
+local function read(kind)
+    if not valid(kind) or not db.actor then return nil end
+    load_known()
+    local record = known[kind]
+    if not record then return nil end
+    local now = game.get_game_time()
+    local latest = record.hi:diffSec(now)
+    if latest <= 0 then
+        known[kind] = nil
+        persist(kind, nil)
+        return nil
+    end
+    return {minimum_seconds=math.max(0, record.lo:diffSec(now)), maximum_seconds=latest}
+end
+function get(kind) return read(kind) end
+local function duration(seconds)
+    local minutes = math.max(0, math.ceil(seconds / 60))
+    return string.format(tr("st_flx_forecast_duration"), math.floor(minutes / 60), minutes % 60)
+end
+function text(kind)
+    if not valid(kind) then return nil end
+    local label = tr("st_flx_forecast_" .. kind)
+    local report = read(kind)
+    if not report then return string.format(tr("st_flx_forecast_unknown"), label) end
+    if report.maximum_seconds - report.minimum_seconds > 60 then
+        return string.format(tr("st_flx_forecast_range"), label,
+            duration(report.minimum_seconds), duration(report.maximum_seconds))
+    end
+    return string.format(tr("st_flx_forecast_eta"), label, duration(report.maximum_seconds))
+end
+
+local function future_hours(hours)
+    local date = game.get_game_time()
+    local y, mo, d, h, mi, s, ms = date:get()
+    date:set(y, mo, d, h + hours, mi, s, ms)
+    return date
+end
+local function today_at(hour)
+    local date = game.get_game_time()
+    local y, mo, d = date:get()
+    date:set(y, mo, d, hour, 0, 0, 0)
+    return date
+end
+local function has(value, part)
+    return type(part) == "string" and part ~= "" and value:find(part, 1, true) ~= nil
+end
+
+-- Input is the formatter's PUBLIC rendered phrase. Its numeric argument may
+-- only be used if that same quantity is explicitly present in the phrase.
+local function capture_phrase(phrase, hours)
+    if type(phrase) ~= "string" or type(hours) ~= "number" then return nil end
+    local left, right = phrase:match("(%d+):00.-(%d+):00")
+    local between = game.translate_string("st_dyn_news_between")
+    if left and right and has(phrase, between) then
+        left, right = tonumber(left), tonumber(right)
+        if left >= 0 and right < 24 and left < right then
+            local lo, hi = today_at(left), today_at(right)
+            if lo:diffSec(game.get_game_time()) > 0 then return {phrase=phrase, lo=lo, hi=hi} end
+        end
+    end
+    if hours ~= math.floor(hours) or hours < 2 then return nil end
+    local quantity, unit, visible_hours
+    if hours < 24 then
+        quantity, unit, visible_hours = hours, "hour", hours
+    elseif hours < 24*31 then
+        quantity, unit = math.floor(hours/24), "day"
+        visible_hours = quantity * 24
+    else
+        return nil -- No exact countdown is inferred from vague/monthly gossip.
+    end
+    local number_id = "st_dyn_news_number_" .. quantity
+    local number = game.translate_string(number_id)
+    local unit_id = "st_dyn_news_" .. unit
+    local unit_text = game.translate_string(unit_id)
+    if number == number_id or unit_text == unit_id then return nil end
+    if has(phrase, number) and has(phrase, unit_text) then
+        local due = future_hours(visible_hours)
+        return {phrase=phrase, lo=due, hi=due}
+    end
+end
+local function message_kind(message)
+    local psi_id, surge_id = "st_dyn_news_surge_type_psi", "st_dyn_news_surge_type_emission"
+    local psi, surge = game.translate_string(psi_id), game.translate_string(surge_id)
+    if psi ~= psi_id and has(message, psi) then return "psi" end
+    if surge ~= surge_id and has(message, surge) then return "surge" end
+end
+local function accept(record)
+    if not db.actor or record.hi:diffSec(game.get_game_time()) <= 0 then return end
+    load_known()
+    known[record.kind] = {lo=record.lo, hi=record.hi}
+    persist(record.kind, known[record.kind])
+end
+local function reset()
+    loaded_actor_id = nil
+    known, pending, delayed, context = {}, {}, {}, nil
+end
+local function update()
+    local now = time_global()
+    for index = #delayed, 1, -1 do
+        if now >= delayed[index].at then
+            accept(delayed[index].record)
+            table.remove(delayed, index)
+        end
+    end
+end
+local function install()
+    if installed then return end
+    local manager = dynamic_news_manager and dynamic_news_manager.DynamicNewsManager
+    local helper = dynamic_news_helper
+    if not manager or not helper or type(manager.ReportNextEmission) ~= "function"
+        or type(manager.PushToChannel) ~= "function" or type(helper.GetTimeString) ~= "function"
+        or type(helper.send_tip) ~= "function" then return end
+    local original_time, original_report = helper.GetTimeString, manager.ReportNextEmission
+    local original_push, original_send = manager.PushToChannel, helper.send_tip
+    helper.GetTimeString = function(hours, accuracy)
+        local phrase = original_time(hours, accuracy)
+        if context then
+            local record = capture_phrase(phrase, hours)
+            if record then context[#context + 1] = record end
+        end
+        return phrase
+    end
+    manager.ReportNextEmission = function(self, ...)
+        local previous = context
+        context = {}
+        local ok, result = pcall(original_report, self, ...)
+        context = previous
+        if not ok then error(result, 0) end
+        return result
+    end
+    manager.PushToChannel = function(self, channel, message, ...)
+        local result = original_push(self, channel, message, ...)
+        -- Queueing is not learning. Remember only source-authenticated candidates
+        -- that the original method actually accepted into its normal queue.
+        if context and type(message) == "table" and type(message.Mg) == "string" then
+            local accepted = false
+            for _, queued in ipairs(self.queue and self.queue[channel] or {}) do
+                if queued == message then accepted = true; break end
+            end
+            local kind = accepted and message_kind(message.Mg)
+            if kind then
+                for _, candidate in ipairs(context) do
+                    if has(message.Mg, candidate.phrase) then
+                        candidate.kind = kind
+                        pending[message.Mg] = candidate
+                    end
+                end
+            end
+        end
+        return result
+    end
+    helper.send_tip = function(message, header, timeout, ...)
+        local result = original_send(message, header, timeout, ...)
+        local record = type(message) == "string" and pending[message]
+        if result == true and record then
+            pending[message] = nil
+            if type(timeout) == "number" and timeout > 0 then
+                delayed[#delayed + 1] = {at=time_global() + timeout*1000, record=record}
+            else
+                accept(record)
+            end
+        end
+        return result
+    end
+    installed = true
+end
+function on_game_start()
+    RegisterScriptCallback("actor_on_first_update", install)
+    RegisterScriptCallback("actor_on_update", update)
+    RegisterScriptCallback("on_game_load", reset)
+end

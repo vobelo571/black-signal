@@ -1,0 +1,160 @@
+-- Optional FLX PDA OS module; dashboard confirmation only, no Contacts injection.
+-- Uses the game's trade profiles, supply conditions and trader autoinjectors.
+local PRICE = 25000
+local last_owner
+local config_cache = {}
+local last_purchase = -math.huge
+
+local function text(id)
+    return game.translate_string("st_flx_restock_" .. id)
+end
+
+local function log_error(err)
+    printf("[FLX Trader Restock] %s", tostring(err))
+end
+
+local function collect_traders()
+    local snapshot = {}
+    -- Public save API exposes the same profiles returned by get_trade_profile.
+    trade_manager.trade_save(snapshot)
+    local traders = {}
+    for id, profile in pairs(snapshot.trade_manager or {}) do
+        local path = profile.cfg_ltx
+        if path then
+            local config = trade_manager.get_trade_cfg(path) or config_cache[path]
+            if not config then
+                config = ini_file(path)
+                config_cache[path] = config
+            end
+            local supplies = config and config:r_string_ex("trader", "buy_supplies")
+            -- Ordinary stalkers and companions have no supply assortment.
+            if supplies and supplies:find("%S") then
+                traders[#traders + 1] = {id = id, profile = profile}
+            end
+        end
+    end
+    return traders
+end
+
+function available()
+    return flx_pda_os_mcm and flx_pda_os_mcm.restock_enabled() == true
+end
+
+function purchase()
+    if not available() then return false, text("disabled") end
+    local actor = db.actor
+    if not actor or not actor:alive() then return false, text("unavailable") end
+    local now = time_global()
+    if now >= last_purchase and now - last_purchase < 3000 then
+        return false, text("cooldown")
+    end
+    if actor:money() < PRICE then return false, text("no_money") end
+
+    local ok, traders = pcall(collect_traders)
+    if not ok then
+        log_error(traders)
+        return false, text("unavailable")
+    end
+    if #traders == 0 then return false, text("no_traders") end
+
+    actor:give_money(-PRICE)
+    last_purchase = now
+    for _, entry in ipairs(traders) do
+        -- Removing the timer persists through the game's normal trade_save.
+        -- Offline/distant traders resupply on their next normal update.
+        entry.profile.resupply_time = nil
+    end
+    for _, entry in ipairs(traders) do
+        local npc = level.object_by_id(entry.id)
+        if npc and npc:alive() then
+            local updated, err = pcall(trade_manager.update, npc, true)
+            if not updated then
+                -- Keep the paid resupply pending if an addon rejected this update.
+                entry.profile.resupply_time = nil
+                log_error(err)
+            end
+        end
+    end
+    return true, text("success")
+end
+
+local function show_dialog(owner, visible, result)
+    owner.flx_restock_dialog_visible = visible
+    owner.flx_restock_result = visible and result
+    owner.flx_restock_blocker:Show(visible)
+    owner.flx_restock_dialog_bg:Show(visible)
+    owner.flx_restock_dialog_text:Show(visible)
+    owner.flx_restock_yes:Show(visible and not result)
+    owner.flx_restock_no:Show(visible and not result)
+    owner.flx_restock_close:Show(visible and result)
+end
+
+function close(owner)
+    owner = owner or last_owner
+    if owner and owner.flx_restock_dialog_bg then show_dialog(owner, false, false) end
+    last_owner = nil
+end
+
+local function on_confirm(owner)
+    if not available() then close(owner); return end
+    if not owner.flx_restock_dialog_visible or owner.flx_restock_result then return end
+    -- Invalidate confirmation before doing any work, including nested callbacks.
+    owner.flx_restock_result = true
+    owner.flx_restock_yes:Show(false)
+    local _, message = purchase()
+    owner.flx_restock_dialog_text:SetText(message)
+    show_dialog(owner, true, true)
+end
+
+local function on_close(owner) close(owner) end
+
+local function attach(owner)
+    if owner.flx_restock_dialog_bg then return end
+    local xml = CScriptXmlInit()
+    xml:ParseFile("flx_pda_trader_restock.xml")
+    -- A full-area button behind the dialog consumes clicks aimed at apps.
+    -- The native Home strip remains usable outside this content window.
+    owner.flx_restock_blocker = xml:Init3tButton("restock_blocker", owner)
+    owner.flx_restock_blocker:TextControl():SetText("")
+    owner:Register(owner.flx_restock_blocker, "flx_restock_blocker")
+    owner:AddCallback("flx_restock_blocker", ui_events.BUTTON_CLICKED, function() end, owner)
+    owner.flx_restock_dialog_bg = xml:InitFrame("restock_dialog_bg", owner)
+    owner.flx_restock_dialog_bg:Enable(false)
+    owner.flx_restock_dialog_text = xml:InitTextWnd("restock_dialog_text", owner)
+    owner.flx_restock_dialog_text:Enable(false)
+    owner.flx_restock_yes = xml:Init3tButton("restock_yes", owner)
+    owner.flx_restock_no = xml:Init3tButton("restock_no", owner)
+    owner.flx_restock_close = xml:Init3tButton("restock_close", owner)
+    for _, suffix in ipairs({"yes", "no", "close"}) do
+        owner:Register(owner["flx_restock_" .. suffix], "flx_restock_" .. suffix)
+    end
+    owner:AddCallback("flx_restock_yes", ui_events.BUTTON_CLICKED, on_confirm, owner)
+    owner:AddCallback("flx_restock_no", ui_events.BUTTON_CLICKED, on_close, owner)
+    owner:AddCallback("flx_restock_close", ui_events.BUTTON_CLICKED, on_close, owner)
+    show_dialog(owner, false, false)
+end
+
+-- Only opens the existing 25,000 RU review. No trade scan or charge occurs here.
+function open(owner)
+    if not available() then return false, "disabled" end
+    if not owner or not db.actor or not db.actor:alive() then return false, "unavailable" end
+    local menu = ActorMenu.get_pda_menu()
+    if not menu:IsShown() or menu:GetActiveSection() ~= "eptDesktop" then return false, "home_required" end
+    if owner.flx_restock_dialog_visible then return true, "already_open" end
+    if last_owner then close() end
+    attach(owner)
+    owner.flx_restock_dialog_text:SetText(text("confirm"))
+    show_dialog(owner, true, false)
+    last_owner = owner
+    return true, "confirmation"
+end
+
+local function on_load()
+    close()
+    last_purchase = -math.huge
+    config_cache = {}
+end
+
+function on_game_start()
+    RegisterScriptCallback("on_game_load", on_load)
+end

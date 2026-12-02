@@ -1,0 +1,702 @@
+{
+  "version": "0.2.0",
+  "files": {
+    "catalog/catalog-checks.json": {
+      "bytes": 1764,
+      "sha256": "697ea2b7b662000b984fa2a4f6e5b69afc67af4b9b4729a5566e56a1e2821bee"
+    },
+    "catalog/data.json": {
+      "bytes": 151548,
+      "sha256": "7d511d38bf7d59381f18e7b9bf053d04d948d441bf2a17ef1d978afeb04dd18d"
+    },
+    "catalog/icons/flx_hx_altyn.png": {
+      "bytes": 7102,
+      "sha256": "f4f6df26c77e2d3be1430bbe445c904d618c66e4c85849b945ace2a5519b5fa6"
+    },
+    "catalog/icons/flx_hx_gorn.png": {
+      "bytes": 7808,
+      "sha256": "130ef23f66f56bdb9f730fedfc4dbacaf6d61b1698fbca49cfcdaed6be974043"
+    },
+    "catalog/icons/flx_hx_pasgt.png": {
+      "bytes": 8380,
+      "sha256": "5e03abff1443196ba05fbcc04851641e78eadfc6ce3ea57c180839c13561aed7"
+    },
+    "catalog/icons/flx_hx_peleng.png": {
+      "bytes": 8544,
+      "sha256": "2b2917f1c4eed3caf425b80be5b3e744a646b3a8f02edeb90c27b407601719b6"
+    },
+    "catalog/icons/flx_hx_sledopyt.png": {
+      "bytes": 9405,
+      "sha256": "50d989ca06547d5cef3a6f964ebfacf34214adf5e641da41d9761b157bb0132e"
+    },
+    "catalog/icons/flx_hx_ssh68.png": {
+      "bytes": 8988,
+      "sha256": "b19c0dcd75c8eef1b9a72f9e73f13d6d8c01f9fe1db3cb01a0d144c6f14de6d2"
+    },
+    "catalog/icons/flx_hx_zsh12m.png": {
+      "bytes": 10378,
+      "sha256": "89d89bbc5d6140b32071304fc8152a222766719d61c64148990492635c9e4835"
+    },
+    "catalog/icons/helm_ach7.png": {
+      "bytes": 7267,
+      "sha256": "e24d7fd0d0bb5c452d0003e1af4be93aa6a195d094c5ec3dd0182c98d95e3fd1"
+    },
+    "catalog/icons/helm_ach7ex.png": {
+      "bytes": 8388,
+      "sha256": "1281ab25953860cc2b86baba14d28d6b149a758aa003e921e07ce3bb38e59283"
+    },
+    "catalog/icons/helm_bandana.png": {
+      "bytes": 7518,
+      "sha256": "dcc093e24e9829e50c2b07b08f343949509732bb34e7e4d88daf29ef0c8268d9"
+    },
+    "catalog/icons/helm_battle.png": {
+      "bytes": 8272,
+      "sha256": "0e58750a5f60b50afe96af41fab477ea1f988e48757a547a73cf31835022a403"
+    },
+    "catalog/icons/helm_cloth_mask.png": {
+      "bytes": 6078,
+      "sha256": "e40db4e5c0ed1465c06b745c7cc225913f1d49f202d848e6f33fca937bbe24ce"
+    },
+    "catalog/icons/helm_exo.png": {
+      "bytes": 8244,
+      "sha256": "7cc258143f0efea86eba4512277c0d06c9097c5b80292f9b10a2f3002622b49d"
+    },
+    "catalog/icons/helm_hardhat.png": {
+      "bytes": 4426,
+      "sha256": "1baf7450d77fec5865c42cb809cbedf6f9b02b9e15c800440388775d3fdb1891"
+    },
+    "catalog/icons/helm_hardhat_snag.png": {
+      "bytes": 4426,
+      "sha256": "1baf7450d77fec5865c42cb809cbedf6f9b02b9e15c800440388775d3fdb1891"
+    },
+    "catalog/icons/helm_m40.png": {
+      "bytes": 6742,
+      "sha256": "0df26b43c27f0326242791c30f98a013235fab59926eb95218e2faa895f89c2d"
+    },
+    "catalog/icons/helm_m50.png": {
+      "bytes": 7145,
+      "sha256": "2c3eb32f6b558211da37d7f2cf6f2d27483033ba22d737e4f56472166b3e63b5"
+    },
+    "catalog/icons/helm_metro.png": {
+      "bytes": 6818,
+      "sha256": "a6f5ec606686179a53f04f1a8a6cac85148673e6893e34a8bbb51b9c2166ba13"
+    },
+    "catalog/icons/helm_ppm88.png": {
+      "bytes": 6905,
+      "sha256": "98f822b997dd290b7e299a7cc14b362a74e15032e9a39aa9a35253bba2fcf726"
+    },
+    "catalog/icons/helm_protective.png": {
+      "bytes": 6702,
+      "sha256": "8f3fd8eb1540b27a944be62cbdb8ca80014b2884c89d596091ae56c9d33d3e36"
+    },
+    "catalog/icons/helm_ranger.png": {
+      "bytes": 8081,
+      "sha256": "805b5eed8c51205aae52a267273c2fd6e2d9a2d5edd97c97b937a0c2b899c95f"
+    },
+    "catalog/icons/helm_resp.png": {
+      "bytes": 5272,
+      "sha256": "2c4c367da144c3a519292b94d0f1514a7606737908ba954d964a043f871eb35e"
+    },
+    "catalog/icons/helm_respirator.png": {
+      "bytes": 6637,
+      "sha256": "9dbc9af6203e8e3e3cdf1c1c289b665d940fde33c62b3d1f863f7f02d766d5b5"
+    },
+    "catalog/icons/helm_respirator_gp5.png": {
+      "bytes": 8500,
+      "sha256": "92341cd44a767989e3070329ad676d3124ca809497923f1a94f77de07f3478c7"
+    },
+    "catalog/icons/helm_respirator_old.png": {
+      "bytes": 6935,
+      "sha256": "50eff808d116b6367bd8f5c77e7343315bd7ab76f465f565203111ba85cd0b57"
+    },
+    "catalog/icons/helm_rp_bala.png": {
+      "bytes": 6984,
+      "sha256": "ce483d5f4c073352c1555323faf0f94fb2a77136f833d114f6adfddd7f8c57a0"
+    },
+    "catalog/icons/helm_spartan.png": {
+      "bytes": 8208,
+      "sha256": "eca25c62fcefc7f154d455c3fa1130bb90eb4c00958cf69bb2d0fd2a5e2df97f"
+    },
+    "catalog/icons/helm_tactic.png": {
+      "bytes": 7475,
+      "sha256": "0c76b73261de06a12dde02c48f339bc6d387c0d27d3b6ce98826185bebf2495e"
+    },
+    "catalog/index.html": {
+      "bytes": 134593,
+      "sha256": "ebf3134581c2458c4aea1291cdfaa1f0a89905c5b0faeb65ab8582855a4ae0c0"
+    },
+    "catalog/interaction-checks.json": {
+      "bytes": 460,
+      "sha256": "7af7bbcbef2049b1e2070a5bc45e7f4ac2424eeba9aeb58c5a165e861aeb275e"
+    },
+    "gamedata/configs/items/outfits/upgrades/up_flx_hx.ltx": {
+      "bytes": 18930,
+      "sha256": "584f758a1785bf97bfbcc92aa1767c4516553195071fdfee2091541b0bc0cf0f"
+    },
+    "gamedata/configs/items/settings/mod_parts_flx_hx.ltx": {
+      "bytes": 717,
+      "sha256": "eda76c8ba7a93a1b49691adf662b921f2af6f85790e8acb077c8565e5fad39ce"
+    },
+    "gamedata/configs/mod_system_zzzz_flx_hx.ltx": {
+      "bytes": 10196,
+      "sha256": "ad17173691fd6fedcfefb3d26f241da0827de5d68ced09d12e813873d515dcbe"
+    },
+    "gamedata/configs/plugins/flx_hx.ltx": {
+      "bytes": 250,
+      "sha256": "b2974d268b8e5bea7a708275d56af32190baca000993e38bdc01000ea25a0962"
+    },
+    "gamedata/configs/plugins/mod_actor_effects_flx_hx.ltx": {
+      "bytes": 312,
+      "sha256": "79b7169467716c9e37f9e929c3662a35cf5070927190251c980a875f55d62029"
+    },
+    "gamedata/configs/plugins/mod_wepl_hit_effect_outfits_flx_hx.ltx": {
+      "bytes": 275,
+      "sha256": "9c438d56529253a0a52f91212a498155d3944a9f4c82f1cdc893c9c40687b8f7"
+    },
+    "gamedata/configs/text/eng/st_items_flx_hx.xml": {
+      "bytes": 8752,
+      "sha256": "b62242a31dfcf7eca96dc5eaa12ac4904e89b25dcd9029a072ebecaae8f0e910"
+    },
+    "gamedata/configs/text/rus/st_items_flx_hx.xml": {
+      "bytes": 8661,
+      "sha256": "8498a83de171272d06c96a6e76a3b2581af281b3970e58aedb370bab25fceb78"
+    },
+    "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_altyn.ogf": {
+      "bytes": 363075,
+      "sha256": "441b05866ffb67677227b523c90db88d39c64781888eac2b73289b766309d4a8"
+    },
+    "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_gorn.ogf": {
+      "bytes": 91741,
+      "sha256": "cfca110f48de0d5d4c37a321bd5f34b7b603f0b56cc5c0b828a65f048bbfbaa1"
+    },
+    "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_pasgt.ogf": {
+      "bytes": 331715,
+      "sha256": "7e3cf731fbdb57f33059862f7e1e3d6e27d04f1b97f86520f6e84c93ee134049"
+    },
+    "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_peleng.ogf": {
+      "bytes": 808919,
+      "sha256": "d8a0d8b18dc0e3fae92f98bd326da1f8f47c3ae07dfe627e05e7a0ad75c41360"
+    },
+    "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_sledopyt.ogf": {
+      "bytes": 558155,
+      "sha256": "50641658cc128916643dff7b29b368369c3f55761ec8d9ed606698fcedc79bc8"
+    },
+    "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_ssh68.ogf": {
+      "bytes": 136387,
+      "sha256": "4bc9fe0ae5387ea8b5791f940c8bf835691fdd5034ffabbc214e17cfac24e802"
+    },
+    "gamedata/meshes/dynamics/helmets/flx_hx/flx_hx_zsh12m.ogf": {
+      "bytes": 762467,
+      "sha256": "bfab926bd52640b4817366192b3ee12ab00fa30b711077bf69f05d83fa6255eb"
+    },
+    "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_altyn_hud.ogf": {
+      "bytes": 363143,
+      "sha256": "71c36c70571cde40c3327e408c3efc1701e0cd08876c6910b1e4f0e017463b0d"
+    },
+    "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_gorn_hud.ogf": {
+      "bytes": 91491,
+      "sha256": "2b6167032767d8583fd33e375b6d9cad701812d82788ac071e7617f525142c22"
+    },
+    "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_pasgt_hud.ogf": {
+      "bytes": 331783,
+      "sha256": "1caf40e55530fe88409be5f605008e8e2db15102939af48f10425b9b0263fe23"
+    },
+    "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_peleng_hud.ogf": {
+      "bytes": 808985,
+      "sha256": "d72abae7edb6034ada17c2f4216ade1661d748235ba1452c1118d87bcb155c8f"
+    },
+    "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_sledopyt_hud.ogf": {
+      "bytes": 558168,
+      "sha256": "6dc5114549750f3778e6bebe7f8c4071d2868d74582c3ac91dbb45bc758a779c"
+    },
+    "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_ssh68_hud.ogf": {
+      "bytes": 136875,
+      "sha256": "5ec9bcd16ad7397d98d50249674ee9efff9644b1e83b0d1869148ac723c79b65"
+    },
+    "gamedata/meshes/dynamics/weapons/wpn_headgear/flx_hx/flx_hx_zsh12m_hud.ogf": {
+      "bytes": 762115,
+      "sha256": "ff63bf9df647893fd1d7e8ac129dc1f6a769dceb8cdf87067373d502b4dd1716"
+    },
+    "gamedata/scripts/zzzz_flx_hx_distribution.script": {
+      "bytes": 3515,
+      "sha256": "a4d9afe128f4f17ddf5d7f063df032c16df9e059e68fd93f5e6e4b057f148ae3"
+    },
+    "gamedata/textures/flx_hx/extra/altyn.dds": {
+      "bytes": 1398256,
+      "sha256": "5c558459f317097a5686dfae3e3476aaf6b017848c4a611732581985c95092b3"
+    },
+    "gamedata/textures/flx_hx/extra/altyn.thm": {
+      "bytes": 161,
+      "sha256": "82e78d3e54878f5ccc223e83f155b87d168e6c45e80129f6343295967ac32926"
+    },
+    "gamedata/textures/flx_hx/extra/altyn_bump#.dds": {
+      "bytes": 6992,
+      "sha256": "6b30ff7ebed7c5fe7e1550d5030e14f47b3de14d9abe66226a9e02b10977c7ca"
+    },
+    "gamedata/textures/flx_hx/extra/altyn_bump.dds": {
+      "bytes": 1398256,
+      "sha256": "52ea6971f835e03ea229a92f4b4ee8b55e191a60fefe06a67385b18d4c229fcc"
+    },
+    "gamedata/textures/flx_hx/extra/altyn_bump.thm": {
+      "bytes": 138,
+      "sha256": "77d408a991ea26fc026611be52c96d6ee7efb83926432533172c3d143b7993f7"
+    },
+    "gamedata/textures/flx_hx/extra/pasgt.dds": {
+      "bytes": 2796344,
+      "sha256": "92c83cbd744b3c72e84aa67a3d3bfb6b4884a88c2bcf85a5b48f698839482c66"
+    },
+    "gamedata/textures/flx_hx/extra/pasgt.thm": {
+      "bytes": 161,
+      "sha256": "25fd339f9c9d69f045206d42dd867a55c4d636bd6432ddf4e6c744b6470e55a7"
+    },
+    "gamedata/textures/flx_hx/extra/pasgt_bump#.dds": {
+      "bytes": 5592560,
+      "sha256": "5a8cfd7483d37438cc0c558b53fc12bfe48d12cdeeec4309d77b6640ad55a40e"
+    },
+    "gamedata/textures/flx_hx/extra/pasgt_bump.dds": {
+      "bytes": 5592560,
+      "sha256": "46b0dcbe0ed1a4dea3a9967d3162e83444bf35560f44bd166cbf8ccc47185596"
+    },
+    "gamedata/textures/flx_hx/extra/pasgt_bump.thm": {
+      "bytes": 163,
+      "sha256": "d692500993a9c62c4bc082eb8d3070c6ec80a0bbf8d608ade6ce9c7d43f2c9e5"
+    },
+    "gamedata/textures/flx_hx/extra/webbing.dds": {
+      "bytes": 4194432,
+      "sha256": "9aca4134106d456969ab1a6fcd6ba544148cd4269ca10e6bac1b80e5c1b6f7bc"
+    },
+    "gamedata/textures/flx_hx/extra/webbing.thm": {
+      "bytes": 132,
+      "sha256": "4c95baf6c72fe5457f0eb043bd2cedc28c15bfd1f0b7342606f9e21e7dcd38fc"
+    },
+    "gamedata/textures/flx_hx/extra/webbing_bump#.dds": {
+      "bytes": 1398256,
+      "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d"
+    },
+    "gamedata/textures/flx_hx/extra/webbing_bump.dds": {
+      "bytes": 5592560,
+      "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483"
+    },
+    "gamedata/textures/flx_hx/extra/webbing_bump.thm": {
+      "bytes": 107,
+      "sha256": "3c6145dc9631dae1ee93147d2fa53d71f15e8c210d6cfba08e19a7f004f83a98"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_hardware.dds": {
+      "bytes": 4194432,
+      "sha256": "65e7f21b9bdd0592c8206a7c616388866c3af86a2cffe0cf2ae8143fae0ba5c0"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_hardware.thm": {
+      "bytes": 143,
+      "sha256": "4d66315ebe80e6f28b10a1ecacfc605a80b194cb96b247d34b5bdb8649743164"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_hardware_bump#.dds": {
+      "bytes": 1398256,
+      "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_hardware_bump.dds": {
+      "bytes": 5592560,
+      "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_harness.dds": {
+      "bytes": 4194432,
+      "sha256": "e60df4929963586224d591d9e41ddfac67dc59fcfc2449433baf4b62ee060b3f"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_harness.thm": {
+      "bytes": 142,
+      "sha256": "ca56a52c50a291c93b5d1603908794dc49711ef7c3bf1390963d086ce42811e0"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_harness_bump#.dds": {
+      "bytes": 4194432,
+      "sha256": "664683013bda5ffd35b729c6f4dfeabc032944e677c9f539c33f563dab7fd0cc"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_harness_bump.dds": {
+      "bytes": 4194432,
+      "sha256": "ac0cf20536633cfee515313e10b7b8706fbb1fab22023fcc5e6755cd10047500"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_steel.dds": {
+      "bytes": 4194432,
+      "sha256": "d40170431ad1c3e69b7dec2c11091e3c3c4dde1c75850370d419dae091e583ef"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_steel.thm": {
+      "bytes": 171,
+      "sha256": "fa3511fcbfa2995a7d6b3962c377c2c8a9f56307bccbefa6b32d67084c3c1308"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_steel_bump#.dds": {
+      "bytes": 1398256,
+      "sha256": "ebf3b99a2ffd49160528a140702fd6fd04782febe77c0143c100ff3b4c1cf782"
+    },
+    "gamedata/textures/flx_hx/ssh68_v2_native_steel_bump.dds": {
+      "bytes": 1398256,
+      "sha256": "b8dc2cdb9e5e7f23d8d360ebd3b904b4b7d130999d4c7d10a1c135c5ee4676ca"
+    },
+    "gamedata/textures/flx_hx/v2/gorn_0_0.dds": {
+      "bytes": 65664,
+      "sha256": "367ed089bc1d3dc84154e1316ce4d040ce3149f61a600a5b262f579c6d3a712c"
+    },
+    "gamedata/textures/flx_hx/v2/gorn_0_0.thm": {
+      "bytes": 130,
+      "sha256": "13b101c3c34ec39a69cc21512b526294b8c7e0cfb2658c6364c364d6f3a240d1"
+    },
+    "gamedata/textures/flx_hx/v2/gorn_0_0_bump#.dds": {
+      "bytes": 87536,
+      "sha256": "df8c78ab168f56dcc480a12e9037f14f38560268b6d2e0e1c07c617c3a1a35f4"
+    },
+    "gamedata/textures/flx_hx/v2/gorn_0_0_bump.dds": {
+      "bytes": 87536,
+      "sha256": "159dd0b8ba43cb970d2c6ae320a1f073b5162637f987aa9b092593b2abe991eb"
+    },
+    "gamedata/textures/flx_hx/v2/gorn_1_0.dds": {
+      "bytes": 4194432,
+      "sha256": "ff4261925da073429605caf21b2afe2c3026e654e6531cfb63eb22f2796b9eb9"
+    },
+    "gamedata/textures/flx_hx/v2/gorn_1_0.thm": {
+      "bytes": 130,
+      "sha256": "19c9e7610d1403933622e3cd206e40da47615490f69990f5968dc5e086347f84"
+    },
+    "gamedata/textures/flx_hx/v2/gorn_1_0_bump#.dds": {
+      "bytes": 87536,
+      "sha256": "df8c78ab168f56dcc480a12e9037f14f38560268b6d2e0e1c07c617c3a1a35f4"
+    },
+    "gamedata/textures/flx_hx/v2/gorn_1_0_bump.dds": {
+      "bytes": 5592560,
+      "sha256": "5ff0ea7f6503adfdf93d640c6691ecf42ee977cc79e2d63b36968af82db24f1d"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_0_0.dds": {
+      "bytes": 4194432,
+      "sha256": "b0752f4b7c5313565c98c017c20dcb4adfb3029535a70a1b73a7f9c314496bda"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_0_0.thm": {
+      "bytes": 132,
+      "sha256": "9fee125c51ff54109332143548d86369e6a664d3e3d77cbaf8c3b98cdc1bb63c"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_0_0_bump#.dds": {
+      "bytes": 1398256,
+      "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_0_0_bump.dds": {
+      "bytes": 5592560,
+      "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_1_0.dds": {
+      "bytes": 1048704,
+      "sha256": "734b498f7b6915b434b47227a8f67e26bf0488c0bfe4e265be1a043123660289"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_1_0.thm": {
+      "bytes": 132,
+      "sha256": "1697bb3185d62883205068bfe12a21cf6c937cca2a7e023e86f11691e279e82a"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_1_0_bump#.dds": {
+      "bytes": 349680,
+      "sha256": "b8ad4a3a73edae27a841278d2d8e2b4069a6b2de4ae632e4ea053b4609591737"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_1_0_bump.dds": {
+      "bytes": 349680,
+      "sha256": "9e156988da753650d270245760bc980cbadf4815cc7a558157f6ef2c5bb006fa"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_2_0.dds": {
+      "bytes": 131200,
+      "sha256": "5b3b8823e42594b4eabdfc644b6c30070afbbe5aad978e2bb098c073d440492a"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_2_0.thm": {
+      "bytes": 132,
+      "sha256": "8dd81e19ad9ea32a82c5933f6ed91e6b184f2e0d863b3a1bc53e4f74dbba6c6d"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_2_0_bump#.dds": {
+      "bytes": 174928,
+      "sha256": "cf787c5ef68ed80b35153dd54767b9137a9aac970414ff30a55559519c1bf322"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_2_0_bump.dds": {
+      "bytes": 174928,
+      "sha256": "329eeeeea7a8f015cefa13d59103b86fcf5959291207f9b3bca768ac460bf2b1"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_3_0.dds": {
+      "bytes": 1048704,
+      "sha256": "b7390fb0452f9a7d7274a7b62a1cdb52935ad8848e044beef088ed49a9f46e14"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_3_0.thm": {
+      "bytes": 132,
+      "sha256": "1540dceaec391602e926696b0146431c0c8772e4027cca2256176154eed6d3c7"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_3_0_bump#.dds": {
+      "bytes": 1398256,
+      "sha256": "e77800d04043f49c6024af2a0dc3a3ad42f0d0092a4d7f10c7dbf86b87bf1194"
+    },
+    "gamedata/textures/flx_hx/v2/peleng_3_0_bump.dds": {
+      "bytes": 1398256,
+      "sha256": "6104f119cb4a6b6459a2cce8749c3552fb241361696578aa92515e31eac59c2a"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_0_0.dds": {
+      "bytes": 4194432,
+      "sha256": "eeeb6971c90ab044176a50f21fd8bf829cc14e298231dc42bc4fd3e41ea95ab7"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_0_0.thm": {
+      "bytes": 134,
+      "sha256": "864f99de5f26d7224faa34d97c2c5605c90feb89de4d8ce74968eb95269b3e78"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_0_0_bump#.dds": {
+      "bytes": 1398256,
+      "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_0_0_bump.dds": {
+      "bytes": 5592560,
+      "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_1_0.dds": {
+      "bytes": 65664,
+      "sha256": "90e312fe130129690608278fa5345709d57315084b71d26d959b1a26af008561"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_1_0.thm": {
+      "bytes": 134,
+      "sha256": "092f0b33e14b4f9004ef1c603cb3b086a73ac9520afd4b152af029388a680416"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_1_0_bump#.dds": {
+      "bytes": 87536,
+      "sha256": "df8c78ab168f56dcc480a12e9037f14f38560268b6d2e0e1c07c617c3a1a35f4"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_1_0_bump.dds": {
+      "bytes": 87536,
+      "sha256": "159dd0b8ba43cb970d2c6ae320a1f073b5162637f987aa9b092593b2abe991eb"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_2_0.dds": {
+      "bytes": 1048704,
+      "sha256": "6cd34c4208ccd4d7e203e698e1852095a83014a1704ddafbe8c8468dd71f7e62"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_2_0.thm": {
+      "bytes": 134,
+      "sha256": "88c24b768d9165e1f4ef2dcd887c9154bccd77fcc002f66988614b41d63b1ecd"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_2_0_bump#.dds": {
+      "bytes": 1398256,
+      "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d"
+    },
+    "gamedata/textures/flx_hx/v2/sledopyt_2_0_bump.dds": {
+      "bytes": 1398256,
+      "sha256": "5227cbb5518c226159794e2caa8b812e385b47980bab6c6423b087e2d174a773"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_cover.dds": {
+      "bytes": 4194432,
+      "sha256": "c9279974e494bfa096327a305bbc1e49ed856af849c43a64bc649b78a48ade52"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_cover.thm": {
+      "bytes": 141,
+      "sha256": "5d8e205fd8646118d6e43ef5fc11ff378affc801b0e65a650e1f0c7a1f4d0bcb"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_cover_bump#.dds": {
+      "bytes": 4194432,
+      "sha256": "664683013bda5ffd35b729c6f4dfeabc032944e677c9f539c33f563dab7fd0cc"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_cover_bump.dds": {
+      "bytes": 4194432,
+      "sha256": "ac0cf20536633cfee515313e10b7b8706fbb1fab22023fcc5e6755cd10047500"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_glass.dds": {
+      "bytes": 65664,
+      "sha256": "6e2caa3af780d9dbde1df9903f23e879ed2a6dad043eead3bb01922cb4578999"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_glass.thm": {
+      "bytes": 141,
+      "sha256": "28be4b0332be16672f3c481909f3b406b5792c40f5396a7c7b522a91596c3c9b"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_glass_bump#.dds": {
+      "bytes": 87536,
+      "sha256": "df8c78ab168f56dcc480a12e9037f14f38560268b6d2e0e1c07c617c3a1a35f4"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_glass_bump.dds": {
+      "bytes": 87536,
+      "sha256": "159dd0b8ba43cb970d2c6ae320a1f073b5162637f987aa9b092593b2abe991eb"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_mounts.dds": {
+      "bytes": 4194432,
+      "sha256": "65e7f21b9bdd0592c8206a7c616388866c3af86a2cffe0cf2ae8143fae0ba5c0"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_mounts.thm": {
+      "bytes": 142,
+      "sha256": "a3565fa8f95989220db7dc57aef8ea3fe9f1b27c84d2f552d415116419c0f7ee"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_mounts_bump#.dds": {
+      "bytes": 1398256,
+      "sha256": "ad6f948664abd04c8c4eb3c93f82d6a51c57d656724ea9f60befd9f84bab075d"
+    },
+    "gamedata/textures/flx_hx/zsh12m_v2_native_mounts_bump.dds": {
+      "bytes": 5592560,
+      "sha256": "77848e66a525e599027713d3d77a3274148e967d03ba44fe7387c21478c41483"
+    },
+    "gamedata/textures/ui/ui_icon_flx_hx.dds": {
+      "bytes": 131200,
+      "sha256": "1e3dce410bfefd2f8fb2011447646458d48cf6a7954c702150583af60ee3be0f"
+    },
+    "gamedata/textures/ui/ui_upgrade_flx_hx.dds": {
+      "bytes": 524416,
+      "sha256": "1d48634e0a7b2b762cc50d7831dc5d2d7753bd4fa9b2710912995a83f6bda21a"
+    },
+    "helmets-preview.png": {
+      "bytes": 779224,
+      "sha256": "a0e8e696ec512276c6efab5afb72792d1f143c9b8b73e17721e4a3fa8b39acba"
+    },
+    "meta.ini": {
+      "bytes": 301,
+      "sha256": "05a113f7b376ee8d6cef2d48295b5809578580705628585c210ee866a12f89ee"
+    },
+    "README_RU.txt": {
+      "bytes": 13763,
+      "sha256": "f3eaab54eedb1dc740fd41633e64ee86b58509ac1cb0654ddf1b6ba4d81ffe6f"
+    },
+    "SOURCES_RU.txt": {
+      "bytes": 13186,
+      "sha256": "57277527b4581e62325b38dcb93a071e7cbd4cd6833cad71f08aa3735e9e12a6"
+    },
+    "validation/asset-validation-v2.json": {
+      "bytes": 4806,
+      "sha256": "126e4a5b3c4803ea5bd0fd3b3c0f7858aa8af5a4d4b1579c388100a8bbff230b"
+    },
+    "validation/balance-results.json": {
+      "bytes": 84961,
+      "sha256": "695b86877af7501c531163adb2bfad8dd6ae71a50076341b785f4675cf4d237b"
+    },
+    "validation/checks.json": {
+      "bytes": 114958,
+      "sha256": "8220a7de89326f5908e2d66e575670fa68b30353767cd7c548fb364cc78741e2"
+    },
+    "validation/distribution-test-results.json": {
+      "bytes": 157,
+      "sha256": "27e933fceaaaad75a1f32094d284ea89090d803ac1dbc39de865e16318da46df"
+    },
+    "validation/evidence/hud-equip-all7-contact.png": {
+      "bytes": 3572558,
+      "sha256": "5df0ee25ae0ab453cb107461b7f32206c3f70dea6bf2c419e9ee5d77ee08bcec"
+    },
+    "validation/evidence/hud-gorn-extra-contact.png": {
+      "bytes": 1334231,
+      "sha256": "37c77bd83a27fd5e736ee1852f69fb74a5b0c6932f13e25194743eb5c682cbd0"
+    },
+    "validation/evidence/hud-unequip-contact.png": {
+      "bytes": 3612035,
+      "sha256": "ad299708018809d6ffb1c9ab0b4bda59186f50c5404fce65563c602374813f16"
+    },
+    "validation/evidence/private-workbench.jpg": {
+      "bytes": 185376,
+      "sha256": "fe4f157a7c1cdc80ab1035117ffe762edc383a939544e038fb4f9c232a7c5f07"
+    },
+    "validation/evidence/world1_final.jpg": {
+      "bytes": 211216,
+      "sha256": "54a8be971e1c933e8c01d828f37369f298b580ff109a23c1cd791c4607a3e8fd"
+    },
+    "validation/evidence/world2_final.jpg": {
+      "bytes": 183788,
+      "sha256": "41772d70b9d18af9f72a5118e08f12af143ee805cd7aeae267718d5dc4711072"
+    },
+    "validation/evidence/world3_final.jpg": {
+      "bytes": 177012,
+      "sha256": "7ce68eb61e95e2bea7296d66c8fdb93200be63c98af3ae6c8632d5f6d32293e2"
+    },
+    "validation/evidence/world4_final.jpg": {
+      "bytes": 217653,
+      "sha256": "5c97a53c6398d73d87ac8ef91b13cded73a5c9402028ea36896bc9920d8aa71b"
+    },
+    "validation/evidence/world5_angle1.jpg": {
+      "bytes": 217372,
+      "sha256": "a8876ea7dba4ca6d4fcb8a0baa7ec58d127aa1fe0206b5b6ca0e2383f1435270"
+    },
+    "validation/evidence/world5_angle2.jpg": {
+      "bytes": 220704,
+      "sha256": "210160f929c0ff35424e8a1cd58da533f62387ef7e5ebb530841cea494b139fc"
+    },
+    "validation/evidence/world5_angle3.jpg": {
+      "bytes": 222537,
+      "sha256": "5d338d07ce8c1f9a0781f60d86d1858b090f468379d5270bc7a24aa6acc80f57"
+    },
+    "validation/evidence/world5_final.jpg": {
+      "bytes": 229199,
+      "sha256": "284a55ed35f8a96c97c0ebe8dec3099539b6212455f4602b559f0c3ba5bd1ba1"
+    },
+    "validation/evidence/world6_final.jpg": {
+      "bytes": 177215,
+      "sha256": "2391a25b76e542b28f0ffd672630d0ccc926fef7f4d75e66592e3c7599418822"
+    },
+    "validation/evidence/world7_final.jpg": {
+      "bytes": 187037,
+      "sha256": "250dda2444e0c0dd6edd45b1ed86251eb41bc85c904f293dc5e48fa6dc9b4c8c"
+    },
+    "validation/hd-render-file-checks.json": {
+      "bytes": 7446,
+      "sha256": "de8c66fdb72e24c6bb22b24a258c3c08ee2be86fa629ebbffa4298b90a56a2a2"
+    },
+    "validation/hud-gorn-extra-results.json": {
+      "bytes": 1394,
+      "sha256": "2f657e37b5517881b3908ed9344debcf1d1eeff6f2876823f12cce7874876530"
+    },
+    "validation/hud-results.json": {
+      "bytes": 9018,
+      "sha256": "7e16c79610a17a559438826d07ba7961d88a83303a8cb4fb30abb0f098ad423f"
+    },
+    "validation/hud-visual-review.json": {
+      "bytes": 23597,
+      "sha256": "e6315feed9d6de1c8d384d3c99c9f586730e6b7b268dec361682897854042b7c"
+    },
+    "validation/main-mod-integrity-final.json": {
+      "bytes": 152,
+      "sha256": "7d1696160bf2b33037c43021004b02a685677eb8d9d79d000710e9ebae89116a"
+    },
+    "validation/native-compiled.json": {
+      "bytes": 83468,
+      "sha256": "956287cbc072629a6de82fb0db9c78ca213579792deeb074104719f63a3689c1"
+    },
+    "validation/normalize-render-results.json": {
+      "bytes": 15937,
+      "sha256": "b454cd081b61cbe5fa2ac96af86677b2f77474dccfd0aea3ff19398b3b6d9699"
+    },
+    "validation/normalized-scene-reopen-checks.json": {
+      "bytes": 13051,
+      "sha256": "3e17e23dbe53f093f6d641375337affc0f81fe9cab1d9727d0226b7b3399dfc2"
+    },
+    "validation/service-results.json": {
+      "bytes": 34621,
+      "sha256": "8fe043d976adfda5cf51101297866a36609d8ef437b37dd469da735f1e874a8d"
+    },
+    "validation/static-checks.json": {
+      "bytes": 1267,
+      "sha256": "998dcdba6bb7816d3d35668da5792effa203e00126fdbaf35600f495727fa921"
+    },
+    "validation/ui-upgrades-results.json": {
+      "bytes": 30942,
+      "sha256": "c39e3285425293c2eb119f8f0a60a4ff85fb79361c604eb85ca155af97b4a960"
+    },
+    "validation/visual-acceptance-v2.json": {
+      "bytes": 12557,
+      "sha256": "ebe8f8c75c4f4467c2b1f936da668fe8885c5078c8ca9758774153041864fdf0"
+    },
+    "validation/visual-review-0.2.0.json": {
+      "bytes": 10807,
+      "sha256": "70310e76a9ef5328a3c93cb214c8e342884e404b123e6322ad872805351852dd"
+    },
+    "validation/world-visual-review.json": {
+      "bytes": 4862,
+      "sha256": "8a325fcedbd2ef68a331a835fcf664927d29a9edb40cd6825471e9291be9fc17"
+    }
+  },
+  "obsolete_assets_removed": [
+    "gamedata\\textures\\flx_hx\\gorn_binding.dds",
+    "gamedata\\textures\\flx_hx\\gorn_cloth.dds",
+    "gamedata\\textures\\flx_hx\\gorn_heat_screen.dds",
+    "gamedata\\textures\\flx_hx\\gorn_metal.dds",
+    "gamedata\\textures\\flx_hx\\gorn_native_0_0.dds",
+    "gamedata\\textures\\flx_hx\\peleng_binding.dds",
+    "gamedata\\textures\\flx_hx\\peleng_cloth.dds",
+    "gamedata\\textures\\flx_hx\\peleng_metal.dds",
+    "gamedata\\textures\\flx_hx\\peleng_native_0_0.dds",
+    "gamedata\\textures\\flx_hx\\sledopyt_binding.dds",
+    "gamedata\\textures\\flx_hx\\sledopyt_cloth.dds",
+    "gamedata\\textures\\flx_hx\\sledopyt_metal.dds",
+    "gamedata\\textures\\flx_hx\\sledopyt_native_0_0.dds",
+    "gamedata\\textures\\flx_hx\\ssh68_hardware.dds",
+    "gamedata\\textures\\flx_hx\\ssh68_leather_webbing.dds",
+    "gamedata\\textures\\flx_hx\\ssh68_painted_steel.dds",
+    "gamedata\\textures\\flx_hx\\ssh68_rolled_edge.dds",
+    "gamedata\\textures\\flx_hx\\zsh12m_binding.dds",
+    "gamedata\\textures\\flx_hx\\zsh12m_clear_visor.dds",
+    "gamedata\\textures\\flx_hx\\zsh12m_hardware.dds",
+    "gamedata\\textures\\flx_hx\\zsh12m_olive_cover.dds",
+    "gamedata\\textures\\flx_hx\\zsh12m_seam_thread.dds",
+    "gamedata\\textures\\flx_hx\\zsh12m_webbing.dds"
+  ]
+}

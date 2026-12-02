@@ -1,0 +1,138 @@
+{
+  "version": "1.2.5",
+  "groups": {
+    "hud": {
+      "string": "item_visual",
+      "vec3": "item_position item_orientation hands_position hands_orientation hands_position_16x9 hands_orientation_16x9",
+      "integer": "attach_place_idx"
+    },
+    "light": {
+      "number": "light_range light_var_color light_var_range light_time",
+      "vec3": "light_color"
+    },
+    "ammo": {
+      "number": "k_dist k_disp k_hit k_impulse k_ap impair",
+      "string": "inv_name_short",
+      "positive": "wm_size",
+      "nonnegative": "inv_weight cost",
+      "bool": "tracer explosive",
+      "integer": "buck_shot box_size"
+    },
+    "immunity": {
+      "number": "burn_immunity strike_immunity shock_immunity wound_immunity radiation_immunity telepatic_immunity chemical_burn_immunity explosion_immunity fire_wound_immunity"
+    },
+    "weapon": {
+      "number": "control_inertion_factor cam_relax_speed cam_max_angle cam_max_angle_horz cam_step_angle_horz cam_dispersion PDM_disp_base PDM_disp_vel_factor PDM_disp_accel_factor PDM_disp_crouch PDM_disp_crouch_no_acc fire_dispersion_condition_factor misfire_start_condition misfire_end_prob hit_impulse zoom_rotate_time",
+      "string": "class visual hud inv_name inv_name_short ammo_class",
+      "present": "description",
+      "integer": "slot animation_slot ammo_elapsed ammo_mag_size hand_dependence inv_grid_x inv_grid_y inv_grid_width inv_grid_height",
+      "nonnegative": "inv_weight cost min_radius max_radius condition_shot_dec fire_dispersion_base",
+      "vec3": "fire_point position orientation",
+      "positive": "rpm bullet_speed fire_distance",
+      "hit_type": "hit_type",
+      "status": "scope_status silencer_status grenade_launcher_status",
+      "bool": "default_to_ruck sprint_allowed zoom_enabled use_first_bullet",
+      "floatlist": "hit_power hit_power_critical",
+      "section": "immunities_sect"
+    }
+  },
+  "sources": {
+    "Weapon.cpp": {
+      "methods": "CWeapon::Load, LoadFireParams, UpdateXForm, UpdateZoomParams, UpdateUIScope",
+      "sha256": "beb31e0b07f5c340cb61ff851e8654fd35a9a195176a5cac0fdef35344522c8d"
+    },
+    "inventory_item.cpp": {
+      "methods": "CInventoryItem::Load",
+      "sha256": "04187aab5b7820d5e19e0a42d4799564796af28f37a7771cbaa1f7461180d61d"
+    },
+    "HudItem.cpp": {
+      "methods": "CHudItem::Load",
+      "sha256": "a1df229779305d68c23df2e48f82114d32902bdf3812e771e44ede2c0900fb56"
+    },
+    "ShootingObject.cpp": {
+      "methods": "CShootingObject::Load, LoadFireParams, LoadLights",
+      "sha256": "90f1fd1f791db1fa4ecbdcbca5336637df38157d799b5e8da0261486a4cc41a5"
+    },
+    "WeaponMagazined.cpp": {
+      "methods": "CWeaponMagazined::Load",
+      "sha256": "c21c93fff6318b7cfcbe501ca070ec7b5aa324e779e3ef607de5263585b2a681"
+    },
+    "WeaponMagazinedWGrenade.cpp": {
+      "methods": "CWeaponMagazinedWGrenade::Load",
+      "sha256": "07891f3870865a4fa869a0ebafacc4195088a70c0671b5b0264b351be39845fc"
+    },
+    "RocketLauncher.cpp": {
+      "methods": "CRocketLauncher::Load",
+      "sha256": "03e49865cb19deb7fda4914f2b9fe953f5f53c46f5efb737ff51a87c2e525219"
+    },
+    "WeaponRPG7.cpp": {
+      "methods": "CWeaponRPG7::Load",
+      "sha256": "5195c4fa5ce29d3d8137128854810698c8d5a587219fe991c0e7355e2696cbcf"
+    },
+    "WeaponAmmo.cpp": {
+      "methods": "CCartridge::Load, CWeaponAmmo::Load",
+      "sha256": "5ae8c51c8bc5b802cf6cf38146d17712331ddd55302fd83b1ac06d98caf631d8"
+    },
+    "first_bullet_controller.cpp": {
+      "methods": "first_bullet_controller::load",
+      "sha256": "7ebc2a678c6f49ba6255c9a0068e437ce7cdea084d950f357f0980c21115f58f"
+    },
+    "CustomRocket.cpp": {
+      "methods": "CCustomRocket::Load/reload",
+      "sha256": "92e05a82404dd9e891ed6c56fd7e2c45f04fe70946eb55309cb8607cafa4aea2"
+    },
+    "Explosive.cpp": {
+      "methods": "CExplosive::Load",
+      "sha256": "8a33af66a58a37223bdd1d7941a858dc4a84cd031f59b2844dd1afc481db676f"
+    },
+    "ExplosiveRocket.cpp": {
+      "methods": "CExplosiveRocket::Load",
+      "sha256": "d36999dabf408051f447aae39afb802f6d2d71910c4150dd6773f6c749e7bf87"
+    },
+    "../xrServerEntities/xrServer_Objects_ALife_Items.cpp": {
+      "methods": "CSE_ALifeItemWeapon constructor; unused get_ammo_limit is excluded",
+      "sha256": "80cf3050ea333789fd8e6df637b18826f75f6bd182aa5bfe63bf27ae500cc489"
+    },
+    "../xrCore/Xr_ini.cpp": {
+      "methods": "DLTX merge, atoi/atof/vector reading and empty string semantics",
+      "sha256": "b12ed216e96feaee687e0c0c005f39a2234db2ef954ce40afbef11df55364b02"
+    },
+    "../xrServerEntities/alife_space.h": {
+      "methods": "g_tfString2HitType accepted damage type tokens",
+      "sha256": "9eca20e7d49c26bab4694fe7de334f40b9d883f900e8fa18efb2e61861e8a209"
+    },
+    "hit_immunity.cpp": {
+      "methods": "CHitImmunity::LoadImmunities",
+      "sha256": "790664aa4267be80dceee1a8b9d47caa4ab649d6f3f628e2827198229567317a"
+    },
+    "player_hud.cpp": {
+      "methods": "hud_item_measures::load, attachable_hud_item::load",
+      "sha256": "0ade0ac6427f7f848424ea4d3749f490677afb04818f87a0ce06ac1eea808aa3"
+    },
+    "HudSound.cpp": {
+      "methods": "HUD_SOUND_COLLECTION_LAYERED::LoadSound",
+      "sha256": "5760fd0a5b6ea7c82a6073be316a21cc10e851742d6377eeef54ac637093bd33"
+    },
+    "HUDSound.cpp": {
+      "methods": "HUD_SOUND_ITEM::LoadSound",
+      "sha256": "5760fd0a5b6ea7c82a6073be316a21cc10e851742d6377eeef54ac637093bd33"
+    }
+  },
+  "conditional_checks": [
+    "first bullet controller only when enabled",
+    "muzzle flash lights unless disabled",
+    "silencer/launcher coordinates and sections only for attachable status",
+    "grenade/rocket class fields selected by engine class",
+    "HUD fire/shell points only when corresponding bones are declared",
+    "legacy versus modular scope sections",
+    "sound layers only when the sound alias is present",
+    "all listed cartridge types, rocket/explosive dependencies and immunities"
+  ],
+  "engine_compatibility": [
+    "empty description is present and valid",
+    "fractional inventory attachment offsets accepted by legacy atoi",
+    "launch_speed=0 is valid for a rifle without a firing launcher",
+    "missing strap transforms disable strapping in the engine; they are not unconditional requirements",
+    "ammo_limit accessor has no call sites and is not required during Load"
+  ]
+}

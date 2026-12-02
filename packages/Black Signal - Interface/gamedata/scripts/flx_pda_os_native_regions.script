@@ -1,0 +1,18 @@
+-- Generated from native XML. Cosmetic hit regions only: no actions dispatched.
+local toolbar={{42,128,140,30},{190,128,140,30},{338,128,140,30},{486,128,140,30},{634,128,140,30},{746,96,30,28}}
+local dates={{552,94,32,32},{752,94,32,32}}
+local metrics={{42,89,176,150},{226,89,176,150},{410,89,176,150},{594,89,176,150}}
+function hit(menu)
+ local section=menu:GetActiveSection()
+ if section~='eptTasks' and section~='eptRanking' and section~='eptLogs' then return end
+ local dialog=menu:GetActiveDialog()
+ if not dialog or not dialog:IsShown() then return end
+ local origin=Frect():set(0,0,0,0);dialog:GetAbsoluteRect(origin)
+ local cursor=GetCursorPosition()
+ for _,b in ipairs(section=='eptTasks' and toolbar or section=='eptLogs' and dates or metrics) do
+  local x,y=origin.x1+b[1],origin.y1+b[2]
+  if cursor.x>=x and cursor.x<x+b[3] and cursor.y>=y and cursor.y<y+b[4] then
+   return {x=x,y=y,w=b[3],h=b[4],readonly=section=='eptRanking'}
+  end
+ end
+end

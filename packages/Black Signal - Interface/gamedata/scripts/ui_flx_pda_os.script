@@ -1,0 +1,227 @@
+-- FLX Field OS application registry and desktop.
+local SINGLETON
+local applications, recent = {}, {}
+local PAGE_SIZE = 8
+local revision = 0
+
+-- Addons can register before or after the desktop has been constructed.
+-- spec: id, title (string-table ID), description, icon, section OR launch,
+--       available (optional function returning boolean).
+function register_app(spec)
+    assert(type(spec) == "table" and type(spec.id) == "string", "FLX OS: app id required")
+    assert(type(spec.section) == "string" or type(spec.launch) == "function", "FLX OS: app target required")
+    local copy = {}
+    for key, value in pairs(spec) do copy[key] = value end
+    for index, app in ipairs(applications) do
+        if app.id == copy.id then
+            applications[index] = copy
+            revision = revision + 1
+            return
+        end
+    end
+    applications[#applications + 1] = copy
+    revision = revision + 1
+end
+
+function unregister_app(id)
+    for index, app in ipairs(applications) do
+        if app.id == id then
+            table.remove(applications, index)
+            revision = revision + 1
+            return true
+        end
+    end
+    return false
+end
+
+function get_apps()
+    local result = {}
+    for index, app in ipairs(applications) do
+        result[index] = {}
+        for key, value in pairs(app) do result[index][key] = value end
+    end
+    return result
+end
+
+function record_open(id)
+    for index = #recent, 1, -1 do
+        if recent[index] == id then table.remove(recent, index) end
+    end
+    table.insert(recent, 1, id)
+    if #recent > 8 then table.remove(recent) end
+end
+
+function get_recent_apps()
+    local result = {}
+    for index, id in ipairs(recent) do result[index] = id end
+    return result
+end
+
+local function find_app(id)
+    for _, app in ipairs(applications) do
+        if app.id == id then return app end
+    end
+end
+
+function launch_app(id)
+    if flx_pda_os_boot and flx_pda_os_boot.is_active() then return false end
+    if flx_pda_os_events and flx_pda_os_events.is_active() then return false end
+    local app = find_app(id)
+    if not app or not db.actor then flx_pda_os_fx.play("error"); return false end
+    if app.available and not app.available() then flx_pda_os_fx.play("error"); return false end
+    if app.launch then
+        if app.launch(app) == false then flx_pda_os_fx.play("error"); return false end
+    else
+        local menu = ActorMenu.get_pda_menu()
+        local tabs = menu:GetTabControl()
+        -- SetActiveTab sends TAB_CHANGED. Custom apps need no native tab.
+        if tabs:GetButtonById(app.section) then tabs:SetActiveTab(app.section) end
+        if menu:GetActiveSection() ~= app.section then menu:SetActiveSubdialog(app.section) end
+        if menu:GetActiveSection() ~= app.section then flx_pda_os_fx.play("error"); return false end
+    end
+    if SINGLETON then
+        if zzz_flx_pda_trader_restock then zzz_flx_pda_trader_restock.close(SINGLETON) end
+        flx_pda_os_fx.leave_desktop(SINGLETON)
+    end
+    record_open(id)
+    flx_pda_os_fx.play("app_open")
+    return true
+end
+
+local sections = {"eptTasks", "eptTaskboard", "eptRanking", "eptRelations", "eptContacts", "eptEncyclopedia", "eptRadio", "eptLogs"}
+local icons = {"map", "contracts", "ranking", "factions", "contacts", "knowledge", "music", "journal"}
+for index, section in ipairs(sections) do
+    if section ~= "eptContacts" then
+        register_app({id = section, section = section, title = "st_flx_os_app_" .. index,
+            description = "st_flx_os_desc_" .. index, icon = "ui_flx_os_icon_" .. icons[index]})
+    end
+end
+
+function get_ui()
+    SINGLETON = SINGLETON or flx_pda_os_desktop()
+    SINGLETON:Reset()
+    if flx_pda_os_feedback then flx_pda_os_feedback.bind("eptDesktop",SINGLETON) end
+    return SINGLETON
+end
+
+class "flx_pda_os_desktop" (CUIScriptWnd)
+function flx_pda_os_desktop:__init() super()
+    self.page_index = 1
+    self:InitControls()
+end
+function flx_pda_os_desktop:__finalize() SINGLETON = nil end
+
+local function slot_callback(index)
+    return function(self)
+        local app = self.visible_apps[(self.page_index - 1) * PAGE_SIZE + index]
+        if app then launch_app(app.id) end
+    end
+end
+
+function flx_pda_os_desktop:InitControls()
+    self:SetWndRect(Frect():set(0, 0, 819, 768))
+    local xml = CScriptXmlInit()
+    xml:ParseFile("flx_pda_os.xml")
+    self.background = xml:InitStatic("background", self)
+    self.heading = xml:InitTextWnd("heading", self)
+    self.subtitle = xml:InitTextWnd("subtitle", self)
+    self.status = xml:InitTextWnd("status", self)
+    self.page_text = xml:InitTextWnd("page", self)
+    flx_pda_os_dashboard.init(self, xml)
+    self.faction_identity = xml:InitTextWnd("faction_identity", self)
+    self.buttons, self.icons, self.descriptions = {}, {}, {}
+    for index = 1, PAGE_SIZE do
+        local id = "app_" .. index
+        self.buttons[index] = xml:Init3tButton(id, self)
+        self.icons[index] = xml:InitStatic("icon_" .. index, self)
+        self.descriptions[index] = xml:InitTextWnd("desc_" .. index, self)
+        -- Decorations must not intercept the parent application's hit target.
+        self.icons[index]:Enable(false)
+        self.descriptions[index]:Enable(false)
+        self:Register(self.buttons[index], id)
+        self:AddCallback(id, ui_events.BUTTON_CLICKED, slot_callback(index), self)
+    end
+    self.previous = xml:Init3tButton("app_prev", self)
+    self.next = xml:Init3tButton("app_next", self)
+    self:Register(self.previous, "app_prev")
+    self:Register(self.next, "app_next")
+    self:AddCallback("app_prev", ui_events.BUTTON_CLICKED, function(owner) owner:ChangePage(-1) end, self)
+    self:AddCallback("app_next", ui_events.BUTTON_CLICKED, function(owner) owner:ChangePage(1) end, self)
+    if flx_pda_os_glitch then flx_pda_os_glitch.init(self, xml) end
+end
+
+function flx_pda_os_desktop:RenderApps()
+    self.visible_apps = {}
+    for _, app in ipairs(applications) do
+        if not app.available or app.available() then self.visible_apps[#self.visible_apps + 1] = app end
+    end
+    local pages = math.max(1, math.ceil(#self.visible_apps / PAGE_SIZE))
+    self.page_index = math.max(1, math.min(self.page_index, pages))
+    for index = 1, PAGE_SIZE do
+        local app = self.visible_apps[(self.page_index - 1) * PAGE_SIZE + index]
+        self.buttons[index]:Show(app ~= nil)
+        self.icons[index]:Show(app ~= nil)
+        self.descriptions[index]:Show(app ~= nil)
+        if app then
+            self.buttons[index]:TextControl():SetText(game.translate_string(app.title or app.id))
+            self.icons[index]:InitTexture(app.icon or "ui_flx_os_icon_app")
+            self.descriptions[index]:SetText(game.translate_string(app.description or "st_flx_os_app_custom"))
+        end
+    end
+    self.previous:Show(pages > 1)
+    self.next:Show(pages > 1)
+    self.previous:Enable(self.page_index > 1)
+    self.next:Enable(self.page_index < pages)
+    self.page_text:Show(pages > 1)
+    self.page_text:SetText(string.format("%d / %d", self.page_index, pages))
+    self.rendered_revision = revision
+end
+
+function flx_pda_os_desktop:ChangePage(delta)
+    if flx_pda_os_events and flx_pda_os_events.is_active() then return end
+    self.page_index = self.page_index + delta
+    self:RenderApps()
+    flx_pda_os_fx.play("click")
+    flx_pda_os_fx.animate_desktop(self)
+end
+function flx_pda_os_desktop:Reset()
+    if flx_pda_os_glitch then flx_pda_os_glitch.hide(self) end
+    if zzz_flx_pda_trader_restock then zzz_flx_pda_trader_restock.close(self) end
+    self:RenderApps()
+    if flx_pda_os_theme then flx_pda_os_theme.apply_desktop(self) end
+    self:RefreshStatus()
+    flx_pda_os_fx.enter_desktop(self)
+end
+function flx_pda_os_desktop:RefreshStatus()
+    if not db.actor then return end
+    if flx_pda_os_theme and self.flx_theme_id ~= flx_pda_os_theme.actor_faction() then
+        flx_pda_os_theme.apply_desktop(self)
+    end
+    self.status:SetText(string.format("%s RU", tostring(db.actor:money())))
+    flx_pda_os_dashboard.refresh(self)
+    self.next_refresh = time_global() + 1000
+end
+function flx_pda_os_desktop:Update()
+    CUIScriptWnd.Update(self)
+    if self.rendered_revision ~= revision then self:RenderApps() end
+    local now = time_global()
+    flx_pda_os_fx.update_desktop(self)
+    flx_pda_os_dashboard.update(self)
+    if flx_pda_os_glitch then flx_pda_os_glitch.update(self) end
+    if not self.next_refresh or now >= self.next_refresh then self:RefreshStatus() end
+end
+
+-- Menu-relative live bounds for cosmetic reveals; never Reset/rebuild the desktop.
+function motion_card_bounds(menu)
+    if not SINGLETON or not SINGLETON:IsShown() then return {} end
+    local origin=Frect():set(0,0,0,0);menu:GetAbsoluteRect(origin)
+    local result={}
+    for i,w in ipairs(SINGLETON.buttons) do
+        if w:IsShown() then
+            local rect=Frect():set(0,0,0,0);w:GetAbsoluteRect(rect)
+            result[i]={x=rect.x1-origin.x1,y=rect.y1-origin.y1,
+                width=rect.x2-rect.x1,height=rect.y2-rect.y1}
+        end
+    end
+    return result
+end

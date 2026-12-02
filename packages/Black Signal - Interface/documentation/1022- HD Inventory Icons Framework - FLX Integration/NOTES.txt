@@ -1,0 +1,21 @@
+HD Inventory Icons Framework selective integration for current GAMMA + SOTA 1.6.2.1 + GRIP 1.6
+Installed and enabled in active G.A.M.M.A profile as part of the FLX UI selection.
+Official source: https://www.moddb.com/mods/stalker-anomaly/addons/hd-inventory-icons-framework
+Official UPDATE 10 archive HD_Inventory_Icons_Framework.19.zip, 167914 bytes.
+Verified advertised MD5 815f7f12d4d7d287a586cecf841b41fa and ZIP CRC.
+
+Must win file conflicts over SOTA (particularly utils_ui.script). GRIP own indicators selected: disable mod418 Dynamic Icons Indicators. Its icon_overlayer_mcm.script is intentionally NOT included. Mags Redux/Barter absent: no unrelated patches.
+
+Selection:
+- Core official aaa_rax_icon_override_mcm and rax_icon_layers plus zz_hd_inventory_icons_patches marker.
+- GAMMA060 dynamic_eq_icon/fetch_item_icon/z_scale_equipped_guns: effective-source differences exclusively HD scale support.
+- utils_ui: latest SOTA main, with current GAMMA meat sorting helpers and AddChild method restored. Keeps SOTA FindChildIdByBestCondition(orElse) fallback, live ratios/grid spacing, latest tooltips/stats behavior. Do not replace with older framework060/080 utils_ui.
+- z_aaa_rax_icon_override_mcm and rotation: latest SOTA main unchanged (rotation identical current3DSS winner). Both already implement conditional HD support.
+- meat_spoiling: current ilrathCXV tooltip winner + only frozen icon axis scaling. Keeps public expiration state, timer, callbacks and tooltip integration.
+- SortingPlus: current winner + only FindFreeCell logical dimension scaling. Keeps current Highlight/UnHighlight/Update hooks and favorites positioning.
+
+Namespace marker is intentionally all comments in official package. Engine auto_load global missing lookup loads script into namespace, creating table BEFORE executing script content. Verified local xrServerEntities/script_engine.cpp auto_load/process_file_if_exists and script_storage.cpp file_header setfenv namespace wrapper. Thus marker is truthy at SOTA HD checks; not merely filename detection.
+
+Validation: tests/test_hd_framework.py, LuaJIT2.1 via lupa: 6 tests PASS. All11 scripts syntax compiled. Real extracted FindFreeCell tested scale1 rejected oversized item, scale4 logical2x1 fits, icon_override scale priority. Real merged meat functions tested earliest expiry, normal condition, fallback, AddChild preserves previous top. Engine namespace wrapper mocked and SOTA marker references checked. Hooks preserved;418 excluded.
+
+Limitations: no graphical/in-game test. After installation inspect inventory/equipped/drag/drop/trade/workshop attachments, favorites and frozen meat icons at target resolution. 1016 better stats parent handles separately. Framework no direct PDA1017 collision; parent checks final effective conflict map. Tests do not emulate complete engine UI startup.

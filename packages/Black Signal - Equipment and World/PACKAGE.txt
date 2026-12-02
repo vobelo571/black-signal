@@ -1,0 +1,13 @@
+Black Signal - Equipment and World
+
+Consolidated from:
+1018- FLX Zone Field Gear - Helmets Expansion
+1015- FLX NPC Arsenal
+1011- FLX Soft Rays HD and Gentle Weather
+1010- FLX Zone Field Gear
+
+Runtime files are byte-identical to the previous effective G.A.M.M.A profile.
+Only winning files are shipped. Disabled features remain archived.
+Internal script names and save keys are unchanged.
+Original documentation and attribution: documentation/
+Full source archive: D:\GAMMA\_work\black-signal-consolidation-20261121-021318\original-mods

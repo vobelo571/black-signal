@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	
+<!-- Player states -->
+	<string id="ui_inv_head_fire_wound_protection">
+		<text>БАЛЛИСТ. ЗАЩИТА: ГОЛОВА</text>
+	</string>
+	<string id="ui_inv_head_br_class_protection">
+		<text>КЛАСС БАЛЛИСТ. ЗАЩИТЫ: ГОЛОВА</text>
+	</string>
+	<string id="ui_inv_fire_wound_protection">
+		<text>БАЛЛИСТ. ЗАЩИТА: ТЕЛО</text>
+	</string>
+	<string id="ui_inv_br_class_protection">
+		<text>КЛАСС БАЛЛИСТ. ЗАЩИТЫ: ТЕЛО</text>
+	</string>
+	
+</string_table>

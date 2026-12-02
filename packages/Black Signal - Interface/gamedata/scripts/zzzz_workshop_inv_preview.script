@@ -1,0 +1,108 @@
+--[[
+	Workshop selected item: inventory icon instead of upgr_icon
+	Size = inv_grid * 100px * scale, aspect kept.
+--]]
+
+local CELL_PX       = 100
+local UPGRADE_SCALE = 0.17
+local REPAIR_SCALE  = 0.25
+
+local function grid_wh(sec)
+	local w = SYS_GetParam(2, sec, "inv_grid_width") or 1
+	local h = SYS_GetParam(2, sec, "inv_grid_height") or 1
+	return w, h
+end
+
+local function is_repair_wnd(self)
+	return self.CC and self.CC["inventory"] ~= nil
+end
+
+local function get_sel(self)
+	if self.sel_obj then
+		return self.sel_obj
+	end
+	local cc = self.CC
+	if not cc then return nil end
+	if cc["inventory"] and cc["inventory"].GetCell_Selected then
+		return cc["inventory"]:GetCell_Selected(true)
+	end
+	if cc.GetCell_Selected then
+		return cc:GetCell_Selected(true)
+	end
+	return nil
+end
+
+local function apply_inv_icon(self)
+	if not (self and self.itm_ico_r and self.itm_ico_temp_r) then
+		return
+	end
+
+	local obj = get_sel(self)
+	if not obj then
+		return
+	end
+
+	local sec = obj:section()
+	if not (sec and ini_sys:section_exist(sec)) then
+		return
+	end
+
+	utils_xml.set_icon(sec, nil, self.itm_ico_temp_r, self.itm_ico_r)
+
+	local temp = self.itm_ico_temp_r
+	local box  = self.itm_ico_r
+	if not (temp.GetWidth and box.SetWndSize) then
+		return
+	end
+
+	local gw, gh = grid_wh(sec)
+	local ratio_x = (utils_xml.screen_ratio and utils_xml.screen_ratio()) or 1
+	local scale = is_repair_wnd(self) and REPAIR_SCALE or UPGRADE_SCALE
+
+	local w = gw * CELL_PX * scale * ratio_x
+	local h = gh * CELL_PX * scale
+
+	local fw = temp:GetWidth() or 0
+	local fh = temp:GetHeight() or 0
+	local pos = temp:GetWndPos()
+	box:SetWndSize(vector2():set(w, h))
+	box:SetWndPos(vector2():set(
+		pos.x + (fw - w) * 0.5,
+		pos.y + (fh - h) * 0.5
+	))
+	box:Show(true)
+end
+
+local base_rep = ui_workshop.UIWorkshopRepair.ListPartScheme
+ui_workshop.UIWorkshopRepair.ListPartScheme = function(self)
+	base_rep(self)
+	apply_inv_icon(self)
+end
+
+local base_rep_click = ui_workshop.UIWorkshopRepair.OnInvListClicked
+if base_rep_click then
+	ui_workshop.UIWorkshopRepair.OnInvListClicked = function(self)
+		base_rep_click(self)
+		apply_inv_icon(self)
+	end
+end
+
+local base_up = ui_workshop.UIWorkshopUpgrade.ListUpgradeTree
+if base_up then
+	ui_workshop.UIWorkshopUpgrade.ListUpgradeTree = function(self)
+		base_up(self)
+		apply_inv_icon(self)
+	end
+end
+
+local base_up_click = ui_workshop.UIWorkshopUpgrade.OnInvListClicked
+if base_up_click then
+	ui_workshop.UIWorkshopUpgrade.OnInvListClicked = function(self)
+		base_up_click(self)
+		apply_inv_icon(self)
+	end
+end
+
+function on_game_start()
+	printf("[ws-preview] loaded")
+end

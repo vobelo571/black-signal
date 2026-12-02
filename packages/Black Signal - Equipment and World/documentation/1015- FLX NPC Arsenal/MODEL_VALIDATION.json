@@ -1,0 +1,4602 @@
+{
+  "version": "1.2.5",
+  "result": "AUDIT_COMPLETE_WITH_FINDINGS",
+  "game_launched": false,
+  "base_models": 367,
+  "scope_variants": 3599,
+  "base_models_passed": 367,
+  "total_sections": 3966,
+  "sections_with_findings": 28,
+  "issue_count": 43,
+  "issues": [
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "problem": "world: missing model reference"
+    },
+    {
+      "weapon": "wpn_ak12_marchf",
+      "base_model": false,
+      "problem": "hud: missing model reference"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_e0t2_magd",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_exps3",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_he510",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_lco1",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_march_f_shorty",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_march_f_shorty_alt",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_p1x42",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_t12",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_uh1_magd",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_ak74u_isg_uh2",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "hud: ('Missing motion resource', 'meshes/anomaly_weapons/hud_animation/grozatacogun_3dss.omf')"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_bore: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_hide: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_idle: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_idle_aim: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_idle_aim_moving: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_idle_aim_moving_crouch: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_idle_moving: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_idle_sprint: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_reload: item motion reload and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_reload_empty: item motion reload_empty and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_reload_misfire: item motion unjam and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_shots: item motion shoot and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_aug_merc_echo1",
+      "base_model": false,
+      "problem": "anm_show: item motion idle and idle fallback are missing"
+    },
+    {
+      "weapon": "wpn_grot_c79",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_cortex",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_e0t2_magd",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_echo1",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_gee36",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_mark8_rmr",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_razorhd",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_spec_alt",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_triji",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_uh1_magd",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_grot_uh2",
+      "base_model": false,
+      "problem": "hud: Missing model resource"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "problem": "world: missing model reference"
+    },
+    {
+      "weapon": "wpn_m4_ru556_rmr",
+      "base_model": false,
+      "problem": "hud: missing model reference"
+    },
+    {
+      "weapon": "wpn_protecta_nimble_0kp2",
+      "base_model": false,
+      "problem": "hud: OMF bones absent from model meshes/anomaly_weapons/hud_animation/wpn_striker_hud_animation_3dss.omf: ['lens']"
+    },
+    {
+      "weapon": "wpn_vintorez_n1_usp1",
+      "base_model": false,
+      "problem": "hud: OMF bones absent from model meshes/anomaly_weapons/hud_animation/wpn_val_gun_motions_3dss_new.omf: ['laser_mount']"
+    },
+    {
+      "weapon": "wpn_vintorez_nimble_usp1",
+      "base_model": false,
+      "problem": "hud: OMF bones absent from model meshes/anomaly_weapons/hud_animation/wpn_val_gun_motions_3dss_new.omf: ['laser_mount']"
+    },
+    {
+      "weapon": "wpn_vintorez_usp1",
+      "base_model": false,
+      "problem": "hud: OMF bones absent from model meshes/anomaly_weapons/hud_animation/wpn_val_gun_motions_3dss_new.omf: ['laser_mount']"
+    }
+  ],
+  "safe_base_fallbacks": 28,
+  "unprotected_findings": [],
+  "unique_models": 3952,
+  "unique_motion_resources": 764,
+  "geometry_parts": 67269,
+  "motion_tracks": 554426,
+  "vertices_checked": 203212478,
+  "vertex_bone_links_checked": 246521023,
+  "geometry_numeric_findings": {
+    "meshes/dynamics/weapons/wpn_ak104_alfa/wpn_ak104_alfa_world.ogf": [
+      {
+        "part": 3508,
+        "vertices": 2324,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 3509,
+        "vertices": 19034,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      },
+      {
+        "part": 3518,
+        "vertices": 2805,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak104_alfa/wpn_ak104_alfa_bravo_hud.ogf": [
+      {
+        "part": 3730,
+        "vertices": 2324,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 3731,
+        "vertices": 19034,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      },
+      {
+        "part": 3747,
+        "vertices": 2805,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak12_custom/wpn_ak12_custom_deltapoint_hud.ogf": [
+      {
+        "part": 6907,
+        "vertices": 1913,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak5c_isg/wpn_ak5c_isg_deltapoint_hud.ogf": [
+      {
+        "part": 8867,
+        "vertices": 1913,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_hud.ogf": [
+      {
+        "part": 10130,
+        "vertices": 17143,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1p29_hud.ogf": [
+      {
+        "part": 10148,
+        "vertices": 17138,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1p76_hud.ogf": [
+      {
+        "part": 10170,
+        "vertices": 17139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1p78gs_hud.ogf": [
+      {
+        "part": 10183,
+        "vertices": 17138,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1pn93_hud.ogf": [
+      {
+        "part": 10205,
+        "vertices": 17139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1pn93n2_1gs_hud.ogf": [
+      {
+        "part": 10219,
+        "vertices": 17138,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_ekp8_02_hud.ogf": [
+      {
+        "part": 10241,
+        "vertices": 17139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_kobra_hud.ogf": [
+      {
+        "part": 10257,
+        "vertices": 17139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_okp_hud.ogf": [
+      {
+        "part": 10277,
+        "vertices": 17139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_pka_hud.ogf": [
+      {
+        "part": 10293,
+        "vertices": 17139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_pso2_hud.ogf": [
+      {
+        "part": 10320,
+        "vertices": 17139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 10324,
+        "vertices": 20207,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_usp1_hud.ogf": [
+      {
+        "part": 10329,
+        "vertices": 17139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_world.ogf": [
+      {
+        "part": 12628,
+        "vertices": 9069,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_hud.ogf": [
+      {
+        "part": 12636,
+        "vertices": 9066,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1p29_hud.ogf": [
+      {
+        "part": 12638,
+        "vertices": 9066,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1p76_hud.ogf": [
+      {
+        "part": 12653,
+        "vertices": 9069,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1p78gs_hud.ogf": [
+      {
+        "part": 12663,
+        "vertices": 9066,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1pn93_hud.ogf": [
+      {
+        "part": 12670,
+        "vertices": 9066,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1pn93n2_1gs_hud.ogf": [
+      {
+        "part": 12678,
+        "vertices": 9066,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_ekp8_02_hud.ogf": [
+      {
+        "part": 12687,
+        "vertices": 9069,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_kobra_hud.ogf": [
+      {
+        "part": 12695,
+        "vertices": 9069,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_okp_hud.ogf": [
+      {
+        "part": 12700,
+        "vertices": 9069,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_pka_hud.ogf": [
+      {
+        "part": 12713,
+        "vertices": 9069,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_pso2_hud.ogf": [
+      {
+        "part": 12722,
+        "vertices": 9066,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 12724,
+        "vertices": 20139,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_usp1_hud.ogf": [
+      {
+        "part": 12732,
+        "vertices": 9066,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74u_isg/wpn_ak74u_isg_deltapoint_hud.ogf": [
+      {
+        "part": 12955,
+        "vertices": 1913,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74u_n1/wpn_ak74u_n1_pso2_hud.ogf": [
+      {
+        "part": 14206,
+        "vertices": 20068,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ak74u_tac/wpn_ak74u_tac_kashtan_rmr_hud.ogf": [
+      {
+        "part": 14614,
+        "vertices": 18341,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_amb17/wpn_amb17_e0t2_hud.ogf": [
+      {
+        "part": 17781,
+        "vertices": 8306,
+        "nonfinite_components": {
+          "normal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_amb17/wpn_amb17_hco_hud.ogf": [
+      {
+        "part": 17894,
+        "vertices": 5166,
+        "nonfinite_components": {
+          "normal": 2,
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_amb17/wpn_amb17_leupold_hud.ogf": [
+      {
+        "part": 17927,
+        "vertices": 5166,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_aps/wpn_aps.ogf": [
+      {
+        "part": 18185,
+        "vertices": 561,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_ash12/wpn_ash12.ogf": [
+      {
+        "part": 18651,
+        "vertices": 5176,
+        "nonfinite_components": {
+          "binormal": 9
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_shak12/wpn_shak12.ogf": [
+      {
+        "part": 18832,
+        "vertices": 4768,
+        "nonfinite_components": {
+          "tangent": 6,
+          "binormal": 12
+        }
+      },
+      {
+        "part": 18833,
+        "vertices": 15664,
+        "nonfinite_components": {
+          "tangent": 66,
+          "binormal": 369
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_aug_a3/wpn_aug_a3_acog_hud.ogf": [
+      {
+        "part": 19353,
+        "vertices": 3360,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_beretta92fs/wpn_beretta92fs.ogf": [
+      {
+        "part": 20915,
+        "vertices": 3926,
+        "nonfinite_components": {
+          "tangent": 9,
+          "binormal": 21
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_beretta92fs/wpn_beretta92fs_sk1.ogf": [
+      {
+        "part": 20928,
+        "vertices": 4903,
+        "nonfinite_components": {
+          "tangent": 12,
+          "binormal": 12
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_cz75/wpn_cz75_auto.ogf": [
+      {
+        "part": 22150,
+        "vertices": 5776,
+        "nonfinite_components": {
+          "tangent": 1584,
+          "binormal": 1584
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_cz75/wpn_cz75_auto_hud.ogf": [
+      {
+        "part": 22152,
+        "vertices": 6785,
+        "nonfinite_components": {
+          "tangent": 1674,
+          "binormal": 1674
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr.ogf": [
+      {
+        "part": 22293,
+        "vertices": 1508,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22294,
+        "vertices": 18981,
+        "nonfinite_components": {
+          "binormal": 18
+        }
+      },
+      {
+        "part": 22295,
+        "vertices": 3514,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 22296,
+        "vertices": 4994,
+        "nonfinite_components": {
+          "binormal": 20
+        }
+      },
+      {
+        "part": 22297,
+        "vertices": 3814,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 22298,
+        "vertices": 2764,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22299,
+        "vertices": 9741,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22300,
+        "vertices": 3431,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 22301,
+        "vertices": 4549,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22303,
+        "vertices": 3560,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22304,
+        "vertices": 18059,
+        "nonfinite_components": {
+          "binormal": 33
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_ac10632.ogf": [
+      {
+        "part": 22320,
+        "vertices": 9603,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22321,
+        "vertices": 18087,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22323,
+        "vertices": 1256,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22324,
+        "vertices": 4501,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22327,
+        "vertices": 1508,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22328,
+        "vertices": 2760,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22329,
+        "vertices": 3489,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22331,
+        "vertices": 18857,
+        "nonfinite_components": {
+          "binormal": 21
+        }
+      },
+      {
+        "part": 22332,
+        "vertices": 3562,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22333,
+        "vertices": 4969,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_acog.ogf": [
+      {
+        "part": 22351,
+        "vertices": 2762,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22352,
+        "vertices": 18100,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22354,
+        "vertices": 9619,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22355,
+        "vertices": 4494,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22356,
+        "vertices": 2396,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22357,
+        "vertices": 14612,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22360,
+        "vertices": 3572,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22361,
+        "vertices": 3471,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22362,
+        "vertices": 18852,
+        "nonfinite_components": {
+          "binormal": 17
+        }
+      },
+      {
+        "part": 22363,
+        "vertices": 4943,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 22364,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_aimpoint.ogf": [
+      {
+        "part": 22385,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22386,
+        "vertices": 4936,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 22387,
+        "vertices": 18881,
+        "nonfinite_components": {
+          "binormal": 18
+        }
+      },
+      {
+        "part": 22388,
+        "vertices": 2766,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22389,
+        "vertices": 18071,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22391,
+        "vertices": 9637,
+        "nonfinite_components": {
+          "binormal": 8
+        }
+      },
+      {
+        "part": 22392,
+        "vertices": 4493,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22394,
+        "vertices": 3570,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22396,
+        "vertices": 3491,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr.ogf": [
+      {
+        "part": 22417,
+        "vertices": 1508,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22418,
+        "vertices": 18981,
+        "nonfinite_components": {
+          "binormal": 18
+        }
+      },
+      {
+        "part": 22419,
+        "vertices": 3514,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 22420,
+        "vertices": 4994,
+        "nonfinite_components": {
+          "binormal": 20
+        }
+      },
+      {
+        "part": 22421,
+        "vertices": 3814,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 22422,
+        "vertices": 2764,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22423,
+        "vertices": 9741,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22424,
+        "vertices": 3431,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 22425,
+        "vertices": 4549,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22427,
+        "vertices": 3560,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22428,
+        "vertices": 18059,
+        "nonfinite_components": {
+          "binormal": 33
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_ac10632.ogf": [
+      {
+        "part": 22449,
+        "vertices": 9603,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22450,
+        "vertices": 18087,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22452,
+        "vertices": 1256,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22453,
+        "vertices": 4501,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22456,
+        "vertices": 1508,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22457,
+        "vertices": 2760,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22458,
+        "vertices": 3489,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22460,
+        "vertices": 18857,
+        "nonfinite_components": {
+          "binormal": 21
+        }
+      },
+      {
+        "part": 22461,
+        "vertices": 3562,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22462,
+        "vertices": 4969,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_acog.ogf": [
+      {
+        "part": 22486,
+        "vertices": 2762,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22487,
+        "vertices": 18100,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22489,
+        "vertices": 9619,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22490,
+        "vertices": 4494,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22491,
+        "vertices": 2396,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22492,
+        "vertices": 14612,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22495,
+        "vertices": 3572,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22496,
+        "vertices": 3471,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22497,
+        "vertices": 18852,
+        "nonfinite_components": {
+          "binormal": 17
+        }
+      },
+      {
+        "part": 22498,
+        "vertices": 4943,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 22499,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_aimpoint.ogf": [
+      {
+        "part": 22527,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22528,
+        "vertices": 4936,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 22529,
+        "vertices": 18881,
+        "nonfinite_components": {
+          "binormal": 18
+        }
+      },
+      {
+        "part": 22530,
+        "vertices": 2766,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22531,
+        "vertices": 18071,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22533,
+        "vertices": 9637,
+        "nonfinite_components": {
+          "binormal": 8
+        }
+      },
+      {
+        "part": 22534,
+        "vertices": 4493,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22536,
+        "vertices": 3570,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22538,
+        "vertices": 3491,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_c-more.ogf": [
+      {
+        "part": 22564,
+        "vertices": 9605,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      },
+      {
+        "part": 22565,
+        "vertices": 18106,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 22568,
+        "vertices": 6773,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22570,
+        "vertices": 1498,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22571,
+        "vertices": 2762,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22572,
+        "vertices": 3462,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22574,
+        "vertices": 3559,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22576,
+        "vertices": 18856,
+        "nonfinite_components": {
+          "binormal": 21
+        }
+      },
+      {
+        "part": 22577,
+        "vertices": 4937,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_compm4s.ogf": [
+      {
+        "part": 22601,
+        "vertices": 18744,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 22602,
+        "vertices": 2756,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22603,
+        "vertices": 18121,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 22605,
+        "vertices": 7685,
+        "nonfinite_components": {
+          "binormal": 8
+        }
+      },
+      {
+        "part": 22607,
+        "vertices": 9729,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      },
+      {
+        "part": 22608,
+        "vertices": 4494,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22609,
+        "vertices": 3558,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 22610,
+        "vertices": 3623,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22611,
+        "vertices": 5005,
+        "nonfinite_components": {
+          "binormal": 17
+        }
+      },
+      {
+        "part": 22612,
+        "vertices": 1517,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_e0t2.ogf": [
+      {
+        "part": 22664,
+        "vertices": 1518,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22665,
+        "vertices": 4936,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 22666,
+        "vertices": 18821,
+        "nonfinite_components": {
+          "binormal": 20
+        }
+      },
+      {
+        "part": 22667,
+        "vertices": 2766,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22668,
+        "vertices": 18062,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22670,
+        "vertices": 9641,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22671,
+        "vertices": 4499,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22672,
+        "vertices": 1542,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22674,
+        "vertices": 3566,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22675,
+        "vertices": 3479,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22676,
+        "vertices": 20324,
+        "nonfinite_components": {
+          "binormal": 11
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_ekp8_18.ogf": [
+      {
+        "part": 22727,
+        "vertices": 4973,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 22728,
+        "vertices": 18831,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 22729,
+        "vertices": 2764,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22730,
+        "vertices": 18139,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 22732,
+        "vertices": 6652,
+        "nonfinite_components": {
+          "binormal": 12
+        }
+      },
+      {
+        "part": 22734,
+        "vertices": 9648,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22735,
+        "vertices": 4503,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22736,
+        "vertices": 1506,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22737,
+        "vertices": 3543,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22739,
+        "vertices": 3475,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_eot.ogf": [
+      {
+        "part": 22763,
+        "vertices": 9641,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22764,
+        "vertices": 18123,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22766,
+        "vertices": 4497,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22768,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22769,
+        "vertices": 2764,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22770,
+        "vertices": 3483,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22771,
+        "vertices": 2458,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22772,
+        "vertices": 3581,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22773,
+        "vertices": 18823,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 22775,
+        "vertices": 4953,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_leupold.ogf": [
+      {
+        "part": 22874,
+        "vertices": 3532,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 22876,
+        "vertices": 4934,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 22877,
+        "vertices": 1318,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22878,
+        "vertices": 8532,
+        "nonfinite_components": {
+          "binormal": 41
+        }
+      },
+      {
+        "part": 22879,
+        "vertices": 3544,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22880,
+        "vertices": 2289,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 22882,
+        "vertices": 9665,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22883,
+        "vertices": 18774,
+        "nonfinite_components": {
+          "binormal": 25
+        }
+      },
+      {
+        "part": 22884,
+        "vertices": 6980,
+        "nonfinite_components": {
+          "binormal": 34
+        }
+      },
+      {
+        "part": 22885,
+        "vertices": 2808,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 22886,
+        "vertices": 18118,
+        "nonfinite_components": {
+          "binormal": 17
+        }
+      },
+      {
+        "part": 22890,
+        "vertices": 1886,
+        "nonfinite_components": {
+          "binormal": 8
+        }
+      },
+      {
+        "part": 22891,
+        "vertices": 1524,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_marchf.ogf": [
+      {
+        "part": 22920,
+        "vertices": 4426,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22921,
+        "vertices": 2808,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 22922,
+        "vertices": 18064,
+        "nonfinite_components": {
+          "binormal": 20
+        }
+      },
+      {
+        "part": 22927,
+        "vertices": 18941,
+        "nonfinite_components": {
+          "binormal": 30
+        }
+      },
+      {
+        "part": 22928,
+        "vertices": 8721,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 22929,
+        "vertices": 4983,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 22931,
+        "vertices": 3532,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 22932,
+        "vertices": 3508,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 22933,
+        "vertices": 1937,
+        "nonfinite_components": {
+          "binormal": 9
+        }
+      },
+      {
+        "part": 22934,
+        "vertices": 9639,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 22935,
+        "vertices": 2281,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22936,
+        "vertices": 1525,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_mepro.ogf": [
+      {
+        "part": 22995,
+        "vertices": 9633,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 22996,
+        "vertices": 18096,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 22999,
+        "vertices": 4494,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 23001,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 23002,
+        "vertices": 2762,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 23003,
+        "vertices": 3584,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 23004,
+        "vertices": 3471,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 23005,
+        "vertices": 5968,
+        "nonfinite_components": {
+          "binormal": 9
+        }
+      },
+      {
+        "part": 23006,
+        "vertices": 4943,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 23007,
+        "vertices": 18873,
+        "nonfinite_components": {
+          "binormal": 17
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_point_aimpro.ogf": [
+      {
+        "part": 23078,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 23079,
+        "vertices": 4949,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 23080,
+        "vertices": 18880,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 23081,
+        "vertices": 2764,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 23082,
+        "vertices": 18099,
+        "nonfinite_components": {
+          "binormal": 13
+        }
+      },
+      {
+        "part": 23085,
+        "vertices": 9635,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 23086,
+        "vertices": 4499,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 23087,
+        "vertices": 3579,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 23088,
+        "vertices": 3493,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 23090,
+        "vertices": 15410,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_specter.ogf": [
+      {
+        "part": 23141,
+        "vertices": 9658,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      },
+      {
+        "part": 23142,
+        "vertices": 18125,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 23146,
+        "vertices": 4474,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 23147,
+        "vertices": 1532,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 23148,
+        "vertices": 2750,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 23149,
+        "vertices": 3553,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 23150,
+        "vertices": 3579,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 23151,
+        "vertices": 18749,
+        "nonfinite_components": {
+          "binormal": 25
+        }
+      },
+      {
+        "part": 23152,
+        "vertices": 4967,
+        "nonfinite_components": {
+          "binormal": 18
+        }
+      },
+      {
+        "part": 23153,
+        "vertices": 22867,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_c-more.ogf": [
+      {
+        "part": 24114,
+        "vertices": 9605,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      },
+      {
+        "part": 24115,
+        "vertices": 18106,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 24118,
+        "vertices": 6773,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24120,
+        "vertices": 1498,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24121,
+        "vertices": 2762,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24122,
+        "vertices": 3462,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24124,
+        "vertices": 3559,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24126,
+        "vertices": 18856,
+        "nonfinite_components": {
+          "binormal": 21
+        }
+      },
+      {
+        "part": 24127,
+        "vertices": 4937,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_compm4s.ogf": [
+      {
+        "part": 24147,
+        "vertices": 18744,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 24148,
+        "vertices": 2756,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24149,
+        "vertices": 18121,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 24151,
+        "vertices": 7685,
+        "nonfinite_components": {
+          "binormal": 8
+        }
+      },
+      {
+        "part": 24153,
+        "vertices": 9729,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      },
+      {
+        "part": 24154,
+        "vertices": 4494,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24155,
+        "vertices": 3558,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 24156,
+        "vertices": 3623,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24157,
+        "vertices": 5005,
+        "nonfinite_components": {
+          "binormal": 17
+        }
+      },
+      {
+        "part": 24158,
+        "vertices": 1517,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_e0t2.ogf": [
+      {
+        "part": 24178,
+        "vertices": 1518,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24179,
+        "vertices": 4936,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 24180,
+        "vertices": 18821,
+        "nonfinite_components": {
+          "binormal": 20
+        }
+      },
+      {
+        "part": 24181,
+        "vertices": 2766,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24182,
+        "vertices": 18062,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 24184,
+        "vertices": 9641,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 24185,
+        "vertices": 4499,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24186,
+        "vertices": 1542,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24188,
+        "vertices": 3566,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24189,
+        "vertices": 3479,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24190,
+        "vertices": 20324,
+        "nonfinite_components": {
+          "binormal": 11
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_ekp8_18.ogf": [
+      {
+        "part": 24209,
+        "vertices": 4973,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 24210,
+        "vertices": 18831,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 24211,
+        "vertices": 2764,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24212,
+        "vertices": 18139,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 24214,
+        "vertices": 6652,
+        "nonfinite_components": {
+          "binormal": 12
+        }
+      },
+      {
+        "part": 24216,
+        "vertices": 9648,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24217,
+        "vertices": 4503,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24218,
+        "vertices": 1506,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24219,
+        "vertices": 3543,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24221,
+        "vertices": 3475,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_eot.ogf": [
+      {
+        "part": 24240,
+        "vertices": 9641,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 24241,
+        "vertices": 18123,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 24243,
+        "vertices": 4497,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24245,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24246,
+        "vertices": 2764,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24247,
+        "vertices": 3483,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24248,
+        "vertices": 2458,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24249,
+        "vertices": 3581,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24250,
+        "vertices": 18823,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 24252,
+        "vertices": 4953,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_leupold.ogf": [
+      {
+        "part": 24272,
+        "vertices": 3532,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 24274,
+        "vertices": 4934,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 24275,
+        "vertices": 1318,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24276,
+        "vertices": 8532,
+        "nonfinite_components": {
+          "binormal": 41
+        }
+      },
+      {
+        "part": 24277,
+        "vertices": 3544,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24278,
+        "vertices": 2289,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24280,
+        "vertices": 9665,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 24281,
+        "vertices": 18774,
+        "nonfinite_components": {
+          "binormal": 25
+        }
+      },
+      {
+        "part": 24282,
+        "vertices": 6980,
+        "nonfinite_components": {
+          "binormal": 34
+        }
+      },
+      {
+        "part": 24283,
+        "vertices": 2808,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 24284,
+        "vertices": 18118,
+        "nonfinite_components": {
+          "binormal": 17
+        }
+      },
+      {
+        "part": 24288,
+        "vertices": 1886,
+        "nonfinite_components": {
+          "binormal": 8
+        }
+      },
+      {
+        "part": 24289,
+        "vertices": 1524,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_marchf.ogf": [
+      {
+        "part": 24310,
+        "vertices": 4426,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24311,
+        "vertices": 2808,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 24312,
+        "vertices": 18064,
+        "nonfinite_components": {
+          "binormal": 20
+        }
+      },
+      {
+        "part": 24317,
+        "vertices": 18941,
+        "nonfinite_components": {
+          "binormal": 30
+        }
+      },
+      {
+        "part": 24318,
+        "vertices": 8721,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24319,
+        "vertices": 4983,
+        "nonfinite_components": {
+          "binormal": 19
+        }
+      },
+      {
+        "part": 24321,
+        "vertices": 3532,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 24322,
+        "vertices": 3508,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24323,
+        "vertices": 1937,
+        "nonfinite_components": {
+          "binormal": 9
+        }
+      },
+      {
+        "part": 24324,
+        "vertices": 9639,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 24325,
+        "vertices": 2281,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 24326,
+        "vertices": 1525,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_mepro.ogf": [
+      {
+        "part": 24347,
+        "vertices": 9633,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 24348,
+        "vertices": 18096,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 24351,
+        "vertices": 4494,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24353,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24354,
+        "vertices": 2762,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24355,
+        "vertices": 3584,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24356,
+        "vertices": 3471,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24357,
+        "vertices": 5968,
+        "nonfinite_components": {
+          "binormal": 9
+        }
+      },
+      {
+        "part": 24358,
+        "vertices": 4943,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 24359,
+        "vertices": 18873,
+        "nonfinite_components": {
+          "binormal": 17
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_point_aimpro.ogf": [
+      {
+        "part": 24379,
+        "vertices": 1510,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24380,
+        "vertices": 4949,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 24381,
+        "vertices": 18880,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 24382,
+        "vertices": 2764,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24383,
+        "vertices": 18099,
+        "nonfinite_components": {
+          "binormal": 13
+        }
+      },
+      {
+        "part": 24386,
+        "vertices": 9635,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 24387,
+        "vertices": 4499,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24388,
+        "vertices": 3579,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24389,
+        "vertices": 3493,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24391,
+        "vertices": 15410,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_specter.ogf": [
+      {
+        "part": 24411,
+        "vertices": 9658,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      },
+      {
+        "part": 24412,
+        "vertices": 18125,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 24416,
+        "vertices": 4474,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 24417,
+        "vertices": 1532,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 24418,
+        "vertices": 2750,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 24419,
+        "vertices": 3553,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 24420,
+        "vertices": 3579,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 24421,
+        "vertices": 18749,
+        "nonfinite_components": {
+          "binormal": 25
+        }
+      },
+      {
+        "part": 24422,
+        "vertices": 4967,
+        "nonfinite_components": {
+          "binormal": 18
+        }
+      },
+      {
+        "part": 24423,
+        "vertices": 22867,
+        "nonfinite_components": {
+          "binormal": 6
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_famas/wpn_famas3_acog.ogf": [
+      {
+        "part": 26640,
+        "vertices": 3249,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_famas/wpn_famas3_acog_hud.ogf": [
+      {
+        "part": 26650,
+        "vertices": 3360,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_fnp45/wpn_fnp45.ogf": [
+      {
+        "part": 27210,
+        "vertices": 4379,
+        "nonfinite_components": {
+          "tangent": 6,
+          "binormal": 6
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_fnp45/wpn_fnp45_hud.ogf": [
+      {
+        "part": 27212,
+        "vertices": 4628,
+        "nonfinite_components": {
+          "tangent": 6,
+          "binormal": 6
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_fnp45/wpn_fnx45_sk1.ogf": [
+      {
+        "part": 27216,
+        "vertices": 8212,
+        "nonfinite_components": {
+          "tangent": 27,
+          "binormal": 42
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_g43/wpn_g43.ogf": [
+      {
+        "part": 29603,
+        "vertices": 9759,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_glock/wpn_glock.ogf": [
+      {
+        "part": 29607,
+        "vertices": 6078,
+        "nonfinite_components": {
+          "tangent": 60,
+          "binormal": 70
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_glock/wpn_glock_sk2.ogf": [
+      {
+        "part": 29868,
+        "vertices": 8638,
+        "nonfinite_components": {
+          "tangent": 60,
+          "binormal": 168
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_groza/wpn_groza_nimble_c-more_hud.ogf": [
+      {
+        "part": 32573,
+        "vertices": 770,
+        "nonfinite_components": {
+          "normal": 1,
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_groza/wpn_groza_nimble_aimpointpro_hud.ogf": [
+      {
+        "part": 32978,
+        "vertices": 770,
+        "nonfinite_components": {
+          "normal": 1,
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_hk416/wpn_hk416_acog.ogf": [
+      {
+        "part": 33633,
+        "vertices": 3251,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_kriss_vector/wpn_kriss_vector.ogf": [
+      {
+        "part": 35253,
+        "vertices": 9548,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 35255,
+        "vertices": 3375,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 35256,
+        "vertices": 618,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 35257,
+        "vertices": 2466,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      },
+      {
+        "part": 35259,
+        "vertices": 11814,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 35262,
+        "vertices": 1926,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 35264,
+        "vertices": 9560,
+        "nonfinite_components": {
+          "binormal": 20
+        }
+      },
+      {
+        "part": 35265,
+        "vertices": 5030,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_m16/wpn_m16_acog_hud.ogf": [
+      {
+        "part": 38131,
+        "vertices": 3365,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_m4/wpn_m4_acog.ogf": [
+      {
+        "part": 38466,
+        "vertices": 3247,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_m4/wpn_m4_acog_hud.ogf": [
+      {
+        "part": 38475,
+        "vertices": 3365,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_m60/wpn_m60.ogf": [
+      {
+        "part": 41107,
+        "vertices": 1798,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_m14/wpn_mk14_barska_hud.ogf": [
+      {
+        "part": 41212,
+        "vertices": 17109,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_m14/wpn_mk14_c-more_hud.ogf": [
+      {
+        "part": 41229,
+        "vertices": 17109,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_mp412/wpn_mp412.ogf": [
+      {
+        "part": 44438,
+        "vertices": 2667,
+        "nonfinite_components": {
+          "tangent": 15,
+          "binormal": 33
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_mp5/wpn_mp5.ogf": [
+      {
+        "part": 44545,
+        "vertices": 9014,
+        "nonfinite_components": {
+          "uv": 96
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_0kp2_hud.ogf": [
+      {
+        "part": 48530,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "normal": 1,
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_c-more_hud.ogf": [
+      {
+        "part": 48587,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "normal": 1,
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_ekp8_18_hud.ogf": [
+      {
+        "part": 48730,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_lco1_hud.ogf": [
+      {
+        "part": 48764,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_mepro_hud.ogf": [
+      {
+        "part": 48782,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "normal": 1,
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_p1x42_hud.ogf": [
+      {
+        "part": 48821,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_pk6_hud.ogf": [
+      {
+        "part": 48839,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_specter_hud.ogf": [
+      {
+        "part": 48902,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_tac30_hud.ogf": [
+      {
+        "part": 48943,
+        "vertices": 5262,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr.ogf": [
+      {
+        "part": 48998,
+        "vertices": 64931,
+        "nonfinite_components": {
+          "binormal": 507
+        }
+      },
+      {
+        "part": 49000,
+        "vertices": 3476,
+        "nonfinite_components": {
+          "binormal": 12
+        }
+      },
+      {
+        "part": 49001,
+        "vertices": 3773,
+        "nonfinite_components": {
+          "binormal": 22
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_acog.ogf": [
+      {
+        "part": 49014,
+        "vertices": 3456,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 49015,
+        "vertices": 2511,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49017,
+        "vertices": 3752,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 49018,
+        "vertices": 15145,
+        "nonfinite_components": {
+          "binormal": 11
+        }
+      },
+      {
+        "part": 49019,
+        "vertices": 2933,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49020,
+        "vertices": 64662,
+        "nonfinite_components": {
+          "binormal": 496
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_h1h.ogf": [
+      {
+        "part": 49051,
+        "vertices": 64653,
+        "nonfinite_components": {
+          "binormal": 496
+        }
+      },
+      {
+        "part": 49053,
+        "vertices": 2931,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49056,
+        "vertices": 5759,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      },
+      {
+        "part": 49058,
+        "vertices": 3435,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 49059,
+        "vertices": 3752,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_e0t2.ogf": [
+      {
+        "part": 49074,
+        "vertices": 2931,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49077,
+        "vertices": 3783,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 49078,
+        "vertices": 19678,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49079,
+        "vertices": 3433,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      },
+      {
+        "part": 49080,
+        "vertices": 64625,
+        "nonfinite_components": {
+          "binormal": 493
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_ekp8_18.ogf": [
+      {
+        "part": 49114,
+        "vertices": 64636,
+        "nonfinite_components": {
+          "binormal": 492
+        }
+      },
+      {
+        "part": 49117,
+        "vertices": 2931,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49119,
+        "vertices": 3779,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 49120,
+        "vertices": 6562,
+        "nonfinite_components": {
+          "binormal": 9
+        }
+      },
+      {
+        "part": 49121,
+        "vertices": 3436,
+        "nonfinite_components": {
+          "binormal": 14
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_eot553.ogf": [
+      {
+        "part": 49135,
+        "vertices": 64690,
+        "nonfinite_components": {
+          "binormal": 489
+        }
+      },
+      {
+        "part": 49136,
+        "vertices": 2931,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49140,
+        "vertices": 3434,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 49141,
+        "vertices": 3773,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 49142,
+        "vertices": 9197,
+        "nonfinite_components": {
+          "binormal": 7
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_kemper.ogf": [
+      {
+        "part": 49172,
+        "vertices": 64692,
+        "nonfinite_components": {
+          "binormal": 496
+        }
+      },
+      {
+        "part": 49174,
+        "vertices": 2933,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 49176,
+        "vertices": 7152,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49177,
+        "vertices": 3435,
+        "nonfinite_components": {
+          "binormal": 13
+        }
+      },
+      {
+        "part": 49178,
+        "vertices": 3777,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_mepro.ogf": [
+      {
+        "part": 49193,
+        "vertices": 3441,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 49194,
+        "vertices": 6122,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 49196,
+        "vertices": 3779,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 49198,
+        "vertices": 2931,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 49199,
+        "vertices": 64776,
+        "nonfinite_components": {
+          "binormal": 516
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_aimpoint_pro.ogf": [
+      {
+        "part": 49241,
+        "vertices": 64755,
+        "nonfinite_components": {
+          "binormal": 510
+        }
+      },
+      {
+        "part": 49244,
+        "vertices": 2931,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49246,
+        "vertices": 3775,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 49247,
+        "vertices": 15414,
+        "nonfinite_components": {
+          "binormal": 5
+        }
+      },
+      {
+        "part": 49249,
+        "vertices": 3441,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_specter.ogf": [
+      {
+        "part": 49298,
+        "vertices": 3441,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      },
+      {
+        "part": 49299,
+        "vertices": 23422,
+        "nonfinite_components": {
+          "binormal": 10
+        }
+      },
+      {
+        "part": 49301,
+        "vertices": 3777,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 49303,
+        "vertices": 2931,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49304,
+        "vertices": 64651,
+        "nonfinite_components": {
+          "binormal": 507
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_susat.ogf": [
+      {
+        "part": 49321,
+        "vertices": 64700,
+        "nonfinite_components": {
+          "binormal": 498
+        }
+      },
+      {
+        "part": 49324,
+        "vertices": 2931,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      },
+      {
+        "part": 49325,
+        "vertices": 2834,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      },
+      {
+        "part": 49326,
+        "vertices": 3787,
+        "nonfinite_components": {
+          "binormal": 15
+        }
+      },
+      {
+        "part": 49328,
+        "vertices": 1654,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 49329,
+        "vertices": 3441,
+        "nonfinite_components": {
+          "binormal": 16
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_remington700/wpn_remington700_mod_x_gen3_world.ogf": [
+      {
+        "part": 49635,
+        "vertices": 1908,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_rpg7/wpn_rpg7.ogf": [
+      {
+        "part": 50170,
+        "vertices": 10167,
+        "nonfinite_components": {
+          "uv": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_rpg7/wpn_rpg7_hud.ogf": [
+      {
+        "part": 50172,
+        "vertices": 8813,
+        "nonfinite_components": {
+          "uv": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_rpg7/wpn_rpg7_pgo_hud.ogf": [
+      {
+        "part": 50175,
+        "vertices": 8813,
+        "nonfinite_components": {
+          "uv": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_rpk74_16/wpn_rpk74_16_leupold_hud.ogf": [
+      {
+        "part": 51231,
+        "vertices": 3792,
+        "nonfinite_components": {
+          "normal": 1,
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_black/wpn_scar_siber_black_mark8_rmr_hud.ogf": [
+      {
+        "part": 54727,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_black/wpn_scar_siber_black_spec_alt_hud.ogf": [
+      {
+        "part": 54784,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_black/wpn_scar_siber_black_trijicon_rmr_hud.ogf": [
+      {
+        "part": 54824,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1_black/wpn_scar_siber_m1_black_mark8_rmr_hud.ogf": [
+      {
+        "part": 55013,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1_black/wpn_scar_siber_m1_black_spec_alt_hud.ogf": [
+      {
+        "part": 55066,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1_black/wpn_scar_siber_m1_black_trijicon_rmr_hud.ogf": [
+      {
+        "part": 55101,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1/wpn_scar_siber_m1_mark8_rmr_hud.ogf": [
+      {
+        "part": 55189,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1/wpn_scar_siber_m1_spec_alt_hud.ogf": [
+      {
+        "part": 55242,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1/wpn_scar_siber_m1_trijicon_rmr_hud.ogf": [
+      {
+        "part": 55277,
+        "vertices": 1326,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_sig550_custom/wpn_sig550_sk1_gauss_hud.ogf": [
+      {
+        "part": 56280,
+        "vertices": 770,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_sig550_custom/wpn_sig550_sk1_gee36_hud.ogf": [
+      {
+        "part": 56305,
+        "vertices": 770,
+        "nonfinite_components": {
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_sks_tac/wpn_sks_tac_deltapoint_hud.ogf": [
+      {
+        "part": 57055,
+        "vertices": 1913,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_sks_tac/wpn_sks_tac_pso1m21_hud.ogf": [
+      {
+        "part": 57211,
+        "vertices": 20152,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_sks_tac/wpn_sks_tac_pso2_hud.ogf": [
+      {
+        "part": 57225,
+        "vertices": 20124,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_svds/wpn_svds_world.ogf": [
+      {
+        "part": 58826,
+        "vertices": 12643,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      },
+      {
+        "part": 58827,
+        "vertices": 7723,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_svu/wpn_svu_sk1_hud.ogf": [
+      {
+        "part": 59599,
+        "vertices": 6937,
+        "nonfinite_components": {
+          "tangent": 12,
+          "binormal": 12
+        }
+      },
+      {
+        "part": 59600,
+        "vertices": 12367,
+        "nonfinite_components": {
+          "binormal": 1008
+        }
+      },
+      {
+        "part": 59601,
+        "vertices": 25573,
+        "nonfinite_components": {
+          "tangent": 15,
+          "binormal": 21
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_svu/wpn_svu_1p29_sk1_hud.ogf": [
+      {
+        "part": 59606,
+        "vertices": 12390,
+        "nonfinite_components": {
+          "binormal": 1008
+        }
+      },
+      {
+        "part": 59607,
+        "vertices": 6984,
+        "nonfinite_components": {
+          "tangent": 12,
+          "binormal": 12
+        }
+      },
+      {
+        "part": 59609,
+        "vertices": 14773,
+        "nonfinite_components": {
+          "binormal": 18
+        }
+      },
+      {
+        "part": 59610,
+        "vertices": 25508,
+        "nonfinite_components": {
+          "tangent": 15,
+          "binormal": 21
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_svu/wpn_svu_kobra_sk1_hud.ogf": [
+      {
+        "part": 59617,
+        "vertices": 4988,
+        "nonfinite_components": {
+          "tangent": 6,
+          "binormal": 6
+        }
+      },
+      {
+        "part": 59618,
+        "vertices": 6951,
+        "nonfinite_components": {
+          "tangent": 12,
+          "binormal": 12
+        }
+      },
+      {
+        "part": 59620,
+        "vertices": 12367,
+        "nonfinite_components": {
+          "binormal": 1008
+        }
+      },
+      {
+        "part": 59622,
+        "vertices": 25571,
+        "nonfinite_components": {
+          "tangent": 15,
+          "binormal": 21
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_svu/wpn_svu_pso1_sk1_hud.ogf": [
+      {
+        "part": 59624,
+        "vertices": 12367,
+        "nonfinite_components": {
+          "binormal": 1008
+        }
+      },
+      {
+        "part": 59625,
+        "vertices": 23246,
+        "nonfinite_components": {
+          "tangent": 12,
+          "binormal": 12
+        }
+      },
+      {
+        "part": 59626,
+        "vertices": 25571,
+        "nonfinite_components": {
+          "tangent": 15,
+          "binormal": 21
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_svu_pmc/wpn_svu_pmc_pso1m21_hud.ogf": [
+      {
+        "part": 60092,
+        "vertices": 5559,
+        "nonfinite_components": {
+          "normal": 1,
+          "tangent": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_toz34/wpn_toz34_bull.ogf": [
+      {
+        "part": 60479,
+        "vertices": 3358,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_type63/wpn_type63_hud.ogf": [
+      {
+        "part": 60540,
+        "vertices": 7793,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m1/wpn_vintorez_m1_deltapoint_hud.ogf": [
+      {
+        "part": 64197,
+        "vertices": 1911,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m1/wpn_vintorez_m1_pso1m21_hud.ogf": [
+      {
+        "part": 64517,
+        "vertices": 20120,
+        "nonfinite_components": {
+          "binormal": 4
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m1/wpn_vintorez_m1_pso2_hud.ogf": [
+      {
+        "part": 64521,
+        "vertices": 20068,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m2/wpn_vintorez_m2_deltapoint_hud.ogf": [
+      {
+        "part": 64903,
+        "vertices": 1913,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m2/wpn_vintorez_m2_psicho_rmr_hud.ogf": [
+      {
+        "part": 65229,
+        "vertices": 20068,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m2/wpn_vintorez_m2_pso1m21_hud.ogf": [
+      {
+        "part": 65264,
+        "vertices": 20056,
+        "nonfinite_components": {
+          "binormal": 1
+        }
+      }
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m2/wpn_vintorez_m2_pso2_hud.ogf": [
+      {
+        "part": 65280,
+        "vertices": 20068,
+        "nonfinite_components": {
+          "binormal": 2
+        }
+      }
+    ],
+    "meshes/anomaly_weapons/wpn_xm8/wpn_xm8_acog_hud.ogf": [
+      {
+        "part": 67220,
+        "vertices": 3361,
+        "nonfinite_components": {
+          "binormal": 3
+        }
+      }
+    ]
+  },
+  "animation_aliases": 220589,
+  "hand_idle_fallbacks": 1050,
+  "item_idle_fallbacks": 12863,
+  "arms_sections": 206,
+  "unique_arms_models": 190,
+  "arms_motion_compatibility_groups": 1,
+  "arms_anchor_findings": [],
+  "animation_track_findings": {
+    "meshes/anomaly_weapons/hud_hands_animation/wpn_bas_hand_hud_animation.omf": [
+      "tdl_kriss_reload_hand: ('Truncated binary', 215, 1, 215); frames=78, bones=42"
+    ],
+    "meshes/anomaly_weapons/hud_hands_animation/wpn_bas_hand_hud_animation_reload.omf": [
+      "tdl_kriss_reload_hand: ('Truncated binary', 215, 1, 215); frames=78, bones=42"
+    ]
+  },
+  "shared_track_finding_alias_usage": {
+    "meshes/anomaly_weapons/hud_hands_animation/wpn_bas_hand_hud_animation.omf": {
+      "tdl_kriss_reload_hand": 0
+    },
+    "meshes/anomaly_weapons/hud_hands_animation/wpn_bas_hand_hud_animation_reload.omf": {
+      "tdl_kriss_reload_hand": 0
+    }
+  },
+  "resource_warnings": {
+    "meshes/dynamics/weapons/wpn_ak104_alfa/wpn_ak104_alfa_world.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)",
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_ak104_alfa/wpn_ak104_alfa_bravo_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak105/wpn_ak105_shakal_45_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_ak105/wpn_ak105_swamp_45_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_ak12_custom/wpn_ak12_custom_deltapoint_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak5c_isg/wpn_ak5c_isg_deltapoint_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1p29_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1p76_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1p78gs_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1pn93_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_1pn93n2_1gs_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_ekp8_02_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_kobra_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_okp_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_pka_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_pso2_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74_n/wpn_ak74_n_usp1_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_world.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1p29_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1p76_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1p78gs_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1pn93_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_1pn93n2_1gs_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_ekp8_02_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_kobra_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_okp_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_pka_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_pso2_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74m_n/wpn_ak74m_n_usp1_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74u_isg/wpn_ak74u_isg_deltapoint_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74u_n1/wpn_ak74u_n1_pso2_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74u_tac/wpn_ak74u_tac_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_ak74u_tac/wpn_ak74u_tac_kashtan_rmr_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_ac10632_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_acog_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_aim_low_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_aimpoint_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_c-more_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_compm4s_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_deltapoint_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_e0t2_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_ekp8_18_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_eot_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_kemper_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_leupold_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_mark8_rmr_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_mepro_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_aimpoint_pro_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_rmr_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_spec_alt_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_specter_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_am17/wpn_am17_trijicon_rmr_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_amb17/wpn_amb17_e0t2_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_amb17/wpn_amb17_hco_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_amb17/wpn_amb17_leupold_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_aps/wpn_aps.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ash12/wpn_ash12.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_shak12/wpn_shak12.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_aug_a3/wpn_aug_a3_acog_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_beretta92fs/wpn_beretta92fs.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_beretta92fs/wpn_beretta92fs_sk1.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_cz75/wpn_cz75_auto.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_cz75/wpn_cz75_auto_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_doctor_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_deltapoint_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_acog_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_docter_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_deltapoint_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_lazup_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_leupold_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_pk6_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_rmr_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_nimble_t12_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_pk6_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/anomaly_weapons/wpn_desert_eagle/wpn_desert_eagle_rmr_hud.ogf": [
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_empty_ext (29440 bytes)",
+      "meshes/anomaly_weapons/hud_animation/wpn_deagle_hud_animation_3dss.omf: Unused motion payload tail: dvr_reload_ext (29440 bytes)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_ac10632.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_acog.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_aimpoint.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_ac10632.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_acog.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_aimpoint.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_c-more.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_compm4s.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_e0t2.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_ekp8_18.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_eot.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_leupold.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_marchf.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_mepro.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_point_aimpro.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr_black/wpn_dtmdr_specter.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_c-more.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_compm4s.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_e0t2.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_ekp8_18.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_eot.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_leupold.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_marchf.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_mepro.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_point_aimpro.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_dtmdr/wpn_dtmdr_specter.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_eft_rsh12/wpn_eft_rsh12_aimpoint_hud.ogf": [
+      "Duplicate bone name: wpn_body"
+    ],
+    "meshes/dynamics/weapons/wpn_famas/wpn_famas3_acog.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_famas/wpn_famas3_acog_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_fnp45/wpn_fnp45.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_fnp45/wpn_fnp45_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_fnp45/wpn_fnx45_sk1.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_g43/wpn_g43.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_glock/wpn_glock.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_glock/wpn_glock_sk2.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_groza/wpn_groza_nimble_c-more_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_groza/wpn_groza_nimble_aimpointpro_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_hk416/wpn_hk416_acog.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_ithacam37/wpn_ithacam37_sawnoff_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/anomaly_weapons/wpn_ithacam37/wpn_ithacam37_stakeout_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_kriss_vector/wpn_kriss_vector.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_kriss_vector/wpn_kriss_vector_compm4_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_kriss_vector/wpn_kriss_vector_razorg2_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_ks23/wpn_ks23_kaban_up_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_l85_m2/wpn_l85_m2_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_m4a1_siber/wpn_m4a1_siber_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/anomaly_weapons/wpn_m16/wpn_m16_acog_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_m4/wpn_m4_acog.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_m4/wpn_m4_acog_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_ru556/wpn_ru556_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_m60/wpn_m60.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_m14/wpn_mk14_barska_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_m14/wpn_mk14_c-more_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_mp412/wpn_mp412.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_mp5/wpn_mp5.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_pkp_siber/wpn_pkp_siber_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_0kp2_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_c-more_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_ekp8_18_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_lco1_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_mepro_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_p1x42_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_pk6_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_specter_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_protecta/wpn_protecta_nimble_tac30_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_acog.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_h1h.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_e0t2.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_ekp8_18.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_eot553.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_kemper.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_mepro.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_aimpoint_pro.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_specter.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_raptr/wpn_raptr_susat.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_remington700/wpn_remington700_mod_x_gen3_world.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_rpg7/wpn_rpg7.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_rpg7/wpn_rpg7_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_rpg7/wpn_rpg7_pgo_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_rpk74_16/wpn_rpk74_16_leupold_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_saiga12s_isg/wpn_saiga12s_isg_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_black/wpn_scar_siber_black_mark8_rmr_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_black/wpn_scar_siber_black_spec_alt_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_black/wpn_scar_siber_black_trijicon_rmr_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1_black/wpn_scar_siber_m1_black_mark8_rmr_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1_black/wpn_scar_siber_m1_black_spec_alt_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1_black/wpn_scar_siber_m1_black_trijicon_rmr_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1/wpn_scar_siber_m1_mark8_rmr_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1/wpn_scar_siber_m1_spec_alt_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_scar_siber_m1/wpn_scar_siber_m1_trijicon_rmr_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_sig550/wpn_sig550_custom_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/anomaly_weapons/wpn_sig550_custom/wpn_sig550_sk1_gauss_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_sig550_custom/wpn_sig550_sk1_gee36_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_sks_tac/wpn_sks_tac_deltapoint_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_sks_tac/wpn_sks_tac_pso1m21_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_sks_tac/wpn_sks_tac_pso2_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_svds/wpn_svds_world.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)",
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/anomaly_weapons/wpn_svu/wpn_svu_sk1_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)",
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/anomaly_weapons/wpn_svu/wpn_svu_1p29_sk1_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)",
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/anomaly_weapons/wpn_svu/wpn_svu_kobra_sk1_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)",
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/anomaly_weapons/wpn_svu/wpn_svu_pso1_sk1_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)",
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/anomaly_weapons/wpn_svu_pmc/wpn_svu_pmc_pso1m21_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_toz34/wpn_toz34_bull.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_tt33/wpn_tt33.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/anomaly_weapons/wpn_type63/wpn_type63_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/anomaly_weapons/wpn_ump45/wpn_ump45_hud.ogf": [
+      "Exporter OGF reference chunk size exceeds EOF by 4 bytes"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_isg/wpn_vintorez_isg_world.ogf": [
+      "Non-finite exported skeletal bounds; needs visual/rendering review"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m1/wpn_vintorez_m1_deltapoint_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m1/wpn_vintorez_m1_pso1m21_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m1/wpn_vintorez_m1_pso2_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m2/wpn_vintorez_m2_deltapoint_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m2/wpn_vintorez_m2_psicho_rmr_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m2/wpn_vintorez_m2_pso1m21_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_m2/wpn_vintorez_m2_pso2_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ],
+    "meshes/dynamics/weapons/wpn_vintorez_n1/wpn_vintorez_n1_usp1_hud.ogf": [
+      "Bone count mismatch meshes/anomaly_weapons/hud_animation/wpn_val_gun_motions_3dss_new.omf: 15 vs 14"
+    ],
+    "meshes/anomaly_weapons/wpn_xm8/wpn_xm8_acog_hud.ogf": [
+      "Non-finite vertex components; visual review required (not an automatic spawn block)"
+    ]
+  },
+  "default_arms": "meshes/anomaly_weapons/hands/wpn_hand_01.ogf",
+  "arms_model_errors": {},
+  "archives": {
+    "D:\\GAMMA\\mods\\G.A.M.M.A. Close Quarter Combat\\db\\addons\\Knifeable Containers 1.1 [1.5 beta 3.0 hotfix 8].db0": 6,
+    "D:\\Anomaly\\db\\configs\\ai.db0": 26,
+    "D:\\Anomaly\\db\\configs\\configs.db0": 3947,
+    "D:\\Anomaly\\db\\configs\\scripts.db0": 414,
+    "D:\\Anomaly\\db\\configs\\spawns.db0": 1,
+    "D:\\Anomaly\\db\\files.db0": 16,
+    "D:\\Anomaly\\db\\meshes\\anims.db0": 497,
+    "D:\\Anomaly\\db\\meshes\\meshes.db0": 420,
+    "D:\\Anomaly\\db\\meshes\\meshes_actors.db0": 1060,
+    "D:\\Anomaly\\db\\meshes\\meshes_dynamics.db0": 2136,
+    "D:\\Anomaly\\db\\meshes\\meshes_weapons.db0": 1168,
+    "D:\\Anomaly\\db\\mods\\000_shader_placeholder.db0": 10,
+    "D:\\GAMMA\\mods\\STALKER-Anomaly-modded-exes_2025.8.31\\db\\mods\\00_modded_exes_gamedata.db0": 165,
+    "D:\\GAMMA\\mods\\25- High Res Loading Screens - Bazingarrey\\db\\mods\\HighResLoadingScreens.db0": 181,
+    "D:\\GAMMA\\mods\\ScreenSpaceShaders_Update\\db\\mods\\ssfx_rain_footsteps.db0": 18,
+    "D:\\Anomaly\\db\\shaders.db0": 956,
+    "D:\\Anomaly\\db\\sounds\\sounds.db0": 3884,
+    "D:\\Anomaly\\db\\sounds\\sounds_ambient.db0": 1775,
+    "D:\\Anomaly\\db\\sounds\\sounds_music.db0": 135,
+    "D:\\Anomaly\\db\\sounds\\sounds_voices.db0": 14102,
+    "D:\\Anomaly\\db\\textures\\textures.db0": 1788,
+    "D:\\Anomaly\\db\\textures\\textures.db1": 1334,
+    "D:\\Anomaly\\db\\textures\\textures.db2": 2644,
+    "D:\\Anomaly\\db\\textures\\textures.db3": 1078,
+    "D:\\Anomaly\\db\\textures\\textures.db4": 830,
+    "D:\\Anomaly\\db\\textures\\textures_actors.db0": 1783,
+    "D:\\Anomaly\\db\\textures\\textures_actors.db1": 989,
+    "D:\\Anomaly\\db\\textures\\textures_concrete.db0": 718,
+    "D:\\Anomaly\\db\\textures\\textures_concrete.db1": 35,
+    "D:\\Anomaly\\db\\textures\\textures_detail.db0": 415,
+    "D:\\Anomaly\\db\\textures\\textures_metal.db0": 795,
+    "D:\\Anomaly\\db\\textures\\textures_metal.db1": 174,
+    "D:\\Anomaly\\db\\textures\\textures_sky.db0": 523,
+    "D:\\Anomaly\\db\\textures\\textures_stone.db0": 619,
+    "D:\\Anomaly\\db\\textures\\textures_ui.db0": 534,
+    "D:\\Anomaly\\db\\textures\\textures_weapons.db0": 1951,
+    "D:\\Anomaly\\db\\textures\\textures_weapons.db1": 966,
+    "D:\\Anomaly\\db\\textures\\textures_weapons.db2": 428
+  },
+  "elapsed_seconds": 81.12,
+  "limitations": [
+    "No rendering, gameplay, animation blending or visual alignment evaluation.",
+    "Animation aliases checked against every distinct configured arms motion set; OGF/OMF structure, key buffers and bone compatibility are parsed offline.",
+    "Missing named motions that have the engine idle fallback are counted as fallbacks, not fatal errors."
+  ]
+}

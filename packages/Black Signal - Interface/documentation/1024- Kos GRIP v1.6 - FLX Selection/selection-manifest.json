@@ -1,0 +1,677 @@
+{
+  "selections": {
+    "HD Inventory Icons Framework": [
+      "I did it"
+    ],
+    "Ammo": [
+      "Modern + Text"
+    ],
+    "Armor": [
+      "v2 (recommended)"
+    ],
+    "Artefacts": [
+      "Indicators (recommended)"
+    ],
+    "Backpacks": [
+      "Indicators"
+    ],
+    "Belt": [
+      "Indicators (recommended)"
+    ],
+    "Cooked Meals": [
+      "Indicators (recommended)"
+    ],
+    "Devices": [
+      "Indicators (recommended)"
+    ],
+    "Docs and Quests": [
+      "Indicators (recommended)"
+    ],
+    "Drinks": [
+      "Indicators (recommended)"
+    ],
+    "Explosives": [
+      "Text (recommended)"
+    ],
+    "Food": [
+      "Indicators (recommended)"
+    ],
+    "Gunpowder": [
+      "Text Colored (recommended)"
+    ],
+    "Meds": [
+      "Indicators (recommended)"
+    ],
+    "Misc": [
+      "Indicators (recommended)"
+    ],
+    "Mutants": [
+      "Install"
+    ],
+    "Parts": [
+      "Install"
+    ],
+    "Pelts": [
+      "Indicators (recommended)"
+    ],
+    "Progression Tools": [
+      "Indicators (recommended)"
+    ],
+    "Repair": [
+      "Indicators (recommended)"
+    ],
+    "Tools": [
+      "Indicators (recommended)"
+    ],
+    "Upgrades": [
+      "Install"
+    ],
+    "Weapons": [
+      "Melee",
+      "Pistols",
+      "SMGs",
+      "Shotguns",
+      "Assault Rifles",
+      "Sniper Rifles",
+      "Launchers"
+    ],
+    "Scopes": [
+      "Text + icons"
+    ],
+    "Supressors": [
+      "Text"
+    ],
+    "Underbarrel": [
+      "Text"
+    ],
+    "Armor and Weapon Icons": [
+      "Default Text"
+    ],
+    "Identification Patches": [
+      "Install"
+    ],
+    "Inventory Faction Patch": [
+      "Install"
+    ],
+    "Upgrade Icon": [
+      "Classic Arrow"
+    ],
+    "Workshop List Rework": [
+      "None"
+    ],
+    "Workshop HD Icons": [
+      "I use UI Rework by Sota"
+    ],
+    "Various Fixes": [
+      "Inventory Open Lag Reducer fix  (recommended)",
+      "Workshop and HD Icons fix  (recommended)",
+      "Knife slot fix (recommended)"
+    ],
+    "Ammo Wheel Fixes": [
+      "I use UI Rework by Sota"
+    ],
+    "GG": [
+      "Finish setup"
+    ]
+  },
+  "files": [
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_ammo.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_ammo.ltx",
+      "source_sha256": "f5567285d5c54dd60e64b7e451bbc52ceb690edc4dbe9646f9c4d9953d6c76b4",
+      "installed_sha256": "f5567285d5c54dd60e64b7e451bbc52ceb690edc4dbe9646f9c4d9953d6c76b4"
+    },
+    {
+      "source": "DDS\\ammo\\modern\\text\\ui_GRIP_ammo.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_ammo.dds",
+      "source_sha256": "659e73db80c53a0191d7b0565d56314c99b556f884277ff2a3cf5f9ec45ac371",
+      "installed_sha256": "659e73db80c53a0191d7b0565d56314c99b556f884277ff2a3cf5f9ec45ac371"
+    },
+    {
+      "source": "DDS\\armors\\v2\\ui_GRIP_armors.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_armors.dds",
+      "source_sha256": "3ed595a931d45e4d82908d175a14a17220674e296b0e6d2bbbb763297311c5fd",
+      "installed_sha256": "3ed595a931d45e4d82908d175a14a17220674e296b0e6d2bbbb763297311c5fd"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_armor.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_armor.ltx",
+      "source_sha256": "d340ffe1210cc2fb3a56c4f5184cab9782242ea468da4a9c8f7b4bc7871eda75",
+      "installed_sha256": "d340ffe1210cc2fb3a56c4f5184cab9782242ea468da4a9c8f7b4bc7871eda75"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_artefacts.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_artefacts.ltx",
+      "source_sha256": "436b6b782f2a79ce6ff632d370e69dae1d03b1588d5bf419a7a00fe3c413ab54",
+      "installed_sha256": "436b6b782f2a79ce6ff632d370e69dae1d03b1588d5bf419a7a00fe3c413ab54"
+    },
+    {
+      "source": "DDS\\artefacts\\icons\\ui_GRIP_artefacts.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_artefacts.dds",
+      "source_sha256": "cf801f776dfe55470f6adec4b513c8beebdcfc564a38de9929159a7431e4438e",
+      "installed_sha256": "cf801f776dfe55470f6adec4b513c8beebdcfc564a38de9929159a7431e4438e"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_backpacks.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_backpacks.ltx",
+      "source_sha256": "6cdc6bb6982b049445019451d9d509c48ca8690a5f67f99aaa572b8d20f096b0",
+      "installed_sha256": "6cdc6bb6982b049445019451d9d509c48ca8690a5f67f99aaa572b8d20f096b0"
+    },
+    {
+      "source": "LTX\\icon_override\\ico_backpacks.ltx",
+      "destination": "gamedata\\configs\\icon_override\\ico_backpacks.ltx",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "installed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "DDS\\backpacks\\icons\\ui_GRIP_backpacks.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_backpacks.dds",
+      "source_sha256": "32ee92fa3041d019d1b148f9def12d5f68197ba7f7c42fd9a51aea55617339ca",
+      "installed_sha256": "32ee92fa3041d019d1b148f9def12d5f68197ba7f7c42fd9a51aea55617339ca"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_belt.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_belt.ltx",
+      "source_sha256": "340b2d635be9a1e81b8a3c442d912ef257034fa3f937ad580176fbdd8c30edbf",
+      "installed_sha256": "340b2d635be9a1e81b8a3c442d912ef257034fa3f937ad580176fbdd8c30edbf"
+    },
+    {
+      "source": "DDS\\belt\\icons\\ui_GRIP_belt.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_belt.dds",
+      "source_sha256": "e677f6f7728832576a73cf95f67ba551e0e018168919f3186e234ad85294f350",
+      "installed_sha256": "e677f6f7728832576a73cf95f67ba551e0e018168919f3186e234ad85294f350"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_cooked.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_cooked.ltx",
+      "source_sha256": "6bcdf4e312037e71256e1954b2c33c88ba251bb79e7cfb4dedc4c1685bfb64a5",
+      "installed_sha256": "6bcdf4e312037e71256e1954b2c33c88ba251bb79e7cfb4dedc4c1685bfb64a5"
+    },
+    {
+      "source": "DDS\\cooked\\icons\\ui_GRIP_cooked.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_cooked.dds",
+      "source_sha256": "eee134bbf10cf6b719855d5c2f4bf89e9c00e4735bedcb57055a752dc9fcc0a3",
+      "installed_sha256": "eee134bbf10cf6b719855d5c2f4bf89e9c00e4735bedcb57055a752dc9fcc0a3"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_devices.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_devices.ltx",
+      "source_sha256": "525f89cc43f169cfd11f9b0e4763e28c6ba0f1e28f3346bd973e1714a4e29c6a",
+      "installed_sha256": "525f89cc43f169cfd11f9b0e4763e28c6ba0f1e28f3346bd973e1714a4e29c6a"
+    },
+    {
+      "source": "DDS\\devices\\icons\\ui_GRIP_devices.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_devices.dds",
+      "source_sha256": "ec53cad5f411f1ea5b44216b5ea55c29016567a3be6f3c52c0d08c44f0181fe4",
+      "installed_sha256": "ec53cad5f411f1ea5b44216b5ea55c29016567a3be6f3c52c0d08c44f0181fe4"
+    },
+    {
+      "source": "DDS\\docsquests\\icons\\ui_GRIP_booksquests.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_booksquests.dds",
+      "source_sha256": "054ba1b965c2b0e3705de64e208a05dbe974134563e5752c3e81b71517214bb6",
+      "installed_sha256": "054ba1b965c2b0e3705de64e208a05dbe974134563e5752c3e81b71517214bb6"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_booksquests.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_booksquests.ltx",
+      "source_sha256": "712f6419886427c4b71f522ec5a09474d9c14e92d042d7b62366ee0e789243ba",
+      "installed_sha256": "712f6419886427c4b71f522ec5a09474d9c14e92d042d7b62366ee0e789243ba"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_drinks.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_drinks.ltx",
+      "source_sha256": "11fc8bd05388ff0dd48014cf69b209aa48bc21078bc61b7b2d8bab704159e16c",
+      "installed_sha256": "11fc8bd05388ff0dd48014cf69b209aa48bc21078bc61b7b2d8bab704159e16c"
+    },
+    {
+      "source": "DDS\\drinks\\icons\\ui_GRIP_drinks.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_drinks.dds",
+      "source_sha256": "d98528157ee564dff8f8d57dd0ecad0c1a38d3d7b9c2d9eaea76db17d127609c",
+      "installed_sha256": "d98528157ee564dff8f8d57dd0ecad0c1a38d3d7b9c2d9eaea76db17d127609c"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_explosives.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_explosives.ltx",
+      "source_sha256": "6976fe6014afd29668076b4f9eb3c8e18016fa5f7802a7b8da450a7e5042c411",
+      "installed_sha256": "6976fe6014afd29668076b4f9eb3c8e18016fa5f7802a7b8da450a7e5042c411"
+    },
+    {
+      "source": "DDS\\explosives\\text\\ui_GRIP_explosives.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_explosives.dds",
+      "source_sha256": "861cc43bbee4a6771fb9218085b462ec70b029c79de102cd7ec02a26d2c4e10a",
+      "installed_sha256": "861cc43bbee4a6771fb9218085b462ec70b029c79de102cd7ec02a26d2c4e10a"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_food.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_food.ltx",
+      "source_sha256": "11f7058de8be8a987263dc3060e2b0aa5d6f7e4059d9717ffd6fa6258a07e0ef",
+      "installed_sha256": "11f7058de8be8a987263dc3060e2b0aa5d6f7e4059d9717ffd6fa6258a07e0ef"
+    },
+    {
+      "source": "DDS\\food\\icons\\ui_GRIP_food.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_food.dds",
+      "source_sha256": "b24cb26bdf3956b228b372618892e7081e7f29b0dd2fcef3138ee05739070577",
+      "installed_sha256": "b24cb26bdf3956b228b372618892e7081e7f29b0dd2fcef3138ee05739070577"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_gunpowder.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_gunpowder.ltx",
+      "source_sha256": "fa2733f0030ab37126fa02b28f95051b9a5ead069ea07145de395657040e6b31",
+      "installed_sha256": "fa2733f0030ab37126fa02b28f95051b9a5ead069ea07145de395657040e6b31"
+    },
+    {
+      "source": "DDS\\gunpowder\\text colored\\ui_GRIP_gunpowder.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_gunpowder.dds",
+      "source_sha256": "3315ac8dfd877833c8d0c630d1c66264b9ac3502de1af745ddc9ae0729fff407",
+      "installed_sha256": "3315ac8dfd877833c8d0c630d1c66264b9ac3502de1af745ddc9ae0729fff407"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_meds.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_meds.ltx",
+      "source_sha256": "9e11a79ad370d194ab518463ee86accd780f601700e1a8cd9b08af0dca17c6c0",
+      "installed_sha256": "9e11a79ad370d194ab518463ee86accd780f601700e1a8cd9b08af0dca17c6c0"
+    },
+    {
+      "source": "LTX\\icon_override\\ico_tisk_meds.ltx",
+      "destination": "gamedata\\configs\\icon_override\\ico_tisk_meds.ltx",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "installed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "DDS\\meds\\icons\\ui_GRIP_meds.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_meds.dds",
+      "source_sha256": "f1e4458f0fcacb0a0f057be5b861fca3482f5fba07d5cc2931279003ab90a68d",
+      "installed_sha256": "f1e4458f0fcacb0a0f057be5b861fca3482f5fba07d5cc2931279003ab90a68d"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_misc.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_misc.ltx",
+      "source_sha256": "cf177b24375238bfe7d66ba9981223f75d17dae2faf095caa090c6c120b079eb",
+      "installed_sha256": "cf177b24375238bfe7d66ba9981223f75d17dae2faf095caa090c6c120b079eb"
+    },
+    {
+      "source": "DDS\\misc\\icons\\ui_GRIP_misc.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_misc.dds",
+      "source_sha256": "8c9c12cb514ec651c944d5cc9c6a65fef5aaaead95fe82bf54102ef08140af7d",
+      "installed_sha256": "8c9c12cb514ec651c944d5cc9c6a65fef5aaaead95fe82bf54102ef08140af7d"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_mutantparts.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_mutantparts.ltx",
+      "source_sha256": "aa61ff2e49dd3ab746789ef1d4a6de35d706d3769e4d46a022889289a48e9f01",
+      "installed_sha256": "aa61ff2e49dd3ab746789ef1d4a6de35d706d3769e4d46a022889289a48e9f01"
+    },
+    {
+      "source": "DDS\\mutantparts\\ui_GRIP_mutantparts.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_mutantparts.dds",
+      "source_sha256": "73c3b6d31a0c5a4a021cd8a8086c81ecf055f7af3b65ee97316c69be11bf9ddd",
+      "installed_sha256": "73c3b6d31a0c5a4a021cd8a8086c81ecf055f7af3b65ee97316c69be11bf9ddd"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_parts.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_parts.ltx",
+      "source_sha256": "e0933f1ef4473e665570bee5976a66bb26f69737f917730f0f4e1a430a1c281b",
+      "installed_sha256": "e0933f1ef4473e665570bee5976a66bb26f69737f917730f0f4e1a430a1c281b"
+    },
+    {
+      "source": "LTX\\icon_override\\ico_tisk_weapon_parts.ltx",
+      "destination": "gamedata\\configs\\icon_override\\ico_tisk_weapon_parts.ltx",
+      "source_sha256": "02b56a3fc94e7df76a337feaa63163d9383b8cbd55c4968fbbd1b72b6decc675",
+      "installed_sha256": "02b56a3fc94e7df76a337feaa63163d9383b8cbd55c4968fbbd1b72b6decc675"
+    },
+    {
+      "source": "LTX\\icon_override\\ico_armor_parts.ltx",
+      "destination": "gamedata\\configs\\icon_override\\ico_armor_parts.ltx",
+      "source_sha256": "8aded3e0958fc9cb8caa83b63aedb6ce5e176e45eec412fcb7d7c28d144179fb",
+      "installed_sha256": "8aded3e0958fc9cb8caa83b63aedb6ce5e176e45eec412fcb7d7c28d144179fb"
+    },
+    {
+      "source": "DDS\\parts\\ui_GRIP_parts.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_parts.dds",
+      "source_sha256": "f93198b49c42b3b9e3d944e5060636dfeb24c845c277e441846da188b0859f3e",
+      "installed_sha256": "f93198b49c42b3b9e3d944e5060636dfeb24c845c277e441846da188b0859f3e"
+    },
+    {
+      "source": "DDS\\weaponparts\\ui_GRIP_weaponparts.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_weaponparts.dds",
+      "source_sha256": "e47ecdc947138a1ee05db0a4b586de01110968b381f75a65276a87960f993a83",
+      "installed_sha256": "e47ecdc947138a1ee05db0a4b586de01110968b381f75a65276a87960f993a83"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_pelts.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_pelts.ltx",
+      "source_sha256": "b076ef2824d6d7237fb13b60f625a961464287f82b5dfc36aafb25e3aad23829",
+      "installed_sha256": "b076ef2824d6d7237fb13b60f625a961464287f82b5dfc36aafb25e3aad23829"
+    },
+    {
+      "source": "DDS\\pelts\\icons\\ui_GRIP_pelts.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_pelts.dds",
+      "source_sha256": "338e85a43420df35d67b9e05badf31cc328aa5668dc9755d1df65b6b2aa712b3",
+      "installed_sha256": "338e85a43420df35d67b9e05badf31cc328aa5668dc9755d1df65b6b2aa712b3"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_protools.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_protools.ltx",
+      "source_sha256": "9fcf3283483ba33dbab516e49b7da313bf7bc648b37ea7f595548d9569b4a9ee",
+      "installed_sha256": "9fcf3283483ba33dbab516e49b7da313bf7bc648b37ea7f595548d9569b4a9ee"
+    },
+    {
+      "source": "DDS\\protools\\icons\\ui_GRIP_protools.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_protools.dds",
+      "source_sha256": "6e6bdc3e503c9edb1c07e1fa571b71c07d18ceace56510687c7052c91405c2f2",
+      "installed_sha256": "6e6bdc3e503c9edb1c07e1fa571b71c07d18ceace56510687c7052c91405c2f2"
+    },
+    {
+      "source": "LTX\\icon_override\\ico_tisk_repair.ltx",
+      "destination": "gamedata\\configs\\icon_override\\ico_tisk_repair.ltx",
+      "source_sha256": "21a93540ac2102830921cc93baacd943e12f4944a6a201c3af03adb4ccdd3407",
+      "installed_sha256": "21a93540ac2102830921cc93baacd943e12f4944a6a201c3af03adb4ccdd3407"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_repair.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_repair.ltx",
+      "source_sha256": "24670e2ed16acb16c13b27addf219a957a6b1eccd34c06a4ab6c2166b3ce6250",
+      "installed_sha256": "24670e2ed16acb16c13b27addf219a957a6b1eccd34c06a4ab6c2166b3ce6250"
+    },
+    {
+      "source": "DDS\\repair\\icons\\ui_GRIP_repair.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_repair.dds",
+      "source_sha256": "5948b2b397ce0ced5470faf4ae6cc57659e304e02d40b131059713f682cbce4d",
+      "installed_sha256": "5948b2b397ce0ced5470faf4ae6cc57659e304e02d40b131059713f682cbce4d"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_tools.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_tools.ltx",
+      "source_sha256": "a259b2d0ed08977e820eeb46cdf1d69a41d0c11d211cc46e4cac9d08abc8371e",
+      "installed_sha256": "a259b2d0ed08977e820eeb46cdf1d69a41d0c11d211cc46e4cac9d08abc8371e"
+    },
+    {
+      "source": "DDS\\tools\\icons\\ui_GRIP_tools.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_tools.dds",
+      "source_sha256": "d82b8bcc659772e256afcf928f7c1f995a3fea23be78f9ea1b0e7fc537559ced",
+      "installed_sha256": "d82b8bcc659772e256afcf928f7c1f995a3fea23be78f9ea1b0e7fc537559ced"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_upgrades.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_upgrades.ltx",
+      "source_sha256": "36be66069fd5e4d5734264ceb003b17cea1dc8c9446ef21a868fca654211c09c",
+      "installed_sha256": "36be66069fd5e4d5734264ceb003b17cea1dc8c9446ef21a868fca654211c09c"
+    },
+    {
+      "source": "DDS\\upgrades\\ui_GRIP_upgrades.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_upgrades.dds",
+      "source_sha256": "8b050545a531717f0d6ac11d2e5e332b80da9b0ac82a47d82b0b10f30cbe6f4b",
+      "installed_sha256": "8b050545a531717f0d6ac11d2e5e332b80da9b0ac82a47d82b0b10f30cbe6f4b"
+    },
+    {
+      "source": "DDS\\melee\\ui_GRIP_melee.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_melee.dds",
+      "source_sha256": "7ea699a254b00107edc85480398dd077adf977ffe97b06a40ed1b8df517abef2",
+      "installed_sha256": "7ea699a254b00107edc85480398dd077adf977ffe97b06a40ed1b8df517abef2"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzz_GRIP_melee.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzz_GRIP_melee.ltx",
+      "source_sha256": "314b30af8f43fb5cc06c109cf226224a6cec59ff351fffb019a97ea3f17fffee",
+      "installed_sha256": "314b30af8f43fb5cc06c109cf226224a6cec59ff351fffb019a97ea3f17fffee"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzz_GRIP_pistol.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzz_GRIP_pistol.ltx",
+      "source_sha256": "a19b3c78407f8819d21ea255de9c896835f91ccfd674d21707dbbbeaa2a9459c",
+      "installed_sha256": "a19b3c78407f8819d21ea255de9c896835f91ccfd674d21707dbbbeaa2a9459c"
+    },
+    {
+      "source": "DDS\\weapons\\ui_GRIP_pistol.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_pistol.dds",
+      "source_sha256": "1645879bb7b169081dcd70045fc1f980ee83bf364c50a1bd7e88469906a61548",
+      "installed_sha256": "1645879bb7b169081dcd70045fc1f980ee83bf364c50a1bd7e88469906a61548"
+    },
+    {
+      "source": "DDS\\weapons\\ui_GRIP_smg.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_smg.dds",
+      "source_sha256": "e298e71e6747683428e1607d51ee73ee58bd9d0679bf20827540966ac8e62fe2",
+      "installed_sha256": "e298e71e6747683428e1607d51ee73ee58bd9d0679bf20827540966ac8e62fe2"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzz_GRIP_smg.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzz_GRIP_smg.ltx",
+      "source_sha256": "66329d087fca04a252c500dd3c99f83fc6735740e360eb4e8ba7a5bea6ad2f0c",
+      "installed_sha256": "66329d087fca04a252c500dd3c99f83fc6735740e360eb4e8ba7a5bea6ad2f0c"
+    },
+    {
+      "source": "DDS\\weapons\\ui_GRIP_shotgun.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_shotgun.dds",
+      "source_sha256": "d29e387eb2951bbf6c0e2e88d20c097b95868ccb77cdbe05a1b647a2457ee94d",
+      "installed_sha256": "d29e387eb2951bbf6c0e2e88d20c097b95868ccb77cdbe05a1b647a2457ee94d"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzz_GRIP_shotgun.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzz_GRIP_shotgun.ltx",
+      "source_sha256": "5bd7a7fea0e77bc2f007203e1b70932cb1b5092dbb21a810aaa7c1dc4d87390a",
+      "installed_sha256": "5bd7a7fea0e77bc2f007203e1b70932cb1b5092dbb21a810aaa7c1dc4d87390a"
+    },
+    {
+      "source": "DDS\\weapons\\ui_GRIP_ar.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_ar.dds",
+      "source_sha256": "4ece40754f0686af074d1b837661d7e7e154d8ebe1d744c6c0621282fde6a5e8",
+      "installed_sha256": "4ece40754f0686af074d1b837661d7e7e154d8ebe1d744c6c0621282fde6a5e8"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzz_GRIP_ar.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzz_GRIP_ar.ltx",
+      "source_sha256": "08ba04cb6da27105550c13e44057091cfe0b7cc70f616fc54604e80552bca86c",
+      "installed_sha256": "f5538996e1e53f3e9263ac6214e8242edf00ed8235d58f4b646afd6ddcb6451a"
+    },
+    {
+      "source": "DDS\\weapons\\ui_GRIP_sniper.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_sniper.dds",
+      "source_sha256": "62ac09542bea709ddba39be3eebe0c6b47e1784b30c93db5f6d9d9e4efad468e",
+      "installed_sha256": "62ac09542bea709ddba39be3eebe0c6b47e1784b30c93db5f6d9d9e4efad468e"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzz_GRIP_sniper.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzz_GRIP_sniper.ltx",
+      "source_sha256": "3308df6feb2f380ea2a6aede0ac1836028aef934f778f7d2ebad25c2ccbe8cc6",
+      "installed_sha256": "3308df6feb2f380ea2a6aede0ac1836028aef934f778f7d2ebad25c2ccbe8cc6"
+    },
+    {
+      "source": "DDS\\weapons\\ui_GRIP_launchers.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_launchers.dds",
+      "source_sha256": "73098cc1fb3feaf303ced285da3ea819e2f79e8150382ad397d509f56775628d",
+      "installed_sha256": "73098cc1fb3feaf303ced285da3ea819e2f79e8150382ad397d509f56775628d"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzz_GRIP_launchers.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzz_GRIP_launchers.ltx",
+      "source_sha256": "254eedd378088236ea13f669aede1f0647717d98ad4d953915154132ce0754fe",
+      "installed_sha256": "254eedd378088236ea13f669aede1f0647717d98ad4d953915154132ce0754fe"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzzz_GRIP_scopes.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzzz_GRIP_scopes.ltx",
+      "source_sha256": "90adfd5a93ab3b111109992f5a72648751d81ed116bb68cddb9de134c023377d",
+      "installed_sha256": "90adfd5a93ab3b111109992f5a72648751d81ed116bb68cddb9de134c023377d"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzzz_GRIP_scopes_pos.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzzz_GRIP_scopes_pos.ltx",
+      "source_sha256": "4452921fe913da01f6a8fd66b3de7aaed43ecf9a00aee7947c9cda077a0b9791",
+      "installed_sha256": "d4cf0887ee46d4ff9ff5d00d56735e18afe296f3b784604e95907c1a5f32cdf9"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzzz_GRIP_scopes_x.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzzz_GRIP_scopes_x.ltx",
+      "source_sha256": "cbfccdad29856cb9d161bb412814b53dd0183e906997a717618955d6e1644a55",
+      "installed_sha256": "cbfccdad29856cb9d161bb412814b53dd0183e906997a717618955d6e1644a55"
+    },
+    {
+      "source": "DDS\\w_attachments\\scopes\\ui_GRIP_scopes_x.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_scopes_x.dds",
+      "source_sha256": "fac671268236f04c58cc08b21af6960831fb49d26aa33e445ffa14ff3ba1e6ae",
+      "installed_sha256": "fac671268236f04c58cc08b21af6960831fb49d26aa33e445ffa14ff3ba1e6ae"
+    },
+    {
+      "source": "DDS\\w_attachments\\scopes\\ui_GRIP_weapons_scope.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_weapons_scope.dds",
+      "source_sha256": "588f124b025630737db6f33a034cb78e18b9ee8690380f276578fc3d5d67a1a4",
+      "installed_sha256": "588f124b025630737db6f33a034cb78e18b9ee8690380f276578fc3d5d67a1a4"
+    },
+    {
+      "source": "DDS\\w_attachments\\scopes\\text + ico\\ui_GRIP_scopes.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_scopes.dds",
+      "source_sha256": "aaa298a19f78e54e8114a128238773085ea87bac238c22a2c8f71a72943a7846",
+      "installed_sha256": "aaa298a19f78e54e8114a128238773085ea87bac238c22a2c8f71a72943a7846"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzzz_GRIP_supressors.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzzz_GRIP_supressors.ltx",
+      "source_sha256": "68b8083a8f1485fd394fa6b2ff5c45e24ac8813294b0c63d311942a1247e4e93",
+      "installed_sha256": "68b8083a8f1485fd394fa6b2ff5c45e24ac8813294b0c63d311942a1247e4e93"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzzz_GRIP_supressors_pos.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzzz_GRIP_supressors_pos.ltx",
+      "source_sha256": "406122730a70cc14914673047d15e236c498f31f931653eea3d0689623791e21",
+      "installed_sha256": "406122730a70cc14914673047d15e236c498f31f931653eea3d0689623791e21"
+    },
+    {
+      "source": "DDS\\w_attachments\\supressors\\text\\ui_GRIP_supressors.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_supressors.dds",
+      "source_sha256": "ee94939d739f102d260c5959380035a3bea7b2958530ce5ed8a1c591e0a3e9a2",
+      "installed_sha256": "ee94939d739f102d260c5959380035a3bea7b2958530ce5ed8a1c591e0a3e9a2"
+    },
+    {
+      "source": "DDS\\w_attachments\\underbarrels\\text\\ui_GRIP_underbarrels.dds",
+      "destination": "gamedata\\textures\\ui\\ui_GRIP_underbarrels.dds",
+      "source_sha256": "3f38b8759444a75cc2543fa5998dce0001f09252c8ec074a34e68f19ca409675",
+      "installed_sha256": "3f38b8759444a75cc2543fa5998dce0001f09252c8ec074a34e68f19ca409675"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzzz_GRIP_underbarrels.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzzz_GRIP_underbarrels.ltx",
+      "source_sha256": "74d52c8ac10cbd4b54841f373bad4302d729b5e4c0a213c793df31cbea9be13e",
+      "installed_sha256": "74d52c8ac10cbd4b54841f373bad4302d729b5e4c0a213c793df31cbea9be13e"
+    },
+    {
+      "source": "LTX\\mod_system_zzzzzzzzz_GRIP_underbarrels_pos.ltx",
+      "destination": "gamedata\\configs\\mod_system_zzzzzzzzz_GRIP_underbarrels_pos.ltx",
+      "source_sha256": "f5849d7993c0a7a24089f1566eb26b9fb574cb58efd312af6c5376ee22207001",
+      "installed_sha256": "f5849d7993c0a7a24089f1566eb26b9fb574cb58efd312af6c5376ee22207001"
+    },
+    {
+      "source": "LTX\\plugins\\eq_icons_settings.ltx",
+      "destination": "gamedata\\configs\\plugins\\eq_icons_settings.ltx",
+      "source_sha256": "31eb53346e12ff02f838830279854bfc8f0419a2fba69d5e87c0ec435660dd60",
+      "installed_sha256": "31eb53346e12ff02f838830279854bfc8f0419a2fba69d5e87c0ec435660dd60"
+    },
+    {
+      "source": "LTX\\ui\\textures_descr\\ui_dyn_eq_icons.xml",
+      "destination": "gamedata\\configs\\ui\\textures_descr\\ui_dyn_eq_icons.xml",
+      "source_sha256": "ddca904d94665b4d126bf2c01a85b8329f63b32e497f5b16f0f0c7cbc69b7d28",
+      "installed_sha256": "ddca904d94665b4d126bf2c01a85b8329f63b32e497f5b16f0f0c7cbc69b7d28"
+    },
+    {
+      "source": "LTX\\ui\\textures_descr\\ui_dyn_eq_icons_color_armor.xml",
+      "destination": "gamedata\\configs\\ui\\textures_descr\\ui_dyn_eq_icons_color_armor.xml",
+      "source_sha256": "fb1ca148427c1b6f2333c2c8ad6cc7c5923c27b4d1bdb5a7f0353ce0b8eb9bf3",
+      "installed_sha256": "fb1ca148427c1b6f2333c2c8ad6cc7c5923c27b4d1bdb5a7f0353ce0b8eb9bf3"
+    },
+    {
+      "source": "DDS\\Utjan Dyn Icons\\white\\Equipment_icons.dds",
+      "destination": "gamedata\\textures\\ui\\Equipment_icons.dds",
+      "source_sha256": "aa0a4d6029236768c361e8ea4c563fbad2135561e43afc1015c04884684a8dee",
+      "installed_sha256": "aa0a4d6029236768c361e8ea4c563fbad2135561e43afc1015c04884684a8dee"
+    },
+    {
+      "source": "DDS\\Utjan Dyn Icons\\ui_mm_faction_patches.dds",
+      "destination": "gamedata\\textures\\ui\\ui_mm_faction_patches.dds",
+      "source_sha256": "fb5a0158a5cadb341d5afa77947e96f608575869495f4e5e93a929f1949c8f5b",
+      "installed_sha256": "fb5a0158a5cadb341d5afa77947e96f608575869495f4e5e93a929f1949c8f5b"
+    },
+    {
+      "source": "LTX\\ui\\textures_descr\\ui_mm_faction_patches.xml",
+      "destination": "gamedata\\configs\\ui\\textures_descr\\ui_mm_faction_patches.xml",
+      "source_sha256": "049c514869a09021d32f72581060c259c41f727cecb821767f08054f29e1662a",
+      "installed_sha256": "049c514869a09021d32f72581060c259c41f727cecb821767f08054f29e1662a"
+    },
+    {
+      "source": "LTX\\ui\\textures_descr\\z_ui_actor_menu_factions.xml",
+      "destination": "gamedata\\configs\\ui\\textures_descr\\z_ui_actor_menu_factions.xml",
+      "source_sha256": "9ac370c6a04861146b52a1cd9f6b09780ff1316ee5c89fe02140a597611cc0fc",
+      "installed_sha256": "9ac370c6a04861146b52a1cd9f6b09780ff1316ee5c89fe02140a597611cc0fc"
+    },
+    {
+      "source": "DDS\\Utjan Dyn Icons\\ui_actor_menu_faction_icons.dds",
+      "destination": "gamedata\\textures\\ui\\ui_actor_menu_faction_icons.dds",
+      "source_sha256": "4f3f5306fddea39066aeadaa7cd5af70ea08739d112860eb2ecc77b9d6da22e7",
+      "installed_sha256": "4f3f5306fddea39066aeadaa7cd5af70ea08739d112860eb2ecc77b9d6da22e7"
+    },
+    {
+      "source": "SCRIPTS\\zzzz_hd_upgrade_indicator.script",
+      "destination": "gamedata\\scripts\\zzzz_hd_upgrade_indicator.script",
+      "source_sha256": "3a012106b9e444b037a24a88afe0d47ba869f193e0b60f0599419475cc68e3aa",
+      "installed_sha256": "3a012106b9e444b037a24a88afe0d47ba869f193e0b60f0599419475cc68e3aa"
+    },
+    {
+      "source": "LTX\\ui\\textures_descr\\z_ui_upgrade_indicator.xml",
+      "destination": "gamedata\\configs\\ui\\textures_descr\\z_ui_upgrade_indicator.xml",
+      "source_sha256": "0595ef229d3fc5d80d9a9a193866741d302b48285398a21c2d16bba083e92f90",
+      "installed_sha256": "0595ef229d3fc5d80d9a9a193866741d302b48285398a21c2d16bba083e92f90"
+    },
+    {
+      "source": "DDS\\upg icons\\arrow_classic\\ui_upgrade_indicator.dds",
+      "destination": "gamedata\\textures\\ui\\ui_upgrade_indicator.dds",
+      "source_sha256": "d7bb0df0286d1a8c1c1c67c1164f33f01b936dcf7c81a2d4a81511c37a0a257a",
+      "installed_sha256": "d7bb0df0286d1a8c1c1c67c1164f33f01b936dcf7c81a2d4a81511c37a0a257a"
+    },
+    {
+      "source": "SCRIPTS\\workshop\\SOTA\\gamedata\\scripts\\zzzz_workshop_inv_preview.script",
+      "destination": "gamedata\\scripts\\zzzz_workshop_inv_preview.script",
+      "source_sha256": "5d6c9184a0ac1df2941b256aefa173797f156d38c7e742f122504486ff48e9b8",
+      "installed_sha256": "5d6c9184a0ac1df2941b256aefa173797f156d38c7e742f122504486ff48e9b8"
+    },
+    {
+      "source": "SCRIPTS\\seax_sortingplus_opt_sort_by_kind.script",
+      "destination": "gamedata\\scripts\\seax_sortingplus_opt_sort_by_kind.script",
+      "source_sha256": "7779d1765fb0c6df440cb3474766adcba24b21ef2a4795052eb73fead43c926b",
+      "installed_sha256": "7779d1765fb0c6df440cb3474766adcba24b21ef2a4795052eb73fead43c926b"
+    },
+    {
+      "source": "SCRIPTS\\zzzz_hd_craft_icon_clamp.script",
+      "destination": "gamedata\\scripts\\zzzz_hd_craft_icon_clamp.script",
+      "source_sha256": "ca52085c88b971da21587e85d918f3a4a9b8a2738f6bd1eba5770392be519670",
+      "installed_sha256": "ca52085c88b971da21587e85d918f3a4a9b8a2738f6bd1eba5770392be519670"
+    },
+    {
+      "source": "SCRIPTS\\zzzz_scale_knife_slot_icon.script",
+      "destination": "gamedata\\scripts\\zzzz_scale_knife_slot_icon.script",
+      "source_sha256": "1ef1c6c57de166194826d6bb1076fbbc500dea60a09f64767fa89e416672d867",
+      "installed_sha256": "1ef1c6c57de166194826d6bb1076fbbc500dea60a09f64767fa89e416672d867"
+    },
+    {
+      "source": "SCRIPTS\\zzzz_hd_pistol_slot_addons.script",
+      "destination": "gamedata\\scripts\\zzzz_hd_pistol_slot_addons.script",
+      "source_sha256": "fad3a39aa24f359668c25431f692a77981358635b4e0698d9b818e6383fa8e55",
+      "installed_sha256": "fad3a39aa24f359668c25431f692a77981358635b4e0698d9b818e6383fa8e55"
+    },
+    {
+      "source": "FIXES\\ammo wheel\\SOTA\\ui_wheel_ammo.xml",
+      "destination": "gamedata\\configs\\ui\\ui_wheel_ammo.xml",
+      "source_sha256": "3b75df35fe78a5faa9ff13a19f79a6f38a0a8a260508d42ed73fc1ebded0fff7",
+      "installed_sha256": "3b75df35fe78a5faa9ff13a19f79a6f38a0a8a260508d42ed73fc1ebded0fff7"
+    },
+    {
+      "source": "FIXES\\ammo wheel\\SOTA\\ui_wheel_ammo_16.xml",
+      "destination": "gamedata\\configs\\ui\\ui_wheel_ammo_16.xml",
+      "source_sha256": "b8e028eed3edf23a6fa15b29ec20e1166187d38d4f78a800aff0442c8e9c7339",
+      "installed_sha256": "b8e028eed3edf23a6fa15b29ec20e1166187d38d4f78a800aff0442c8e9c7339"
+    },
+    {
+      "source": "FIXES\\ammo wheel\\SOTA\\ui_wheel_ammo_21.xml",
+      "destination": "gamedata\\configs\\ui\\ui_wheel_ammo_21.xml",
+      "source_sha256": "60864248aa927c8602552db38078357b441b565a0ec07b2058f33abab5572999",
+      "installed_sha256": "60864248aa927c8602552db38078357b441b565a0ec07b2058f33abab5572999"
+    }
+  ]
+}

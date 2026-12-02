@@ -1,0 +1,140 @@
+[
+  {
+    "path": "gamedata/configs/mod_system_zzzz_flx_mutants_no_attack_magnetism.ltx",
+    "source": "1009- FLX Mutants No Attack Magnetism",
+    "sha256": "d3c9ce76031e7b6c4c42083c151d3e740378e32e24979044e1e01b41ef5545d5",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/configs/mod_system_zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_flx_artefact_weight_fix.ltx",
+    "source": "1013- FLX Artefact Weight Fix",
+    "sha256": "0f29d973db8dc9f092f1eed0c9694c0b924331d119bec21495f1ab3c637de161",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/a_faction_prices.script",
+    "source": "1016- FLX Script Compatibility Fixes",
+    "sha256": "2833f4e413458aa7794b185e217454c6c753c9d99664b8d82e82ac0c6d63d36c",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/axr_main.script",
+    "source": "1016- FLX Script Compatibility Fixes",
+    "sha256": "f422facf3c49c188358b2da6da3375af7aad433cb1837bda3104e685d9c9ae24",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/flx_artefact_rest.script",
+    "source": "1019- FLX Artefacts Sleep Fix",
+    "sha256": "d22362a1474e777b2ea0af4589f005b0695eb6d71a79941b26e3ecc76ac9db3a",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/flx_damage_math.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "5fdfbb92fca16f8195c90b89f6234ed5d89ab4adacf3467e966722c0f9229bea",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/flx_natural_combat_targeting.script",
+    "source": "1020- FLX Natural Combat Targeting",
+    "sha256": "2054b294a2ad17954e1c335b5d5d2205238de6e285df3a16935a2f810e63158c",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/flx_transition_guard.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "7f96676b69a8752891bc821ba439f8464f2ead1c53bfecea861c6af1550b3660",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/flx_vortex_collision_guard.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "040a40bf4e3b909850417a60284789eb710902b63755868906a52345d2bed3d1",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/game_fast_travel.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "892e8b19beb5481cf63845ff96a5ba7f7e746dfdbd384aae33839b026e644d4c",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/grok_actor_damage_balancer.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "3bc1d6202275e24e60a18982d12a213fb08eacb33d1920a488844a864e14bfd1",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/grok_loot_claim.script",
+    "source": "1016- FLX Script Compatibility Fixes",
+    "sha256": "0683ea8da7d5ee79be4409adbc88bd39a7c6ee6b141a4407958e806f91fa3e07",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/ironman_manager.script",
+    "source": "1016- FLX Script Compatibility Fixes",
+    "sha256": "bbc15e7b1f947267afd44d98c933a2e7a8b79cc1956cec5764d76d359ff7159b",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/lam2.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "1bc39b8fbcd8bb45bfe02d10e14415a200d8fffd023ab597028f428d12de72f6",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/liz_fdda_redone_body_search.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "9cf622f6d1035274de843251dbf52174d5ac0e0c9449162ff788271a101a699d",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/liz_fdda_redone_consumables.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "bfa8de7e66bf009d04b6383d7d1e681dff35fec98523eccb314118659ae0214c",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/liz_fdda_redone_item_pickup.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "685d9e996d970f96885c7cb94f2e1854cfd98a95b07efa1b7e4c9b1ca5768313",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/mags_patches.script",
+    "source": "1016- FLX Script Compatibility Fixes",
+    "sha256": "a3d3a61418eea61e9afb399bc46d985304addf844fd7d25d743597e00cbffbed",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/perk_based_artefacts.script",
+    "source": "1019- FLX Artefacts Sleep Fix",
+    "sha256": "19fd8cfabf05b62fc6abf72178bee281e70e0d2f8bcc566a40515412059ca858",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/zz_item_artefact.script",
+    "source": "1019- FLX Artefacts Sleep Fix",
+    "sha256": "4a01f198d8b610c8c0b058d49eae69a480b95095186e7cad69eeb94a4ce448a4",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/zzz_mspizza_godis_zoomcalc.script",
+    "source": "1016- FLX Script Compatibility Fixes",
+    "sha256": "05c2ee6049e197c7c015e9c08da3667a71f905b4fe5ee6fabd4ac9a122066a82",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/zzzz_flx_bhs_fixes.script",
+    "source": "1006- BHS Fixes by flx",
+    "sha256": "f8b730f2d846cd19f1cd97c4798260417a14afc5ba122757fc19555bedbbcd23",
+    "package": "Black Signal - Core and Fixes"
+  },
+  {
+    "path": "gamedata/scripts/zzzzz_flx_exo_holster.script",
+    "source": "1021- FLX Mechanics Fixes",
+    "sha256": "2fbeafe6668d8eb8848b751ce168aa4e01a829b5154e5f3c094bc0fe232e383c",
+    "package": "Black Signal - Core and Fixes"
+  }
+]

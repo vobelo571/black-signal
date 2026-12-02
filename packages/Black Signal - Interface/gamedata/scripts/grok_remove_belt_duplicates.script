@@ -1,0 +1,85 @@
+-- Adapted by Grok from arti_slot_control from OAO addon by Artifax.
+-- get_artefact_from_container from PBA addon by Demonized
+-- Edited by Sota - improved code, similar items now replace existing ones instead of being removed (if there is space on the belt)
+
+-- UI-001: shared with SOTA stats; this must be a module export.
+categories = {
+	["af_kevlar"]			= "plate",
+	["af_plates"]			= "plate",
+	["af_kevlar_up"]		= "plate",
+	["af_plates_up"]		= "plate",
+	["af_camelbak"]			= "camel",
+	["af_camelbak_up"]		= "camel",
+	["af_grid"]				= "grid",
+	["af_grid_up"]			= "grid",
+	["af_frames"]			= "frame",
+	["af_frames_up"]		= "frame",
+	["af_surge"]			= "surge",
+	["af_surge_up"]			= "surge",
+	["af_cooler"]			= "cooler",
+	["af_cooler_up"]		= "cooler",
+	["af_freon"]			= "freon",
+	["af_freon_up"]			= "freon",
+	["hide_pseudogiant"]	= "pelt",
+	["hide_chimera"]		= "pelt",
+	["hide_controller"]		= "pelt",
+	["hide_burer"]			= "pelt",
+	["hide_lurker"]			= "pelt",
+	["hide_psysucker"]		= "pelt",
+	["hide_bloodsucker"]	= "pelt",
+	["hide_psy_dog"]		= "pelt",
+	["hide_pseudodog"]		= "pelt",
+	["hide_boar"]			= "pelt",
+	["hide_flesh"]			= "pelt",
+}
+
+function get_artefact_from_container(sec)
+	local res -- each call must be independent of the previously decoded container
+	if sec then
+		if (string.find(sec, "(lead.-_box)",3)) then
+			res = sec:gsub("_lead_box", "")
+		elseif (string.find(sec, "(af.-_iam)",3)) then
+			res = sec:gsub("_af_iam", "")
+		elseif (string.find(sec, "(af.-_aac)",3)) then
+			res = sec:gsub("_af_aac", "")
+		elseif (string.find(sec, "(af.-_aam)",3)) then
+			res = sec:gsub("_af_aam", "")
+		end
+	end
+	return res
+end
+
+function set_on_slot(slot_item)
+	
+	local slot_item_id = slot_item:id()
+	local slot_item_sec = slot_item:section()
+	local slot_item_cat = categories[slot_item_sec]
+	
+	-- if these are junk artefact, skip them
+	if (SYS_GetParam(0, slot_item_sec, "kind", "") == "i_arty_junk") then return end
+	
+	local actor = db.actor
+	actor:iterate_belt( function (owner, obj)
+		
+		-- if the artifact fits on the belt, skip them
+		if (obj:id() == slot_item_id) then return end
+		
+		local sec = obj:section()
+		local cat = categories[sec]
+		
+		-- if the artefact is in a container
+		if (SYS_GetParam(0, sec, "kind", "") == "i_arty_cont") then
+			sec = get_artefact_from_container(sec) -- get sec of artefact in container
+			cat = categories[sec] -- get category of artefact in container
+		end
+		
+		-- remove identical or similar artefact from the belt
+		if (sec == slot_item_sec) or cat and slot_item_cat and (cat == slot_item_cat) then
+			actor:move_to_ruck(obj)
+		end
+	end)
+end
+
+function on_game_start()
+	RegisterScriptCallback("actor_item_to_belt", set_on_slot)
+end

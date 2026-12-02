@@ -1,0 +1,104 @@
+{
+  "result": "PASS",
+  "source_save": "D:/Anomaly/appdata/savedgames/1.scop",
+  "source_save_time": "2026-11-04 21:13:58 Europe/Moscow",
+  "group_id": 26631,
+  "actual_save_input_replayed": true,
+  "engine_playtest": false,
+  "save_edited": false,
+  "versions": {
+    "1.2.8": {
+      "npcs": [
+        {
+          "id": 26632,
+          "rank": "trainee",
+          "before_result": "active_quest",
+          "original_inventory_ids": [
+            26633
+          ]
+        },
+        {
+          "id": 26634,
+          "rank": "novice",
+          "before_result": "protected_squad",
+          "original_inventory_ids": [
+            26635
+          ]
+        },
+        {
+          "id": 26636,
+          "rank": "novice",
+          "before_result": "active_quest",
+          "original_inventory_ids": [
+            26637
+          ]
+        }
+      ],
+      "created": 0,
+      "released": 0
+    },
+    "1.3.0": {
+      "npcs": [
+        {
+          "id": 26632,
+          "rank": "trainee",
+          "before_result": "pending",
+          "original_inventory_ids": [
+            26633
+          ],
+          "after_result": "done",
+          "inventory_after": [
+            {
+              "id": 26633,
+              "section": "device_pda"
+            },
+            {
+              "id": 40000,
+              "section": "wpn_fnx45"
+            }
+          ]
+        },
+        {
+          "id": 26634,
+          "rank": "novice",
+          "before_result": "pending",
+          "original_inventory_ids": [
+            26635
+          ],
+          "after_result": "done",
+          "inventory_after": [
+            {
+              "id": 26635,
+              "section": "device_pda"
+            },
+            {
+              "id": 40001,
+              "section": "wpn_type63"
+            }
+          ]
+        },
+        {
+          "id": 26636,
+          "rank": "novice",
+          "before_result": "pending",
+          "original_inventory_ids": [
+            26637
+          ],
+          "after_result": "done",
+          "inventory_after": [
+            {
+              "id": 26637,
+              "section": "device_pda"
+            },
+            {
+              "id": 40002,
+              "section": "wpn_winchester1873"
+            }
+          ]
+        }
+      ],
+      "created": 3,
+      "released": 0
+    }
+  }
+}

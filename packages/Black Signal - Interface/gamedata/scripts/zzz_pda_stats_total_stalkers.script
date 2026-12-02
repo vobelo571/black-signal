@@ -1,0 +1,9 @@
+-- pda.actor_rank_place and pda.coc_ranking_list must be unlocalized!
+
+local calculate_rankings_og = pda.calculate_rankings
+function pda.calculate_rankings()
+	calculate_rankings_og()
+	local stalkers_count = #pda.coc_ranking_list
+	pda.actor_rank_place = pda.actor_rank_place .. "/" .. stalkers_count
+	-- news_manager.send_tip(db.actor, pda.actor_rank_place)
+end

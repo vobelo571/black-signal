@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_supply_finish">
+    <text>Выручил. Забирай оплату.</text>
+  </string>
+  <string id="st_flx_supply_camp_title">
+    <text>Запасы для стоянки: %s</text>
+  </string>
+  <string id="st_flx_supply_camp_reason">
+    <text>На стоянке заканчиваются еда и аптечные припасы. Нужен запас для следующей группы.</text>
+  </string>
+  <string id="st_flx_supply_camp_descr">
+    <text>На стоянке заканчиваются еда и аптечные припасы. Нужен запас для следующей группы. Нужно принести: %s.</text>
+  </string>
+  <string id="st_flx_supply_camp_fetch">
+    <text>На стоянке заканчиваются еда и аптечные припасы. Нужен запас для следующей группы. Сможешь достать %s?</text>
+  </string>
+  <string id="st_flx_supply_repair_title">
+    <text>Материалы для ремонта: %s</text>
+  </string>
+  <string id="st_flx_supply_repair_reason">
+    <text>Чиним снаряжение и укрепляем лагерь. Нужны расходные материалы.</text>
+  </string>
+  <string id="st_flx_supply_repair_descr">
+    <text>Чиним снаряжение и укрепляем лагерь. Нужны расходные материалы. Нужно принести: %s.</text>
+  </string>
+  <string id="st_flx_supply_repair_fetch">
+    <text>Чиним снаряжение и укрепляем лагерь. Нужны расходные материалы. Сможешь достать %s?</text>
+  </string>
+  <string id="st_flx_supply_electronics_title">
+    <text>Для связного узла: %s</text>
+  </string>
+  <string id="st_flx_supply_electronics_reason">
+    <text>Собираем рабочее место связиста. Ищем детали и оборудование для ремонта электроники.</text>
+  </string>
+  <string id="st_flx_supply_electronics_descr">
+    <text>Собираем рабочее место связиста. Ищем детали и оборудование для ремонта электроники. Нужно принести: %s.</text>
+  </string>
+  <string id="st_flx_supply_electronics_fetch">
+    <text>Собираем рабочее место связиста. Ищем детали и оборудование для ремонта электроники. Сможешь достать %s?</text>
+  </string>
+  <string id="st_flx_supply_lighting_title">
+    <text>Свет для убежища: %s</text>
+  </string>
+  <string id="st_flx_supply_lighting_reason">
+    <text>В убежище темно, а ночные дежурства никто не отменял. Нужен переносимый светильник.</text>
+  </string>
+  <string id="st_flx_supply_lighting_descr">
+    <text>В убежище темно, а ночные дежурства никто не отменял. Нужен переносимый светильник. Нужно принести: %s.</text>
+  </string>
+  <string id="st_flx_supply_lighting_fetch">
+    <text>В убежище темно, а ночные дежурства никто не отменял. Нужен переносимый светильник. Сможешь достать %s?</text>
+  </string>
+  <string id="st_flx_supply_storage_title">
+    <text>Порядок на складе: %s</text>
+  </string>
+  <string id="st_flx_supply_storage_reason">
+    <text>Нужно разобрать склад и устроить места для снаряжения. Принеси предмет в инвентаре, до установки.</text>
+  </string>
+  <string id="st_flx_supply_storage_descr">
+    <text>Нужно разобрать склад и устроить места для снаряжения. Принеси предмет в инвентаре, до установки. Нужно принести: %s.</text>
+  </string>
+  <string id="st_flx_supply_storage_fetch">
+    <text>Нужно разобрать склад и устроить места для снаряжения. Принеси предмет в инвентаре, до установки. Сможешь достать %s?</text>
+  </string>
+  <string id="st_flx_supply_furniture_title">
+    <text>Обустроить убежище: %s</text>
+  </string>
+  <string id="st_flx_supply_furniture_reason">
+    <text>Обживаем новое убежище. Нужны обычные вещи для быта, а не оружие. Принеси предмет в инвентаре.</text>
+  </string>
+  <string id="st_flx_supply_furniture_descr">
+    <text>Обживаем новое убежище. Нужны обычные вещи для быта, а не оружие. Принеси предмет в инвентаре. Нужно принести: %s.</text>
+  </string>
+  <string id="st_flx_supply_furniture_fetch">
+    <text>Обживаем новое убежище. Нужны обычные вещи для быта, а не оружие. Принеси предмет в инвентаре. Сможешь достать %s?</text>
+  </string>
+</string_table>

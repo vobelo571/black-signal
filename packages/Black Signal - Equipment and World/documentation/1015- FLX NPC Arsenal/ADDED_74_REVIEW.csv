@@ -1,0 +1,75 @@
+﻿sec,spawn_section,category,tier,minimum_rank,role,rule_source,origin,family,cost,primitive,experienced_light,master_light,master_exo,source
+pri_a17_gauss_rifle,wpn_gauss,heavy,4,7,elite,reviewed,neutral,gauss,85860,False,False,False,False,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_gauss.ltx
+wpn_abakan,wpn_abakan,rifle,3,5,specialist,reviewed,east,abakan,35850,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_abakan.ltx
+wpn_ace21,wpn_ace21,rifle,3,5,specialist,reviewed,west,ace21,38580,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_galil.ltx
+wpn_ak,wpn_ak,rifle,3,3,service,reviewed,east,ak,22650,False,True,True,True,D:\GAMMA\mods\421- AK Family Reanimation - NickolasNikova\gamedata\configs\items\weapons\w_ak.ltx
+wpn_ak101_camo,wpn_ak101_camo,rifle,3,3,service,reviewed,west,ak,38380,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_ak101.ltx
+wpn_ak102,wpn_ak102,rifle,3,3,service,reviewed,west,ak,33850,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_ak102.ltx
+wpn_ak103_camo,wpn_ak103_camo,rifle,3,3,service,reviewed,east,ak,38980,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_ak103.ltx
+wpn_ak104,wpn_ak104,rifle,3,3,service,reviewed,east,ak,66550,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_ak104.ltx
+wpn_ak12,wpn_ak12,rifle,3,5,specialist,reviewed,east,ak,46880,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_ak12.ltx
+wpn_ak12_custom,wpn_ak12_custom,rifle,3,6,specialist,reviewed,east,ak,70000,False,False,True,True,D:\GAMMA\mods\78- EFT Reposition BAS JSRS patch - sneaky\gamedata\configs\items\weapons\w_ak12_custom.ltx
+wpn_ak12_custom_mono_kit,wpn_ak12_custom_mono_kit,rifle,4,7,elite,reviewed,east,ak,70000,False,False,True,True,D:\GAMMA\mods\78- EFT Reposition BAS JSRS patch - sneaky\gamedata\configs\items\weapons\w_ak12_custom.ltx
+wpn_ak74m_camo,wpn_ak74m_camo,rifle,3,3,service,reviewed,east,ak,30980,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_ak74m.ltx
+wpn_akms,wpn_akms,rifle,3,3,service,reviewed,east,ak,28780,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_akm.ltx
+wpn_aks,wpn_aks,rifle,3,3,service,reviewed,east,aks,22650,False,True,True,True,D:\GAMMA\mods\421- AK Family Reanimation - NickolasNikova\gamedata\configs\items\weapons\w_ak.ltx
+wpn_aks74_new,wpn_aks74_new,rifle,3,3,service,reviewed,east,aks74,26950,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_aks74.ltx
+wpn_ar15_freedom,wpn_ar15_freedom,rifle,4,7,elite,reviewed,west,ar15,140820,False,False,True,True,D:\GAMMA\mods\G.A.M.M.A. Weapon Pack\gamedata\configs\items\weapons\w_ar15_freedom.ltx
+wpn_aug_a3,wpn_aug_a3,rifle,3,5,specialist,reviewed,west,aug,43600,False,False,True,True,D:\GAMMA\mods\66- EFT Reposition Main - sneaky\gamedata\configs\items\weapons\w_aug_a3.ltx
+wpn_aug_a3_custom_bas,wpn_aug_a3_custom_bas,rifle,3,6,specialist,reviewed,west,aug,73600,False,False,True,True,D:\GAMMA\mods\78- EFT Reposition BAS JSRS patch - sneaky\gamedata\configs\items\weapons\w_aug_a3_custom_bas.ltx
+wpn_aug_modern,wpn_aug_modern,rifle,3,5,specialist,reviewed,west,aug,40680,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_aug.ltx
+wpn_dtmdr,wpn_dtmdr,rifle,3,5,specialist,reviewed,west,dtmdr,33880,False,False,True,True,D:\GAMMA\mods\404- DesertTech MDR Pack - Andtheherois & Bert\gamedata\configs\items\weapons\w_dtmdr.ltx
+wpn_dtmdr_sup,wpn_dtmdr_sup,rifle,3,6,specialist,reviewed,west,dtmdr,46880,False,False,True,True,D:\GAMMA\mods\404- DesertTech MDR Pack - Andtheherois & Bert\gamedata\configs\items\weapons\w_dtmdr.ltx
+wpn_fal,wpn_fal,rifle,3,3,service,reviewed,west,fal,31300,False,True,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_fal.ltx
+wpn_fn2000_camo,wpn_fn2000_camo,rifle,3,5,specialist,reviewed,west,fn2000,53650,False,False,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_fn2000.ltx
+wpn_fn2000_custom,wpn_fn2000_custom,rifle,3,6,specialist,reviewed,west,fn2000,49350,False,False,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_fn2000.ltx
+wpn_fnc,wpn_fnc,rifle,3,3,service,reviewed,west,fnc,27000,False,True,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_fnc.ltx
+wpn_fort500,wpn_fort500,shotgun,2,2,service,reviewed,neutral,fort500,17700,False,True,False,False,D:\GAMMA\mods\66- EFT Reposition Main - sneaky\gamedata\configs\items\weapons\w_fort500.ltx
+wpn_g3,wpn_g3,rifle,3,3,service,reviewed,west,g3,39880,False,True,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_g3sg1.ltx
+wpn_g36,wpn_g36,rifle,3,3,service,reviewed,west,g36,48850,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_g36.ltx
+wpn_g36_camo,wpn_g36_camo,rifle,3,3,service,reviewed,west,g36,43850,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_g36.ltx
+wpn_g3sg1,wpn_g3sg1,rifle,3,5,specialist,reviewed,west,g3sg1,43980,False,False,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_g3sg1.ltx
+wpn_grot_short,wpn_grot_short,rifle,3,5,specialist,reviewed,west,grot,56400,False,False,True,True,D:\GAMMA\mods\490- MSBS Grot - Bert\gamedata\configs\items\weapons\w_grot_short.ltx
+wpn_grot_short_tan,wpn_grot_short_tan,rifle,3,5,specialist,reviewed,west,grot,56400,False,False,True,True,D:\GAMMA\mods\490- MSBS Grot - Bert\gamedata\configs\items\weapons\w_grot_short_tan.ltx
+wpn_hk417,wpn_hk417,rifle,3,5,specialist,reviewed,west,hk417,35000,False,False,True,True,D:\GAMMA\mods\66- EFT Reposition Main - sneaky\gamedata\configs\items\weapons\w_hk417.ltx
+wpn_ks23_kaban_kab_up,wpn_ks23_kaban_kab_up,shotgun,3,6,specialist,reviewed,east,ks23,38950,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_ks23.ltx
+wpn_l85,wpn_l85,rifle,3,3,service,reviewed,west,l85,53860,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_l85.ltx
+wpn_l85_m3,wpn_l85_m3,rifle,3,6,specialist,reviewed,west,l85,78330,False,False,True,True,D:\GAMMA\mods\78- EFT Reposition BAS JSRS patch - sneaky\gamedata\configs\items\weapons\w_l85_m3.ltx
+wpn_l85_modern,wpn_l85_modern,rifle,3,5,specialist,reviewed,west,l85,53860,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_l85.ltx
+wpn_lr300,wpn_lr300,rifle,3,3,service,reviewed,west,lr300,29230,False,True,True,True,D:\GAMMA\mods\461- GAMMA Immaculate Munitions Pack GIMP - andtheherois\gamedata\configs\items\weapons\w_lr300.ltx
+wpn_lr300_camo,wpn_lr300_camo,rifle,3,3,service,reviewed,west,lr300,29230,False,True,True,True,D:\GAMMA\mods\461- GAMMA Immaculate Munitions Pack GIMP - andtheherois\gamedata\configs\items\weapons\w_lr300.ltx
+wpn_m16,wpn_m16,rifle,3,3,service,reviewed,west,m16,35690,False,True,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_m16.ltx
+wpn_m16a2,wpn_m16a2,rifle,3,3,service,reviewed,west,m16a2,35880,False,True,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_m16.ltx
+wpn_m4_butcher,wpn_m4_butcher,rifle,4,7,elite,reviewed,west,ar15,91640,False,False,True,True,D:\GAMMA\mods\78- EFT Reposition BAS JSRS patch - sneaky\gamedata\configs\items\weapons\w_m4_butcher.ltx
+wpn_m4a1_camo,wpn_m4a1_camo,rifle,3,3,service,reviewed,west,ar15,29230,False,True,True,True,D:\GAMMA\mods\461- GAMMA Immaculate Munitions Pack GIMP - andtheherois\gamedata\configs\items\weapons\w_m4a1.ltx
+wpn_m60,wpn_m60,lmg,3,6,specialist,reviewed,west,m60,67000,False,False,True,True,D:\GAMMA\mods\66- EFT Reposition Main - sneaky\gamedata\configs\items\weapons\w_m60.ltx
+wpn_mac10,wpn_mac10,smg,1,1,budget,reviewed,east,mac10,17420,False,True,False,False,Live engine system.ltx
+wpn_mk14,wpn_mk14,rifle,3,5,specialist,reviewed,west,mk14,40000,False,False,True,True,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_mk14.ltx
+wpn_mossberg590,wpn_mossberg590,shotgun,2,2,service,reviewed,neutral,mossberg590,19960,False,True,False,False,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_mossberg590.ltx
+wpn_pkm,wpn_pkm,lmg,3,6,specialist,reviewed,east,pkm,53850,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_pkm.ltx
+wpn_pkm_zulus,wpn_pkm_zulus,lmg,4,7,elite,reviewed,east,pkm,83850,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_pkm.ltx
+wpn_pkp,wpn_pkp,lmg,4,7,elite,reviewed,east,pkp,63850,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_pkm.ltx
+wpn_protecta_aim,wpn_protecta_aim,shotgun,2,3,service,reviewed,neutral,protecta,33780,False,True,False,False,D:\GAMMA\mods\384- Armsel Protecta Reanimation - NickolasNikova\gamedata\configs\items\weapons\w_protecta.ltx
+wpn_protecta_camo,wpn_protecta_camo,shotgun,2,3,service,reviewed,neutral,protecta,33850,False,True,False,False,D:\GAMMA\mods\384- Armsel Protecta Reanimation - NickolasNikova\gamedata\configs\items\weapons\w_protecta.ltx
+wpn_protecta_custom,wpn_protecta_custom,shotgun,2,3,service,reviewed,neutral,protecta,30650,False,True,False,False,D:\GAMMA\mods\384- Armsel Protecta Reanimation - NickolasNikova\gamedata\configs\items\weapons\w_protecta.ltx
+wpn_saiga12s,wpn_saiga12s,shotgun,3,5,specialist,reviewed,east,saiga12s,31680,False,False,True,True,D:\GAMMA\mods\90- EFT Reposition Gun's Replacers patch - sneaky\gamedata\configs\items\weapons\w_saiga.ltx
+wpn_scar_new,wpn_scar_new,rifle,3,5,specialist,reviewed,west,scar,55880,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_scar.ltx
+wpn_sig550_camo,wpn_sig550_camo,rifle,3,3,service,reviewed,west,sig550,43580,False,True,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_sig550.ltx
+wpn_sig550_luckygun,wpn_sig550_luckygun,rifle,3,5,specialist,reviewed,west,sig550,45860,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_sig550.ltx
+wpn_sig550_sniper,wpn_sig550_sniper,rifle,3,5,specialist,reviewed,west,sig550,43580,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_sig550.ltx
+wpn_sig552,wpn_sig552,rifle,3,4,service,reviewed,west,sig552,43580,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_sig552.ltx
+wpn_sks,wpn_sks,sniper,1,1,budget,reviewed,east,sks,19580,True,True,False,False,D:\GAMMA\mods\74- EFT Reposition BWRR vanilla stats patch - sneaky\gamedata\configs\items\weapons\w_sks.ltx
+wpn_sks_modern,wpn_sks_modern,sniper,1,1,budget,reviewed,east,sks,22960,True,True,False,False,D:\GAMMA\mods\74- EFT Reposition BWRR vanilla stats patch - sneaky\gamedata\configs\items\weapons\w_sks.ltx
+wpn_sks_tac,wpn_sks_tac,sniper,2,4,specialist,reviewed,east,sks,25580,True,False,False,False,D:\GAMMA\mods\78- EFT Reposition BAS JSRS patch - sneaky\gamedata\configs\items\weapons\w_sks_tac.ltx
+wpn_spas12_nimble,wpn_spas12_nimble,shotgun,3,4,service,reviewed,neutral,spas12,29390,False,False,True,True,D:\GAMMA\mods\316- SPAS12 Reanimation & Remodel - Firebreath\gamedata\configs\items\weapons\w_spas12.ltx
+wpn_svd,wpn_svd,sniper,3,5,specialist,reviewed,east,svd,40550,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_svd.ltx
+wpn_svd_nimble,wpn_svd_nimble,sniper,3,6,specialist,reviewed,east,svd,40550,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_svd.ltx
+wpn_svu_alt,wpn_svu_alt,sniper,3,5,specialist,reviewed,east,svu,48850,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_svu.ltx
+wpn_toz34_bull,wpn_toz34_bull,shotgun,2,4,specialist,reviewed,east,toz34,98950,True,False,False,False,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_toz34.ltx
+wpn_type63,wpn_type63,rifle,1,1,budget,reviewed,east,type63,17880,False,True,False,False,D:\GAMMA\mods\70- EFT Reposition AWAR patch - sneaky\gamedata\configs\items\weapons\w_type63.ltx
+wpn_ump45,wpn_ump45,smg,2,3,service,reviewed,west,ump45,28980,False,True,False,False,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_ump45.ltx
+wpn_val_modern,wpn_val_modern,rifle,3,5,specialist,reviewed,east,val,38860,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_val.ltx
+wpn_vepr,wpn_vepr,shotgun,3,5,specialist,reviewed,east,vepr,48680,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_vepr12.ltx
+wpn_vintorez,wpn_vintorez,rifle,3,5,specialist,reviewed,east,vintorez,40580,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_vintorez.ltx
+wpn_vintorez_nimble,wpn_vintorez_nimble,rifle,3,5,specialist,reviewed,east,vintorez,40580,False,False,True,True,D:\GAMMA\mods\410- 3DSS for GAMMA - Redotix99 & Andtheherois & party50\gamedata\configs\items\weapons\w_vintorez.ltx
+wpn_xm8,wpn_xm8,rifle,3,5,specialist,reviewed,west,xm8,43880,False,False,True,True,D:\GAMMA\mods\66- EFT Reposition Main - sneaky\gamedata\configs\items\weapons\w_xm8.ltx

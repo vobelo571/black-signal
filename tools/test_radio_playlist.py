@@ -3,7 +3,7 @@ from pathlib import Path
 
 def run():
     from lupa.luajit21 import LuaRuntime
-    path=Path(__file__).resolve().parents[1]/'modules/personal-radio/gamedata/scripts/ui_pda_radio_tab.script'
+    path=Path(__file__).resolve().parents[1]/'packages/Black Signal - Interface/gamedata/scripts/ui_pda_radio_tab.script'
     source=path.read_bytes(); start=source.index(b'local plyr_num_of_tracks')
     block=source[start:source.index(b'local plyr_state',start)]
     fixtures=[('empty',[],1,0),('marker',['.keep'],1,0),

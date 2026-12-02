@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='windows-1251'?>
+<string_table>
+  <string id="st_flx_app_title_tasks">
+    <text>Map &amp; objectives</text>
+  </string>
+  <string id="st_flx_app_title_taskboard">
+    <text>Contracts</text>
+  </string>
+  <string id="st_flx_app_title_ranking">
+    <text>Stalkers &amp; statistics</text>
+  </string>
+  <string id="st_flx_app_title_relations">
+    <text>Factions &amp; ranking</text>
+  </string>
+  <string id="st_flx_app_title_contacts">
+    <text>Contacts</text>
+  </string>
+  <string id="st_flx_app_title_encyclopedia">
+    <text>Knowledge archive</text>
+  </string>
+  <string id="st_flx_app_title_radio">
+    <text>Personal music</text>
+  </string>
+  <string id="st_flx_app_title_logs">
+    <text>Event journal</text>
+  </string>
+  <string id="st_flx_app_knowledge_guidance">
+    <text>Choose a category on the left, then an article.\n\nReference text and illustrations will appear here.</text>
+  </string>
+  <string id="st_flx_app_ranking_leaders">
+    <text>RANKING LEADERS</text>
+  </string>
+  <string id="st_flx_app_music_subtitle">
+    <text>Music from your collection</text>
+  </string>
+  <string id="st_flx_app_music_current">
+    <text>CURRENT TRACK</text>
+  </string>
+</string_table>

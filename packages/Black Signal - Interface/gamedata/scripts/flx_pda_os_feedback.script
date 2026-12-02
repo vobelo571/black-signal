@@ -1,0 +1,124 @@
+-- Live-widget feedback. Retain only owner handles and scalar rectangles, never list rows.
+local owners, view = {}, nil
+local last_section, last_tick, hover, strength, pulse = nil,nil,nil,0,nil
+local hover_live=false
+local fields={"previous","next","btn_restock","btn","btn_refresh","btn_confirm_yes","btn_confirm_no",
+ "btn_radio_v_down","btn_radio_v_up","btn_radio_stop","btn_radio_start","btn_plyr_playlist",
+ "btn_plyr_loop","btn_plyr_shuffle","btn_plyr_v_down","btn_plyr_v_up","btn_plyr_prev",
+ "btn_plyr_stop","btn_plyr_start","btn_plyr_next"}
+function bind(section,owner) owners[section]=owner end
+local function rect(w)
+ local r=Frect():set(0,0,0,0);w:GetAbsoluteRect(r)
+ return {x=r.x1,y=r.y1,w=r.x2-r.x1,h=r.y2-r.y1}
+end
+local function candidate(w,clip)
+ if not w or not w:IsShown() or not w:IsEnabled() or not w:IsCursorOverWindow() then return end
+ local r=rect(w)
+ if clip then
+  local right=math.min(r.x+r.w,clip.x+clip.w);local bottom=math.min(r.y+r.h,clip.y+clip.h)
+  r.x=math.max(r.x,clip.x);r.y=math.max(r.y,clip.y);r.w=right-r.x;r.h=bottom-r.y
+ end
+ if r.w>1 and r.h>1 then return r end
+end
+function reveal(widget)
+ if widget and widget:IsShown() then
+  pulse={at=time_global(),bounds=rect(widget),role="background",duration=220}
+ end
+end
+local function find(owner)
+ if not owner or not owner:IsShown() then return end
+ if owner.confirm_dialog_visible then
+  return candidate(owner.btn_confirm_yes) or candidate(owner.btn_confirm_no)
+ end
+ for _,name in ipairs(fields) do local r=candidate(owner[name]);if r then return r end end
+ for _,name in ipairs({"buttons","btn_radio_ch"}) do
+  for _,w in ipairs(owner[name] or {}) do local r=candidate(w);if r then return r end end
+ end
+ if owner.invictus_view then
+  local r=candidate(owner.invictus_view.button);if r then return r end
+ end
+ for _,column in ipairs(owner.relations or {}) do
+  for _,cell in pairs(column) do
+   local r=candidate(cell)
+   if r then r.readonly=true;return r end
+  end
+ end
+ for _,name in ipairs({"category_list","article_list"}) do
+  local list=owner[name]
+  if list and list:IsShown() and list:IsEnabled() and list:IsCursorOverWindow() then
+   local clip=rect(list)
+   for i=0,math.min(list:GetSize(),256)-1 do
+    local r=candidate(list:GetItemByIndex(i),clip);if r then return r end
+   end
+  end
+ end
+end
+local function reset()
+ if view then for _,w in ipairs(view) do w:Show(false) end end
+ hover=nil;strength=0;pulse=nil;last_tick=nil;hover_live=false
+end
+local function create(menu)
+ local xml=CScriptXmlInit();xml:ParseFile("flx_pda_os_feedback.xml");view={}
+ for _,name in ipairs({"wash","underline","press"}) do
+  local w=xml:InitStatic(name,menu);w:Enable(false);w:Show(false);view[#view+1]=w
+ end
+end
+local function place(w,r,origin,alpha,line,role)
+ w:SetWndPos(vector2():set(r.x-origin.x,r.y-origin.y+(line and r.h-2 or 0)))
+ w:SetWndSize(vector2():set(r.w,line and 2 or r.h))
+ w:SetTextureColor(flx_pda_os_theme.color(role or "accent",nil,math.floor(alpha)))
+ w:Show(alpha>=1)
+end
+function press(key)
+ if not DIK_keys or key~=DIK_keys.MOUSE_1 or not hover or not hover_live or hover.readonly then return end
+ local menu=ActorMenu.get_pda_menu()
+ if not menu:IsShown() or menu:GetActiveSection()~=last_section then return end
+ pulse={at=time_global(),bounds={x=hover.x,y=hover.y,w=hover.w,h=hover.h}}
+end
+function update(menu)
+ if not menu or not db.actor or not menu:IsShown() or
+  (flx_pda_os_boot and flx_pda_os_boot.is_active()) or
+  (flx_pda_os_events and flx_pda_os_events.is_active()) then reset();last_section=nil;return end
+ local section=menu:GetActiveSection()
+ if section=="eptNPC" then reset();last_section=nil;return end
+ if section~=last_section then
+  reset();last_section=section
+  if view then for _,w in ipairs(view) do
+   w:SetAutoDelete(false);menu:DetachChild(w);menu:AttachChild(w);w:SetAutoDelete(true)
+  end end
+ end
+ local now=time_global()
+ if last_tick and now-last_tick<25 then return end
+ local dt=last_tick and math.min(100,math.max(0,now-last_tick)) or 25;last_tick=now
+ local hit=find(owners[section])
+ if not hit and flx_pda_os_native_regions then hit=flx_pda_os_native_regions.hit(menu) end
+ if not hit then
+  local tabs=menu:GetTabControl()
+  for _,id in ipairs({"eptDesktop","eptTasks","eptTaskboard","eptRanking","eptRelations","eptEncyclopedia","eptRadio","eptLogs"}) do
+   hit=candidate(tabs:GetButtonById(id));if hit then break end
+  end
+ end
+ if hit and (not hover or hit.x~=hover.x or hit.y~=hover.y or hit.w~=hover.w or hit.h~=hover.h) then strength=0;pulse=nil end
+ hover_live=hit~=nil
+ if hit then hover=hit end
+ local target=hit and 1 or 0
+ strength=strength+(target-strength)*(1-math.exp(-dt/65))
+ if strength<0.01 and not hit then hover=nil;strength=0 end
+ if not view and (hover or pulse) then create(menu) end
+ if not view then return end
+ local origin=rect(menu)
+ if hover then place(view[1],hover,origin,24*strength);place(view[2],hover,origin,170*strength,true)
+ else view[1]:Show(false);view[2]:Show(false) end
+ local duration=pulse and (pulse.duration or 180) or 180
+ if pulse and now-pulse.at<duration then
+  place(view[3],pulse.bounds,origin,(pulse.role and 150 or 65)*(1-(now-pulse.at)/duration)^2,false,pulse.role)
+ else pulse=nil;view[3]:Show(false) end
+end
+function get_status() return {hovered=hover_live,strength=strength,pressed=pulse~=nil} end
+function on_game_start()
+ RegisterScriptCallback("actor_on_update",function()update(ActorMenu.get_pda_menu())end)
+ RegisterScriptCallback("on_before_key_press",press)
+ local function unload()owners={};view=nil;hover=nil;strength=0;pulse=nil;last_tick=nil;hover_live=false;last_section=nil end
+ RegisterScriptCallback("on_screen_resolution_changed",unload)
+ RegisterScriptCallback("actor_on_first_update",unload)
+end

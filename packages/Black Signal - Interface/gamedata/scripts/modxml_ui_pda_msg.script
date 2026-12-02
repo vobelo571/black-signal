@@ -1,0 +1,2 @@
+-- FLX integration: PDA OS 1017 owns PDA geometry/messages.
+function on_xml_read() end

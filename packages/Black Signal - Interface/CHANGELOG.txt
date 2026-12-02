@@ -1,0 +1,37 @@
+2026-11-21 — UI-003: save dialog / Delete All Saves compatibility
+
+Reported fatal: CUIXmlInit::Init3tButton, form:btn_delete_all missing in
+ui_mm_load_dlg_16.xml. SOTA layouts had replaced the original Delete All Saves
+layout while its ui_load_dialog.script remained effective.
+
+Added the localized button to all three shipped load-dialog layouts (default,
+16:9, 21:9), on a separate row inside the expanded form. SOTA background and
+existing controls are retained. Deletion logic and confirmation are unchanged.
+No saves were opened, modified or deleted during this fix.
+
+Regression test checks every literal xml:Init* path required by the actual
+script against each layout, and verifies button bounds and row separation.
+In-game menu verification remains to be performed.
+
+2026-11-21 — UI-004: radiation protection with equipped artifacts
+
+Reproduced the reported nil-key r_float_ex crash through the shipped SOTA
+radiation UI calculation with an artifact on the belt. Radiation has no cap
+parameter in combat ADB. Explicitly clear the private UI radiation cap/limiter
+and skip optional cap reads when no key exists (belt totals and item preview).
+Combat ADB and damage calculations are unchanged.
+
+Tests now reject nil INI keys rather than silently accepting them. Regression
+covers fresh state and a previous Explosion calculation, verifies radiation
+value and unchanged combat state. Reproduced before fix; passes after fix.
+In-game inventory verification remains to be performed.
+
+2026-11-21 — UI-005: missing ammunition wheel background
+
+Game log confirms missing ui_hud2_wheel_usable_ammo. GRIP SOTA layouts reference
+the optional SOTA Ammo Wheel No Old Ones background, whose descriptor and DDS
+were absent from the installed selection. Added the original z_ui_wheel_ammo.xml
+descriptor and ui_wheel_usable_ammo.dds from SOTA v1.6.2.1. No weapon scripts,
+ammo selection logic or item icons changed. All three layout references resolve
+to the restored atlas; test checks atlas bounds and transparent background.
+In-game visual verification remains to be performed.

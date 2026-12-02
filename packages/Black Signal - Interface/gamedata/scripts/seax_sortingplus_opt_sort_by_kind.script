@@ -1,0 +1,172 @@
+get_sort_kind = zzz_rax_sortingplus_mcm.get_sort_kind
+
+function sort_by_kind_factory(t)
+    -- grab references to zzz_rax_sortingplus_mcm variables in factory instead of
+    -- script scope in case they're reassigned at some point (reloading from MCM etc.)
+    local SORTFAVS = zzz_rax_sortingplus_mcm.SORTFAVS
+    local SORTJUNK = zzz_rax_sortingplus_mcm.SORTJUNK
+    local favorite_itms = zzz_rax_sortingplus_mcm.favorite_itms
+    local junk_itms = zzz_rax_sortingplus_mcm.junk_itms
+
+    --[[
+        Renamed import to be more descriptive.
+        Example values: {
+            favorites=0,
+            w_misc=1,
+            i_tool=5,
+            i_part=13,
+            na=38,
+            junk=100
+        }
+    ]] --
+    local kind_to_order = zzz_rax_sortingplus_mcm.item_order
+
+    -- cached sec => kind
+    local sec_to_kind = {}
+    -- cached sec => kind_to_order[get_sort_kind(sec)] sort order e.g.
+    -- {bolt=1, swiss_knife=5, prt_w_barrel_1=13}
+    local sec_to_kind_order = {}
+    -- cached width & height in grid e.g. {bolt=1, swiss_knife=1, prt_w_barrel_1=3}
+    local sec_to_width, sec_to_height = {}, {}
+
+    for k, _ in pairs(t) do
+        local item = t[k]
+        -- FIX: resolve section name FIRST, before using it as cache key
+        local sec = type(item) == "string" and item or item:section()
+
+        if not sec_to_width[sec] then
+            sec_to_width[sec] = SYS_GetParam(2, sec, "inv_grid_width", 0)
+        end
+        if not sec_to_height[sec] then
+            sec_to_height[sec] = SYS_GetParam(2, sec, "inv_grid_height", 0)
+        end
+
+        if not sec_to_kind_order[sec] then
+            local kind = sec_to_kind[sec]
+            if not kind then
+                kind = get_sort_kind(sec)
+                sec_to_kind[sec] = kind
+            end
+            sec_to_kind_order[sec] = kind_to_order[kind] or kind_to_order["na"]
+        end
+    end
+
+    -- FIX: cache loadout order once, check if it exists
+    local loadout_order = kind_to_order["loadout"]
+    -- FIX: localize magazine_binder for faster lookup in hot loop
+    local magazine_binder_local = magazine_binder
+
+    local sort_by_kind_custom = function(_, a, b)
+        -- HOT LOOP
+        a = t[a]
+        b = t[b]
+        local a_sec = a
+        local b_sec = b
+
+        if type(a_sec) ~= "string" then
+            a_sec = a:section()
+        end
+        if type(b_sec) ~= "string" then
+            b_sec = b:section()
+        end
+
+        local a_kind_order = sec_to_kind_order[a_sec]
+        local b_kind_order = sec_to_kind_order[b_sec]
+
+        -- FIX: guard loadout_order - only apply if the key actually exists in kind_to_order
+        if (loadout_order and magazine_binder_local and type(a) ~= "string" and type(b) ~= "string") then
+            if magazine_binder_local.is_carried_mag(a:id()) then
+                a_kind_order = loadout_order
+            end
+            if magazine_binder_local.is_carried_mag(b:id()) then
+                b_kind_order = loadout_order
+            end
+        end
+
+        local a_override_kind_order = kind_to_order
+            [SORTFAVS and favorite_itms[a_sec] or SORTJUNK and junk_itms[a_sec]] or
+            false
+        local b_override_kind_order = kind_to_order
+            [SORTFAVS and favorite_itms[b_sec] or SORTJUNK and junk_itms[b_sec]] or
+            false
+
+        if a_override_kind_order ~= b_override_kind_order then
+            a_kind_order = a_override_kind_order or a_kind_order
+            b_kind_order = b_override_kind_order or b_kind_order
+        end
+
+        if a_kind_order == b_kind_order then
+            if (sec_to_width[a_sec] == sec_to_width[b_sec]) then
+                if (sec_to_height[a_sec] == sec_to_height[b_sec]) then
+                    if (a_sec == b_sec) then
+                        if (type(a) == "string") then return false end
+
+                        return a:id() > b:id()
+                    end
+
+                    return a_sec < b_sec
+                end
+
+                return sec_to_height[a_sec] > sec_to_height[b_sec]
+            end
+
+            return sec_to_width[a_sec] > sec_to_width[b_sec]
+        end
+
+        -- FIX: final defensive fallback - if anything went wrong, use "na" order
+        local na_fallback = kind_to_order["na"] or 9999
+        a_kind_order = a_kind_order or na_fallback
+        b_kind_order = b_kind_order or na_fallback
+
+        return a_kind_order < b_kind_order
+    end
+
+
+    local patched_custom_FindFreeCell = function(self, obj, sec)
+        if (not sec) then
+            if (not obj) then return false end
+            sec = obj and obj:section()
+        end
+
+        local scale = SYS_GetParam(2, sec, "inv_grid_scale", 1)
+		local w = math.ceil(sec_to_width[sec] / scale)
+		local h = math.ceil(sec_to_height[sec] / scale)
+
+        if w > self.cols then return false end
+
+        if self.sort_method == "kind" then
+            -- FIX: guard rKind initialization
+            if not self.rKind then
+                self.rKind = { last = -1, current = -1, row = 1 }
+            end
+
+            local sort_kind = (magazine_binder_local and obj and magazine_binder_local.is_carried_mag(obj:id()) and "loadout")
+                or (SORTFAVS and favorite_itms[sec])
+                or (SORTJUNK and junk_itms[sec])
+                or sec_to_kind[sec]
+            self.rKind.current = kind_to_order[sort_kind] or kind_to_order["na"]
+
+            if (self.rKind.last ~= self.rKind.current) then
+                self.rKind.last = self.rKind.current
+                self.rKind.row = self.row_end + 1
+            end
+        end
+
+        local row_s = self.rKind.row
+        local rows = #self.grid
+        local cols = self.cols + 1 - w
+        self:Print(nil, "FindFreeCell for [%s] (rows: %s, cols: %s, W: %s, H: %s)", sec, rows, cols, w, h)
+
+        for r = row_s, rows do
+            for c = 1, cols do
+                if self:IsFreeRoom(r, c, w, h) then return self:TakeRoom(r, c, w, h) end
+            end
+        end
+
+        self:Grow()
+
+        return self:FindFreeCell(obj, sec)
+    end
+
+    return sort_by_kind_custom, patched_custom_FindFreeCell
+end

@@ -1,0 +1,16 @@
+Black Signal - Core and Fixes
+
+Consolidated from:
+1019- FLX Artefacts Sleep Fix
+1020- FLX Natural Combat Targeting
+1021- FLX Mechanics Fixes
+1016- FLX Script Compatibility Fixes
+1013- FLX Artefact Weight Fix
+1009- FLX Mutants No Attack Magnetism
+1006- BHS Fixes by flx
+
+Runtime files are byte-identical to the previous effective G.A.M.M.A profile.
+Only winning files are shipped. Disabled features remain archived.
+Internal script names and save keys are unchanged.
+Original documentation and attribution: documentation/
+Full source archive: D:\GAMMA\_work\black-signal-consolidation-20261121-021318\original-mods

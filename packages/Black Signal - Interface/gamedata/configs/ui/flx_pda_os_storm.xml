@@ -1,0 +1,14 @@
+<w>
+  <storm_noise x="24" y="58" width="768" height="650" stretch="1">
+    <texture>ui_flx_storm_noise_0</texture>
+  </storm_noise>
+  <storm_tear_1 x="24" y="130" width="768" height="40" stretch="1">
+    <texture>ui_flx_glitch_tear</texture>
+  </storm_tear_1>
+  <storm_tear_2 x="24" y="380" width="768" height="52" stretch="1">
+    <texture>ui_flx_glitch_tear</texture>
+  </storm_tear_2>
+  <storm_drop x="24" y="250" width="768" height="80" stretch="1">
+    <texture>ui_flx_storm_drop</texture>
+  </storm_drop>
+</w>

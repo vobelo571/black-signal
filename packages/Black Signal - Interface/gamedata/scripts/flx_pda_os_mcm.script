@@ -1,0 +1,42 @@
+-- Restock is opt-in; Invictus status/protection defaults to enabled.
+local settings = {restock_enabled = false, invictus_enabled = true}
+
+function on_mcm_load()
+    return {id = "flx_pda_os", sh = true, gr = {
+        {id = "modules", type = "desc", text = "ui_mcm_flx_pda_os_modules"},
+        {id = "restock_enabled", type = "check", val = 1, def = false},
+        {id = "invictus_enabled", type = "check", val = 1, def = true},
+        {id = "invictus_restore", type = "desc", text = "st_flx_invictus_restore_hint",
+         ui_hook_functor = {function(...)
+             if flx_pda_os_invictus_restore_ui then return flx_pda_os_invictus_restore_ui.mount(...) end
+         end}}
+    }}
+end
+
+function reload()
+    local enabled = false
+    if ui_mcm and ui_mcm.get then
+        local ok, value = pcall(ui_mcm.get, "flx_pda_os/restock_enabled")
+        enabled = ok and value == true
+    end
+    settings.restock_enabled = enabled
+    local invictus = true
+    if ui_mcm and ui_mcm.get then
+        local ok, value = pcall(ui_mcm.get, "flx_pda_os/invictus_enabled")
+        if ok and value ~= nil then invictus = value == true end
+    end
+    settings.invictus_enabled = invictus
+    if not enabled and zzz_flx_pda_trader_restock then
+        zzz_flx_pda_trader_restock.close()
+    end
+end
+
+function restock_enabled() return settings.restock_enabled end
+function invictus_enabled() return settings.invictus_enabled end
+
+function on_game_start()
+    reload()
+    RegisterScriptCallback("actor_on_first_update", reload)
+    RegisterScriptCallback("on_option_change", reload)
+    RegisterScriptCallback("on_game_load", reload)
+end

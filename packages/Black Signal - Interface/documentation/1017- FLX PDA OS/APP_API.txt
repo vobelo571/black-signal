@@ -1,0 +1,32 @@
+FLX PDA OS — добавление приложений
+
+В собственном автозагружаемом скрипте:
+
+function on_game_start()
+    ui_flx_pda_os.register_app({
+        id = "my_app",
+        title = "st_my_app_title",
+        description = "st_my_app_description",
+        icon = "ui_flx_os_icon_app",
+        launch = function(app)
+            my_app.show()
+        end
+    })
+end
+
+title/description — ID строк локализации. icon — ID UI-текстуры.
+launch возвращает false при отказе запуска. Можно указать available =
+function() return true end для фильтрации приложений при открытии рабочего
+стола. Повторная регистрация того же id заменяет приложение на месте.
+
+Для существующей вкладки вместо launch используется section = "eptTasks".
+Новая section требует собственного pda.set_active_subdialog обработчика
+и UI возврата: движок скрывает штатную панель для секций без XML-кнопки.
+Для самостоятельного окна предпочтителен launch; окно закрывается обратно
+на рабочий стол. Не вызывайте ShowDialog на уже открытом окне повторно.
+
+ui_flx_pda_os.launch_app(id) — запуск с проверкой доступности.
+ui_flx_pda_os.unregister_app(id) — убрать приложение.
+ui_flx_pda_os.get_apps() — копии описаний зарегистрированных приложений.
+ui_flx_pda_os.get_recent_apps() — последние 8 запусков за текущую сессию.
+После восьми приложений автоматически появится следующая страница.

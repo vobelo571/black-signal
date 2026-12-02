@@ -1,0 +1,105 @@
+--[[
+	Force custom upgrade indicator icon.
+	Per-slot scale + offset. Overrides SOTA MCM texture.
+--]]
+
+-- ====================== SETTINGS ======================
+local UPGRADE_TEX   = "ui_upgrade_arrow2_custom"
+local UPGRADE_ALPHA = 255
+
+-- базовый размер (рюкзак и слоты без записи в таблице)
+local DISPLAY_W = 12
+local DISPLAY_H = 16
+
+-- базовое смещение, если для слота не задано своё
+local OFFSET_X = -1
+local OFFSET_Y = -1
+
+-- коррекция для повёрнутых иконок
+local FIX_ROTATED = true
+
+--[[
+	Настройки по indx слота actor_equ:
+	  1 = cell_1 knife (часто пистолет)
+	  2 = cell_2 pistol
+	  3 = cell_3 rifle
+	  7 = outfit, 12 = helmet, 13 = backpack ...
+
+	scale — множитель размера индикатора
+	ox, oy — смещение от левого верхнего угла иконки предмета
+]]
+local SLOT_CFG = {
+	[1] = { scale = 0.80, ox = 3, oy = 4 }, -- knife / alt pistol
+	[2] = { scale = 1.00, ox = 5, oy = 0 }, -- pistol
+	[3] = { scale = 1.00, ox = 5, oy = 0 }, -- rifle
+	-- [7]  = { scale = 1.00, ox = 2, oy = 2 }, -- outfit
+	-- [12] = { scale = 1.00, ox = 1, oy = 1 }, -- helmet
+	-- [13] = { scale = 1.00, ox = 1, oy = 1 }, -- backpack
+}
+-- ======================================================
+
+local function get_slot_cfg(ci)
+	local cfg = {
+		scale = 1.0,
+		ox = OFFSET_X,
+		oy = OFFSET_Y,
+	}
+	if not (ci and ci.manual and ci.container and ci.container.ID == "actor_equ") then
+		return cfg
+	end
+	local s = SLOT_CFG[ci.indx]
+	if not s then return cfg end
+	if s.scale and s.scale > 0 then cfg.scale = s.scale end
+	if s.ox ~= nil then cfg.ox = s.ox end
+	if s.oy ~= nil then cfg.oy = s.oy end
+	return cfg
+end
+
+local function apply_custom(ci)
+	if not (ci and ci.upgr and ci.upgr:IsShown()) then
+		return
+	end
+
+	local cfg = get_slot_cfg(ci)
+	local dw = DISPLAY_W * cfg.scale
+	local dh = DISPLAY_H * cfg.scale
+
+	ci.upgr:InitTexture(UPGRADE_TEX)
+	ci.upgr:SetStretchTexture(true)
+	ci.upgr:SetWndSize(vector2():set(dw, dh))
+
+	if ci.upgr.SetTextureColor then
+		ci.upgr:SetTextureColor(GetARGB(UPGRADE_ALPHA, 255, 255, 255))
+	end
+
+	local xx = cfg.ox
+	local yy = cfg.oy
+
+	if FIX_ROTATED and ci.ico and ci.ico:GetHeading() > 0 then
+		local w_b = ci.ico:GetWidth()
+		local h_b = ci.ico:GetHeight()
+		local x_st = (w_b / 2) - (h_b / 2)
+		local y_st = h_b + x_st
+		xx = cfg.ox + x_st
+		yy = cfg.oy + (y_st - w_b)
+	end
+
+	ci.upgr:SetWndPos(vector2():set(xx, yy))
+end
+
+local base_Add_Upgrade = utils_ui.UICellItem.Add_Upgrade
+function utils_ui.UICellItem:Add_Upgrade(xml, obj, sec)
+	base_Add_Upgrade(self, xml, obj, sec)
+	apply_custom(self)
+end
+
+local base_Update = utils_ui.UICellItem.Update
+function utils_ui.UICellItem:Update(obj)
+	local res = base_Update(self, obj)
+	apply_custom(self)
+	return res
+end
+
+function on_game_start()
+	printf("=== Custom upgrade indicator loaded (%s) ===", UPGRADE_TEX)
+end

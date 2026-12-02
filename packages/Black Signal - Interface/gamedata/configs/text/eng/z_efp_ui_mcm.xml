@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	
+<!-- stat colors -->
+	<string id="ui_mcm_efp_ui_colored_stats_cap">
+		<text>Colored stats (bonus/cap)</text>
+	</string>
+	<string id="ui_mcm_efp_ui_bright_stats_cap">
+		<text>Stats color brightness (bonus/cap)</text>
+	</string>
+<!-- stats -->
+	<string id="ui_mcm_desc_stat_head_fire_wound">
+		<text>BALLISTIC RES.: HEAD</text>
+	</string>
+	<string id="ui_mcm_desc_stat_head_br_class">
+		<text>BALLISTIC CLASS: HEAD</text>
+	</string>
+	<string id="ui_mcm_desc_stat_fire_wound">
+		<text>BALLISTIC RES.: BODY</text>
+	</string>
+	<string id="ui_mcm_desc_stat_br_class">
+		<text>BALLISTIC CLASS: BODY</text>
+	</string>
+	
+</string_table>
