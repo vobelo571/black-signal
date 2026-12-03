@@ -25,7 +25,7 @@ def fomod(pack):
         for rel in tree(ROOT / component['path']):
             destination = rel if rel.startswith('gamedata/') or rel == 'FLX Radio Importer.py' else 'BLACK-SIGNAL/' + component['id'] + '/' + rel
             ET.SubElement(required, 'file', source=component['path'] + '/' + rel, destination=destination, priority='10')
-    for rel in ['README.md', 'INSTALL.md', 'CATALOG.md', 'CHANGELOG.md']:
+    for rel in ['README.md', 'INSTALL.md']:
         ET.SubElement(required, 'file', source=rel, destination='BLACK-SIGNAL/' + rel, priority='0')
     ET.SubElement(required, 'folder', source='assets', destination='BLACK-SIGNAL/assets', priority='0')
     steps = ET.SubElement(root, 'installSteps', order='Explicit')
@@ -59,7 +59,7 @@ def build(out):
         write_zip(out / component['archive'], files)
         names.append(component['archive'])
         entries.update({component['path'] + '/' + rel: source for rel, source in files.items()})
-    for rel in ['README.md', 'INSTALL.md', 'CATALOG.md', 'CHANGELOG.md']:
+    for rel in ['README.md', 'INSTALL.md']:
         entries[rel] = ROOT / rel
     entries.update({'assets/' + rel: source for rel, source in tree(ROOT / 'assets').items()})
     entries['fomod/ModuleConfig.xml'] = fomod(pack)

@@ -78,7 +78,7 @@ def validate(archives=False):
                     for rel in actual:
                         if rel not in names or hashlib.sha256(archive.read(rel)).hexdigest() != expected[rel]['sha256']: errors.append('Full ZIP data: ' + rel)
                     if archive.read('fomod/ModuleConfig.xml') != fomod(pack): errors.append('Stale FOMOD')
-                    allowed = actual | {'README.md','INSTALL.md','CATALOG.md','CHANGELOG.md','fomod/ModuleConfig.xml','fomod/info.xml'} | {'assets/' + rel for rel in tree(ROOT / 'assets')}
+                    allowed = actual | {'README.md','INSTALL.md','fomod/ModuleConfig.xml','fomod/info.xml'} | {'assets/' + rel for rel in tree(ROOT / 'assets')}
                     if set(names) != allowed: errors.append('Unexpected full ZIP content')
             verified += 1
     report = {'version': pack['version'], 'packages': len(pack['packages']), 'addons': len(pack['addons']), 'files': count,
