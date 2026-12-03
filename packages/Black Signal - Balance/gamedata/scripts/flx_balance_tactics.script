@@ -1,0 +1,295 @@
+-- Bounded tactical movement for generic stalkers; stock combat owns shooting.
+-- Uses the existing generic scheme/planner API, never enemy eligibility.
+evaid = 19261203
+actid = 19261203
+local records = {}
+local enabled = true
+local THINK_MS, SEARCH_MS, MOVE_MS, COOLDOWN_MS = 400, 9000, 2800, 7000
+
+local function copy(p) return {x=p.x,y=p.y,z=p.z} end
+local function vec(p) return vector():set(p.x,p.y,p.z) end
+local function dist2(a,b)
+    return (a.x-b.x)^2+(a.y-b.y)^2+(a.z-b.z)^2
+end
+
+local function release(id,r)
+    if r and r.vid and db.used_level_vertex_ids
+        and db.used_level_vertex_ids[r.vid] == id then
+        db.used_level_vertex_ids[r.vid] = nil
+    end
+    if r then r.vid=nil; r.goal=nil; r.phase=nil end
+end
+
+function clear(npc)
+    if not npc then return end
+    local id=npc:id()
+    release(id,records[id]); records[id]=nil
+end
+
+function reset()
+    for id,r in pairs(records) do release(id,r) end
+    records={}
+end
+
+function set_enabled(value)
+    enabled=value == true
+    if not enabled then reset() end
+end
+
+function on_option_change()
+    local value = ui_mcm and ui_mcm.get("flx_balance_tactics/enabled")
+    set_enabled(value == nil or value == true)
+end
+
+local ordinary_jobs={[0]="cover",[1]="campfire_point",[4]="walker",
+    [5]="walker",[6]="patrol",[7]="animpoint"}
+
+local function ordinary_logic(npc,st)
+    if not st.active_scheme or st.active_scheme=="nil" then return true end
+    -- Names alone are insufficient: quest guards/mechanics also use walker or
+    -- animpoint. Match the assigned non-exclusive generated simulation job.
+    local smart=xr_gulag.get_npc_smart(npc)
+    local job=smart and smart.getJob and smart:getJob(npc:id())
+    if not job or job.exclusive or ordinary_jobs[job.job_type_id]~=st.active_scheme then return false end
+    local ini=job.ltx or smart.ltx
+    if not ini or st.ini~=ini or st.section_logic~=job.section
+        or st.ini_filename~=(job.ini_path or smart.ltx_name) then return false end
+    return st.active_section==ini:r_string_ex(job.section,"active")
+end
+
+local function eligible(npc)
+    if not enabled or not npc or not npc:alive() or not IsStalker(npc) then return false end
+    local st=db.storage[npc:id()]
+    if not st or not st.flx_balance_tactics or not st.flx_balance_tactics.configured
+        or not st.flx_balance_tactics.enabled then return false end
+    -- Do not take over quests, companion orders, fixed guards or explicit schemes.
+    if get_object_story_id(npc:id()) or npc:has_info("npcx_is_companion")
+        or npc:character_community()=="zombied" or IsWounded(npc)
+        or not ordinary_logic(npc,st)
+        or st.rx_dont_shoot or (st.help_wounded and st.help_wounded.selected_id)
+        or load_var(npc,"fight_from_point") then return false end
+    if st.combat_ignore and st.combat_ignore.condlist then return false end
+    if st.overrides and (st.overrides.combat_ignore or st.overrides.enemy_ignore
+        or st.overrides.no_combat_job or st.overrides.combat_ignore_keep_when_attacked) then return false end
+    local danger=npc:best_danger()
+    if danger and danger:type()==danger_object.grenade then return false end
+    -- Exactly mirror external planner preconditions: never claim control while
+    -- our action is unavailable and thereby block the stock combat action.
+    local manager=npc:motivation_action_manager()
+    for _,id in ipairs({stalker_ids.property_danger,
+        xr_evaluators_id.sidor_wounded_base,xr_evaluators_id.wounded_exist}) do
+        local evaluator=manager:evaluator(id)
+        if not evaluator or evaluator:evaluate() then return false end
+    end
+    return true
+end
+
+local function candidate(npc,id,vid,origin)
+    if not vid or vid<0 or vid>=4294967295 or vid==npc:level_vertex_id()
+        or not npc:accessible(vid) then return nil end
+    local owner=db.used_level_vertex_ids and db.used_level_vertex_ids[vid]
+    if owner and owner~=id then return nil end
+    local p=level.vertex_position(vid)
+    local d=dist2(p,origin)
+    -- Nearby graph navigation only; no jumping floors or long blind rushes.
+    if math.abs(p.y-origin.y)>1.5 or d<2.25 or d>81 then return nil end
+    return vid,copy(p)
+end
+
+local function choose_cover(npc,r)
+    local origin=copy(npc:position())
+    local cover=npc:best_cover(vec(origin),vec(r.seen),8,1,30)
+    if cover then return candidate(npc,npc:id(),cover:level_vertex_id(),origin) end
+end
+
+local function choose_flank(npc,r)
+    local origin=copy(npc:position())
+    local dx,dz=r.seen.x-origin.x,r.seen.z-origin.z
+    local len=math.sqrt(dx*dx+dz*dz)
+    if len<3 or len>65 then return nil end
+    dx,dz=dx/len,dz/len
+    local side=npc:id()%2==0 and 1 or -1
+    for _,sign in ipairs({side,-side}) do
+        -- Mostly lateral, slight approach to the remembered contact, not its live position.
+        local dir=vector():set(-dz*sign+dx*.25,0,dx*sign+dz*.25):normalize()
+        for _,radius in ipairs({6,4}) do
+            local vid=level.vertex_in_direction(npc:level_vertex_id(),dir,radius)
+            local valid,p=candidate(npc,npc:id(),vid,origin)
+            if valid then return valid,p end
+        end
+    end
+end
+
+local function choose_search(npc,r)
+    local origin=copy(npc:position())
+    local dx,dz=r.seen.x-origin.x,r.seen.z-origin.z
+    local len=math.sqrt(dx*dx+dz*dz)
+    if len<4 or len>65 then return nil end
+    local dir=vector():set(dx/len,0,dz/len)
+    local vid=level.vertex_in_direction(npc:level_vertex_id(),dir,math.min(6,len-2))
+    return candidate(npc,npc:id(),vid,origin)
+end
+
+local function start(npc,r,vid,goal,phase,now)
+    if not vid then return false end
+    release(npc:id(),r)
+    db.used_level_vertex_ids=db.used_level_vertex_ids or {}
+    db.used_level_vertex_ids[vid]=npc:id()
+    r.vid,r.goal,r.phase=vid,goal,phase
+    r.until_time=now+MOVE_MS
+    r.cooldown=now+COOLDOWN_MS
+    r.look=copy(r.seen) -- immutable for this manoeuvre, even if a later sighting changes memory
+    return true
+end
+
+-- Called by the planner evaluator and again before issuing movement commands.
+function evaluate(npc)
+    if not eligible(npc) then clear(npc); return false end
+    local enemy=npc:best_enemy()
+    if not enemy or not enemy:alive() then clear(npc); return false end
+    local id,now=npc:id(),time_global()
+    local r=records[id]
+    if r and (r.enemy~=enemy:id() or now<r.clock) then clear(npc); r=nil end
+    if not r then r={enemy=enemy:id(),clock=now,cooldown=0}; records[id]=r end
+    r.clock=now
+    local observation,visible=flx_balance_perception.observe(npc,enemy)
+    if observation and (not r.seen_at or observation.observed_at>r.seen_at) then
+        r.seen=copy(observation.position);r.seen_at=observation.observed_at
+    end
+    if visible then
+        r.visible_since=r.visible_since or now
+        r.lost_at=nil; r.search_stage=0
+        if r.phase=="flank" or r.phase=="search" then release(id,r); return false end
+    else
+        r.visible_since=nil
+        if not observation then release(id,r);r.seen=nil;return false end
+        r.lost_at=r.lost_at or now
+        if now-r.lost_at>=SEARCH_MS then
+            release(id,r); r.search_stage=2; r.seen=nil; return false
+        end
+    end
+    if r.vid then
+        if now>=r.until_time or not npc:accessible(r.vid)
+            or (db.used_level_vertex_ids and db.used_level_vertex_ids[r.vid]~=id)
+            or dist2(npc:position(),r.goal)<1 then
+            local phase=r.phase
+            release(id,r)
+            if phase=="flank" then r.cooldown=now+700 end
+            return false
+        end
+        return true
+    end
+    if r.next_think and now<r.next_think then return false end
+    r.next_think=now+THINK_MS
+    if now<r.cooldown then return false end
+    if visible then
+        if now-r.visible_since<2000 then return false end
+        local vid,p=choose_cover(npc,r)
+        return start(npc,r,vid,p,"cover",now)
+    elseif (r.search_stage or 0)==0 and now-r.lost_at>=700 then
+        r.search_stage=1 -- at most one lateral attempt per loss of sight
+        local vid,p=choose_flank(npc,r)
+        if start(npc,r,vid,p,"flank",now) then return true end
+        r.cooldown=now+700
+    elseif r.search_stage==1 then
+        r.search_stage=2 -- one short approach towards last seen, never an endless chase
+        local vid,p=choose_search(npc,r)
+        return start(npc,r,vid,p,"search",now)
+    end
+    return false
+end
+
+class "evaluator_tactics" (property_evaluator)
+function evaluator_tactics:__init(name) super(nil,name) end
+function evaluator_tactics:evaluate() return evaluate(self.object) end
+
+class "action_tactics" (action_base)
+function action_tactics:__init(name) super(nil,name) end
+function action_tactics:initialize()
+    action_base.initialize(self)
+    self.object:set_desired_position()
+    self.object:set_desired_direction()
+    self.last_vid=nil
+end
+function action_tactics:execute()
+    action_base.execute(self)
+    if not evaluate(self.object) then return end
+    local r=records[self.object:id()]
+    self.object:set_path_type(game_object.level_path)
+    self.object:set_dest_level_vertex_id(r.vid)
+    if self.last_vid~=r.vid then
+        -- Non-firing state: stock planner regains shooting after the short movement.
+        state_mgr.set_state(self.object,"assault",nil,nil,{look_position=vec(r.look)})
+        self.last_vid=r.vid
+    end
+end
+function action_tactics:finalize()
+    action_base.finalize(self)
+    release(self.object:id(),records[self.object:id()])
+    self.last_vid=nil
+end
+
+function setup_generic_scheme(npc,ini,scheme,section,stype,temp)
+    local st=xr_logic.assign_storage_and_bind(npc,ini,scheme,section,temp)
+    st.enabled=true
+end
+
+function add_to_binder(npc,ini,scheme,section,storage,temp)
+    if not npc then return end
+    local manager=npc:motivation_action_manager()
+    if not manager then temp.needs_configured=false; return end
+    -- IDs are unique in the audited installation. Never overwrite another action.
+    if manager:action(actid) then temp.needs_configured=false; return end
+    storage.configured=false
+    manager:add_evaluator(evaid,evaluator_tactics("flx_balance_tactics"))
+    local action=action_tactics("flx_balance_tactics_move")
+    action:add_precondition(world_property(stalker_ids.property_alive,true))
+    action:add_precondition(world_property(stalker_ids.property_enemy,true))
+    action:add_precondition(world_property(stalker_ids.property_danger,false))
+    action:add_precondition(world_property(evaid,true))
+    action:add_effect(world_property(stalker_ids.property_enemy,false))
+    action:add_effect(world_property(evaid,false))
+    manager:add_action(actid,action)
+    temp.action=action
+end
+
+function configure_actions(npc,ini,scheme,section,stype,temp)
+    if not npc or not temp.action then return end
+    local manager=npc:motivation_action_manager()
+    if not manager then return end
+    temp.action:add_precondition(world_property(xr_evaluators_id.sidor_wounded_base,false))
+    temp.action:add_precondition(world_property(xr_evaluators_id.wounded_exist,false))
+    temp.action:add_effect(world_property(xr_evaluators_id.state_mgr+4,false))
+    local ids={stalker_ids.action_combat_planner,xr_actions_id.alife,
+        xr_actions_id.state_mgr+2,axr_fight_from_cover.actid}
+    for i=0,1 do ids[#ids+1]=xr_actions_id.combat_camper_base+i end
+    for i=0,3 do ids[#ids+1]=xr_actions_id.combat_monolith_base+i end
+    for _,id in ipairs(ids) do
+        local action=manager:action(id)
+        if action then action:add_precondition(world_property(evaid,false)) end
+    end
+    db.storage[npc:id()][scheme].configured=true
+end
+
+function disable_generic_scheme(npc)
+    clear(npc)
+    local st=npc and db.storage[npc:id()]
+    if st and st.flx_balance_tactics then st.flx_balance_tactics.enabled=false end
+end
+
+function reset_generic_scheme(npc) clear(npc) end
+
+function npc_add_precondition(action)
+    if action then action:add_precondition(world_property(evaid,false)) end
+end
+
+function on_game_start()
+    -- Force modules initialization before appending, without replacing modules.script.
+    local stype=modules.stype_stalker
+    LoadScheme("flx_balance_tactics","flx_balance_tactics",stype)
+    on_option_change()
+    RegisterScriptCallback("on_option_change",on_option_change)
+    RegisterScriptCallback("npc_on_death_callback",clear)
+    RegisterScriptCallback("npc_on_net_destroy",clear)
+    RegisterScriptCallback("on_game_load",reset)
+end

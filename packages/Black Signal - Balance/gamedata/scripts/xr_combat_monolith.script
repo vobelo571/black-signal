@@ -1,0 +1,311 @@
+-- Black Signal Balance: last seen/heard coordinates own pursuit and hidden aim.
+local function observation(npc, st)
+    local enemy = npc:best_enemy()
+    local seen = enemy and flx_balance_perception.is_visible(npc, enemy)
+    local memory = enemy and flx_balance_perception.observe(npc, enemy)
+    st.last_seen_vert_id = memory and memory.vertex_id or nil
+    if not memory or st.flx_memory_enemy ~= memory.enemy_id then
+        st.flx_memory_source_vertex = nil
+        st.flx_memory_dest_vertex = nil
+    end
+    st.flx_memory_enemy = memory and memory.enemy_id or nil
+    return enemy, memory, seen
+end
+
+local function stop_search(npc, st)
+    st.last_seen_vert_id = nil
+    st.flx_memory_source_vertex = nil
+    st.flx_memory_dest_vertex = nil
+    npc:set_dest_level_vertex_id(npc:level_vertex_id())
+    state_mgr.set_state(npc, "hide")
+end
+
+local function update_fight(npc, st, far)
+    local enemy, memory, seen = observation(npc, st)
+    if seen then
+        state_mgr.set_state(npc, far and "assault_fire" or "hide_fire", nil, nil, {look_object=enemy})
+    elseif memory then
+        state_mgr.set_state(npc, far and "assault" or "hide", nil, nil, {look_position=memory.position})
+    else
+        stop_search(npc, st)
+    end
+    return memory
+end
+
+--[[----------------------------------------------------------------------------------------------------------
+Боевая схема сталкеров группировки "Монолит"
+Чугай Александр
+------------------------------------------------------------------------------------------------------------]]
+
+local base = xr_evaluators_id.combat_monolith_base
+local prop_enable = base + 0
+local prop_see    = base + 1
+local prop_close  = base + 2
+local prop_on_pos = base + 3
+
+base = xr_actions_id.combat_monolith_base
+local act_fight_close = base + 0
+local act_fight_far   = base + 1
+local act_look_around = base + 2
+local act_go_to_pos   = base + 3
+
+--------------------------------------------------------------------------------------------------------------
+class "evaluator_combat_monolith" ( property_evaluator )
+
+function evaluator_combat_monolith:__init( name, storage ) super ( nil, name )
+	self.st = storage
+end
+
+function evaluator_combat_monolith:evaluate()
+	return db.storage[self.object:id()].script_combat_type == "monolith"
+end
+
+--------------------------------------------------------------------------------------------------------------
+class "evaluator_see" ( property_evaluator )
+
+function evaluator_see:__init( name, storage ) super ( nil, name )
+	self.st = storage
+end
+
+function evaluator_see:evaluate()
+    if not self.object:alive() then return false end
+    local enemy, memory, seen = observation(self.object, self.st)
+    return seen == true
+end
+
+--------------------------------------------------------------------------------------------------------------
+class "evaluator_close" ( property_evaluator )
+
+function evaluator_close:__init( name, storage ) super ( nil, name )
+	self.st = storage
+	self.close_dist_sqr = math.random( 20*20, 35*35 )
+end
+
+function evaluator_close:evaluate()
+    local enemy, memory = observation(self.object, self.st)
+    return memory ~= nil and self.object:position():distance_to_sqr(memory.position) < self.close_dist_sqr
+end
+
+--------------------------------------------------------------------------------------------------------------
+class "evaluator_on_pos" ( property_evaluator )
+
+function evaluator_on_pos:__init( name, storage ) super ( nil, name )
+	self.st = storage
+end
+
+function evaluator_on_pos:evaluate()
+    local enemy, memory = observation(self.object, self.st)
+    -- No usable destination: select local look-around instead of a nil route.
+    if not memory or not memory.vertex_id then return true end
+    local destination = self.st.flx_memory_source_vertex == memory.vertex_id and self.st.flx_memory_dest_vertex or memory.vertex_id
+    return self.object:level_vertex_id() == destination
+end
+
+--------------------------------------------------------------------------------------------------------------
+class "action_fight_close" ( action_base )
+
+function action_fight_close:__init( name, storage )  super ( nil, name )
+	self.st = storage
+end
+
+function action_fight_close:initialize()
+    action_base.initialize(self)
+    update_fight(self.object, self.st, false)
+end
+
+function action_fight_close:execute()
+    action_base.execute(self)
+    update_fight(self.object, self.st, false)
+end
+
+function action_fight_close:finalize()
+	action_base.finalize( self )
+end
+
+-- Внимание: вызывается во всех actions
+function action_fight_close:hit_callback(obj, amount, local_direction, who, bone_index)
+    local enemy = self.object and self.object:best_enemy()
+    if who and enemy and who:id() == enemy:id() then observation(self.object, self.st) end
+end
+
+--------------------------------------------------------------------------------------------------------------
+class "action_fight_far" ( action_base )
+
+function action_fight_far:__init( name, storage )  super ( nil, name )
+	self.st = storage
+end
+
+function action_fight_far:initialize()
+	action_base.initialize( self )
+
+--	self.object:set_node_evaluator      ()
+--	self.object:set_path_evaluator      ()
+	self.object:set_desired_direction   ()
+	self.object:set_desired_position    ()
+	self.object:set_detail_path_type    ( move.line )
+	self.object:set_path_type           ( game_object.level_path )
+
+	update_fight(self.object, self.st, true)
+end
+
+function action_fight_far:execute()
+    action_base.execute(self)
+    local memory = update_fight(self.object, self.st, true)
+    if memory and memory.vertex_id then
+        self.st.flx_memory_source_vertex = memory.vertex_id
+        self.st.flx_memory_dest_vertex = utils_obj.send_to_nearest_accessible_vertex(self.object, memory.vertex_id)
+    elseif memory then
+        -- Heard/seen position may be outside the navigation graph.
+        self.object:set_dest_level_vertex_id(self.object:level_vertex_id())
+    end
+end
+
+function action_fight_far:finalize()
+	action_base.finalize( self )
+end
+
+--------------------------------------------------------------------------------------------------------------
+class "action_look_around" ( action_base )
+
+function action_look_around:__init( name, storage )  super ( nil, name )
+	self.st = storage
+end
+
+function action_look_around:initialize()
+	action_base.initialize( self )
+
+	self.forget_time     = time_global() + 30000
+	self.change_dir_time = 0
+end
+
+function action_look_around:execute()
+	action_base.execute( self )
+
+	if self.forget_time < time_global() then
+		printf("pl:Disabling_memory_object[9]")
+--		self.object:enable_memory_object( self.object:best_enemy(), false )
+
+		self.st.last_seen_vert_id = nil
+
+		return
+	end
+
+	if self.change_dir_time < time_global() then
+		self.change_dir_time = time_global() + math.random( 1000, 2000 )
+
+		local ang = math.rad( math.random( 0, 359 ) )
+		local pos = self.object:position():add( vector():set( math.cos( ang ), 0, math.sin( ang ) ) )
+
+		state_mgr.set_state( self.object, "hide", nil, nil, { look_position = pos } )
+	end
+end
+
+function action_look_around:finalize()
+	action_base.finalize( self )
+end
+
+--------------------------------------------------------------------------------------------------------------
+class "action_go_to_pos" ( action_base )
+
+function action_go_to_pos:__init( name, storage )  super ( nil, name )
+	self.st = storage
+	self.t  = {}
+end
+
+function action_go_to_pos:initialize()
+	action_base.initialize( self )
+
+    local enemy, memory = observation(self.object, self.st)
+    if not memory or not memory.vertex_id then
+        self.cached_id = -1
+        stop_search(self.object, self.st)
+        return
+    end
+
+--	self.object:set_node_evaluator      ()
+--	self.object:set_path_evaluator      ()
+	self.object:set_desired_direction   ()
+	self.object:set_desired_position    ()
+	self.object:set_detail_path_type    ( move.line )
+	self.object:set_path_type           ( game_object.level_path )
+
+	state_mgr.set_state( self.object, "assault" )
+
+	self.cached_id = -1
+end
+
+function action_go_to_pos:execute()
+    action_base.execute(self)
+    local enemy, memory = observation(self.object, self.st)
+    if not memory or not memory.vertex_id then
+        self.cached_id = -1
+        stop_search(self.object, self.st)
+        return
+    end
+    state_mgr.set_state(self.object, "assault", nil, nil, {look_position=memory.position})
+    if memory.vertex_id ~= self.cached_id then
+        self.cached_id = memory.vertex_id
+        self.st.flx_memory_source_vertex = memory.vertex_id
+        self.st.flx_memory_dest_vertex = utils_obj.send_to_nearest_accessible_vertex(self.object, self.cached_id)
+    end
+end
+
+function action_go_to_pos:finalize()
+	action_base.finalize( self )
+end
+
+--------------------------------------------------------------------------------------------------------------
+function add_to_binder( npc, ini, st, planner )
+	if not npc or not planner then return end
+--[[	planner:add_evaluator( xr_evaluators_id.combat_monolith_base, evaluator_combat_monolith( "combat_monolith", st ) )
+
+	local action = action_zombie_shoot( "action_zombie_shoot", st )
+	if action then
+	action:add_precondition( world_property( xr_evaluators_id.combat_monolith_base, true  ) )
+	action:add_effect      ( world_property( stalker_ids.property_enemy,           false ) )
+	planner:add_action( xr_actions_id.combat_monolith_base, action )
+	end
+	]]
+
+	planner:add_evaluator( prop_enable,    evaluator_combat_monolith( "combat_monolith",        st ) )
+	planner:add_evaluator( prop_see,       evaluator_see            ( "combat_monolith_see",    st ) )
+	planner:add_evaluator( prop_close,     evaluator_close          ( "combat_monolith_close",  st ) )
+	planner:add_evaluator( prop_on_pos,    evaluator_on_pos         ( "combat_monolith_on_pos", st ) )
+
+	local action = action_fight_close( "combat_monolith_fight_close", st )
+	if action then
+	action:add_precondition( world_property( stalker_ids.property_alive,     true  ) )
+	action:add_precondition( world_property( stalker_ids.property_enemy,     true  ) )
+	action:add_precondition( world_property( xr_evaluators_id.script_combat, true  ) )
+	action:add_precondition( world_property( prop_enable,                    true  ) )
+	action:add_precondition( world_property( prop_see,                       true  ) )
+	action:add_precondition( world_property( prop_close,                     true  ) )
+	action:add_effect      ( world_property( stalker_ids.property_enemy,     false ) )
+	planner:add_action( act_fight_close, action )
+
+	-- подписываем один, работает во всех!
+	xr_logic.subscribe_action_for_events( npc, st, action )
+	end
+
+	action = action_fight_far( "combat_monolith_fight_far", st )
+	if action then
+	action:add_precondition( world_property( prop_close,   false ) )
+	action:add_precondition( world_property( prop_see,     true  ) )
+	action:add_effect      ( world_property( prop_close,   true  ) )
+	planner:add_action( act_fight_far, action )
+	end
+
+	action = action_look_around( "combat_monolith_look_around", st )
+	if action then
+	action:add_precondition( world_property( prop_on_pos,  true  ) )
+	action:add_precondition( world_property( prop_see,     false ) )
+	action:add_effect      ( world_property( prop_see,     true  ) )
+	planner:add_action( act_look_around, action )
+	end
+
+	action = action_go_to_pos( "combat_monolith_go_to_pos", st )
+	if not action then return end
+	action:add_precondition( world_property( prop_on_pos,  false ) )
+	action:add_effect      ( world_property( prop_on_pos,  true  ) )
+	planner:add_action( act_go_to_pos, action )
+end

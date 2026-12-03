@@ -1,0 +1,178 @@
+-- Shared, finite evidence. Never publish an unconfirmed live position to behaviour.
+-- Native sound delivery precedes its dynamic acceptance threshold; hearing below
+-- is an explicitly conservative custom filter, not a clone of native acceptance.
+local observers={}
+local VISUAL_TTL,SOUND_TTL,VISUAL_STEP,SOUND_STEP=12000,6000,400,500
+local MAX_SOURCES=8
+local hearing={WPN_shoot={60,"weapon"},MST_step={18,"npc"}}
+
+local function xyz(p) return {x=p.x,y=p.y,z=p.z} end
+local function vector_copy(p) return vector():set(p.x,p.y,p.z) end
+local function finite(n) return type(n)=="number" and n==n and math.abs(n)<10000000 end
+local function valid_position(p) return p and finite(p.x) and finite(p.y) and finite(p.z) end
+
+local function observer(npc,now)
+    local id=npc:id()
+    local o=observers[id]
+    if not o or o.object~=npc or now<o.clock then
+        o={object=npc,clock=now,sources={}};observers[id]=o
+    end
+    o.clock=now
+    return o
+end
+
+local function entry(npc,target,now)
+    local o=observer(npc,now)
+    local id=target:id()
+    local e=o.sources[id]
+    if e and e.object~=target then o.sources[id]=nil;e=nil end
+    if not e then
+        local count,oldest_id,oldest_time=0,nil,math.huge
+        for key,value in pairs(o.sources) do
+            count=count+1
+            if value.used<oldest_time then oldest_id,oldest_time=key,value.used end
+        end
+        if count>=MAX_SOURCES then o.sources[oldest_id]=nil end
+        e={object=target,used=now};o.sources[id]=e
+    end
+    e.used=now
+    return e
+end
+
+local function live(npc,target)
+    return npc and target and npc:alive() and target:alive()
+end
+
+local function eye(obj,fallback,bone,height)
+    if obj:get_bone_id(bone)~=65535 then return obj:bone_position(bone) end
+    return vector():set(fallback.x,fallback.y+height,fallback.z)
+end
+
+local function confirm(npc,target,e,now)
+    -- see is mandatory but can be synthetically set by loud native sounds.
+    if not npc:see(target) then e.frame_visible=false;e.frame_time=now;e.candidate=nil;return false end
+    if e.frame_time==now then return e.frame_visible end
+    e.frame_time=now;e.frame_visible=false;e.candidate=nil
+    -- Coordinates here are only a sensing ray endpoint; no behaviour receives
+    -- them unless the ray reaches the target without a wall/dynamic blocker.
+    local candidate=target:position()
+    if not valid_position(candidate) then return false end
+    local origin=eye(npc,npc:position(),"bip01_head",1.59)
+    local endpoint=eye(target,candidate,"bip01_spine",0.6)
+    if not valid_position(origin) or not valid_position(endpoint) then return false end
+    local dx,dy,dz=endpoint.x-origin.x,endpoint.y-origin.y,endpoint.z-origin.z
+    local range=math.sqrt(dx*dx+dy*dy+dz*dz)
+    if not finite(range) or range<0.01 then return false end -- no blind near-wall exemption
+    local ray=ray_pick()
+    ray:set_flags(3) -- verified rqtBoth: static geometry and dynamic objects
+    ray:set_ignore_object(npc)
+    ray:set_position(vector_copy(origin))
+    ray:set_direction(vector():set(dx/range,dy/range,dz/range))
+    ray:set_range(range)
+    ray:query()
+    local hit_object=ray:get_object()
+    local hit_distance=ray:get_distance()
+    if not finite(hit_distance) or hit_distance<0 then return false end
+    if hit_object and hit_object:id()~=target:id() then return false end
+    if not hit_object and hit_distance>0 and hit_distance<range-0.01 then return false end
+    e.frame_visible=true;e.candidate=xyz(candidate)
+    return true
+end
+
+local function save(e,p,source,now,ttl)
+    local vertex=level.vertex_id(vector_copy(p))
+    if not vertex or vertex<0 or vertex>=4294967295 then vertex=nil end
+    e.evidence={position=xyz(p),source=source,observed_at=now,
+        expires_at=now+ttl,enemy_id=e.object:id(),vertex_id=vertex}
+end
+
+local function snapshot(e,now)
+    local s=e and e.evidence
+    if not s or now<s.observed_at or now>=s.expires_at then
+        if e then e.evidence=nil end
+        return nil
+    end
+    return {position=vector_copy(s.position),source=s.source,
+        observed_at=s.observed_at,expires_at=s.expires_at,
+        enemy_id=s.enemy_id,vertex_id=s.vertex_id}
+end
+
+function is_visible(npc,target)
+    if not live(npc,target) then return false end
+    local now=time_global()
+    return confirm(npc,target,entry(npc,target,now),now)
+end
+
+function observe(npc,target)
+    if not live(npc,target) then return nil,false end
+    local now=time_global()
+    local e=entry(npc,target,now)
+    local visible=confirm(npc,target,e,now)
+    if visible and (not e.next_visual or now>=e.next_visual) then
+        save(e,e.candidate,"visual",now,VISUAL_TTL)
+        e.next_visual=now+VISUAL_STEP
+    end
+    return snapshot(e,now),visible
+end
+
+function get(npc,target)
+    if not live(npc,target) then return nil end
+    local now=time_global()
+    local o=observer(npc,now)
+    local e=o.sources[target:id()]
+    if e and e.object~=target then o.sources[target:id()]=nil;return nil end
+    return snapshot(e,now)
+end
+
+function get_position(npc,target)
+    local s=observe(npc,target)
+    return s and s.position or nil
+end
+
+local function audible(npc,kind,power,distance2)
+    local policy=hearing[kind]
+    if not policy or not finite(power) or not finite(distance2)
+        or distance2<0 or distance2>policy[1]^2 then return false end
+    local sec=npc:section()
+    local threshold=ini_sys:r_float_ex(sec,"sound_threshold") or 0.5
+    local perceive=ini_sys:r_string_ex(sec,"sound_perceive_section") or sec
+    local factor=ini_sys:r_float_ex(perceive,policy[2]) or 1
+    -- Never accept below the configured native minimum; dynamic native masking
+    -- can be stricter and is intentionally not claimed to be reproduced here.
+    return finite(threshold) and finite(factor) and factor>0 and power*factor>=math.max(0.5,threshold)
+end
+
+function npc_on_hear_callback(npc,who_id,kind,distance2,power,position)
+    if not npc or not npc:alive() or not IsStalker(npc) or who_id==npc:id()
+        or not valid_position(position) or not audible(npc,kind,power,distance2) then return end
+    local target=level.object_by_id(who_id)
+    if not target or not (IsStalker(target) or IsMonster(target)
+        or (db.actor and target:id()==db.actor:id())) then return end
+    if not live(npc,target) then return end
+    -- Only identity/hostility, not the live source location, is inspected here.
+    if npc:relation(target)~=2 then return end
+    local now=time_global()
+    local e=entry(npc,target,now)
+    if e.next_sound and now<e.next_sound then return end
+    e.next_sound=now+SOUND_STEP
+    -- A same-tick confirmed visual sample is more precise than an audio event.
+    if e.evidence and e.evidence.source=="visual" and e.evidence.observed_at==now then return end
+    save(e,position,"sound",now,SOUND_TTL)
+end
+
+function clear(npc)
+    if not npc then return end
+    local id=npc:id()
+    observers[id]=nil
+    -- An NPC can be both observer and source; remove dead/offline source IDs.
+    for _,o in pairs(observers) do o.sources[id]=nil end
+end
+
+function reset() observers={} end
+
+function on_game_start()
+    RegisterScriptCallback("npc_on_hear_callback",npc_on_hear_callback)
+    RegisterScriptCallback("npc_on_death_callback",clear)
+    RegisterScriptCallback("npc_on_net_destroy",clear)
+    RegisterScriptCallback("on_game_load",reset)
+end

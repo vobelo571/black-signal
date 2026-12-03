@@ -1,0 +1,82 @@
+; Black Signal Balance 0.2 experimental. Engineering branch, no real artifacts.
+; Existing ADB reads caps from every belt item; these are global resistance
+; ceilings, NOT head armor class or direct damage reduction. Hard ceiling 90%.
+![af_kevlar]
+fire_wound_cap = 0.025
+![af_kevlar_up]
+fire_wound_cap = 0.05
+![af_plates]
+fire_wound_cap = 0.075
+![af_plates_up]
+fire_wound_cap = 0.10
+
+; Modest BR as well as native body-only BRC. Full-condition ADB: 4/6/8/10 pp.
+; Native absorption is belt-global, including head; body BRC stays in Core.
+![af_kevlar_absorbation]
+fire_wound_immunity = 0.083334
+![af_kevlar_up_absorbation]
+fire_wound_immunity = 0.125
+![af_plates_absorbation]
+fire_wound_immunity = 0.166667
+![af_plates_up_absorbation]
+fire_wound_immunity = 0.208334
+
+; Engineering psi specialization: 65 -> 70 / 75 ceiling when worn alone.
+![af_frames]
+telepatic_cap = 0.05
+![af_frames_up]
+telepatic_cap = 0.10
+![af_frames_absorbation]
+telepatic_immunity = 0.111112
+![af_frames_up_absorbation]
+telepatic_immunity = 0.222223
+
+; Hazard kit trades stamina for protection. Retain all three native resistances.
+![af_surge]
+power_restore_speed = -0.00049
+burn_cap = 0.075
+shock_cap = 0.075
+chemical_burn_cap = 0.075
+![af_surge_up]
+power_restore_speed = -0.00049
+burn_cap = 0.125
+shock_cap = 0.125
+chemical_burn_cap = 0.125
+
+; Load carrier: usable base tier, with electricity drawback still present.
+![af_grid]
+additional_inventory_weight = 8
+additional_inventory_weight2 = 8
+![af_grid_up]
+additional_inventory_weight = 18
+additional_inventory_weight2 = 18
+![af_grid_absorbation]
+shock_immunity = -0.0606
+![af_grid_up_absorbation]
+shock_immunity = -0.108
+
+; Filter: maintain radiation removal, reduce the bleeding tradeoff by 25%.
+![af_freon]
+bleeding_restore_speed = -0.00153375
+![af_freon_up]
+bleeding_restore_speed = -0.00305925
+
+; Maintenance aid, not instant BHS healing. Existing radiation drawback remains.
+![af_cooler]
+health_restore_speed = 0.000345
+power_restore_speed = -0.000525
+![af_cooler_up]
+health_restore_speed = 0.00069
+power_restore_speed = -0.00075765375
+
+; Mobility support. Keep the chemical tradeoff and existing crafting costs.
+![af_camelbak]
+power_restore_speed = 0.00038724525
+![af_camelbak_up]
+power_restore_speed = 0.00116173575
+![af_camelbak_absorbation]
+chemical_burn_immunity = -0.12444
+![af_camelbak_up_absorbation]
+chemical_burn_immunity = -0.216
+
+; Artifact values live exclusively in the separate generated artefacts patch.

@@ -737,7 +737,7 @@ speed_boosts = { -- Table of speed boosts for different artefacts
 	},
 	af_lucifer = {
 		name = "af_lucifer_boost",
-		boost = 0.160
+		boost = 0.350 -- MECH-012: advertised full-charge movement bonus.
 	}
 }
 
@@ -751,6 +751,12 @@ end
 
 local add_weight = weight.add_weight
 local remove_weight = weight.remove_weight
+
+-- MECH-012: consumer modules retain named modifiers until explicitly cleared.
+function clear_lucifer_bonuses()
+	remove_weight("af_lucifer_weight")
+	remove_speed(speed_boosts.af_lucifer.name)
+end
 
 -- local artefact_props
 artefact_props = { -- Special props of artefacts that are used in processing
@@ -2537,6 +2543,7 @@ artefact_props = { -- Special props of artefacts that are used in processing
 			return artefacts.af_lucifer
 		end,
 		remove_lucifer = function(self)
+			clear_lucifer_bonuses()
 			if self:check_lucifer() then
 				local id = id or artefacts.af_lucifer.ids[1]
 				local obj = get_object_by_id(id)
@@ -2889,9 +2896,10 @@ artefact_on_update_functions = {
 
 	-- Lucifer, Perk: The Lucifer Effect
 	af_lucifer = function(actor, artefact_count, artefact_ids, artefact_names)
-		if not artefact_ids[1] then return end
+		if not artefact_ids[1] then clear_lucifer_bonuses(); return end
 
 		local af_lucifer = get_object_by_id(artefact_ids[1])
+		if not af_lucifer then clear_lucifer_bonuses(); return end
 		local _self = artefact_props.af_lucifer
 		local condition = _self.condition
 
@@ -2913,6 +2921,7 @@ artefact_on_update_functions = {
 			speed_boost = speed_boosts.af_lucifer.boost * normal_condition
 			add_weight("af_lucifer_weight", 50 * normal_condition + 20 * overcharge, true)
 		else
+			remove_weight("af_lucifer_weight") -- MECH-012: no stale high-charge carry bonus.
 			local normal_condition = normalize(condition, 0, 0.5) - 1
 			actor:change_power(power_boost * normal_condition * 0.5)
 			if condition < 0.4 then
@@ -3506,9 +3515,10 @@ artefact_on_before_hit_functions = {
 
 	-- Lucifer, Perk: The Lucifer Effect
 	af_lucifer = function(actor, artefact_count, artefact_ids, artefact_names, s_hit, bone_id, flags)
+		if not artefact_ids[1] or not get_object_by_id(artefact_ids[1]) then return end
 		local af_lucifer = artefact_props.af_lucifer
 		local overcharge = af_lucifer:get_overcharge()
-		s_hit.power = s_hit.power * (1 - normalize(af_lucifer.condition, 0.5, 1.5) * 0.25 - overcharge * 0.1) -- 12.5% reduction at 100% condition
+		s_hit.power = s_hit.power * (1 - normalize(af_lucifer.condition, 0.5, 1.5) * 0.30 - overcharge * 0.1) -- MECH-012: 15% reduction at 100% condition.
 	end
 
 }
@@ -4454,6 +4464,7 @@ end
 refresh_state = function()
 	if refresh_artefacts() then
 		remove_speed_boosts()
+		if not artefacts.af_lucifer then clear_lucifer_bonuses() end
 		remove_stack_effects()
 		unregister_on_equip_callbacks()
 		process_artefacts(artefact_on_equip_functions)
@@ -4463,6 +4474,7 @@ end
 force_refresh_state = function()
 	refresh_artefacts(true)
 	remove_speed_boosts()
+	if not artefacts.af_lucifer then clear_lucifer_bonuses() end
 	remove_stack_effects()
 	unregister_on_equip_callbacks()
 	process_artefacts(artefact_on_equip_functions)

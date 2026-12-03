@@ -636,6 +636,15 @@ function PBA_a_obh(shit, bone_id, flags)
 	perk_based_artefacts.process_artefacts(perk_based_artefacts.artefact_on_before_hit_functions, shit, bone_id, flags)
 end
 
+-- MECH-012: these routes bypass the normal PBA hit pipeline. Apply only
+-- Lucifer here; running every perk would duplicate unrelated hit side effects.
+local function PBA_lucifer_obh(shit, bone_id, flags)
+	local handlers = pba.artefact_on_before_hit_functions
+	if handlers and handlers.af_lucifer then
+		pba.process_artefacts({ af_lucifer = handlers.af_lucifer }, shit, bone_id, flags)
+	end
+end
+
 function PBA_a_ohc(obj, amount, local_direction, who, bone_index)
 	--trace('Firing PBA >> actor_on_hit_callback')
 	perk_based_artefacts.process_artefacts(perk_based_artefacts.artefact_on_hit_functions, obj, amount, who, pba.last_hit)
@@ -692,6 +701,7 @@ function shit_booster(shit, bone_id, k_ap)
 	end
 
 	if shit.type == hit.telepatic then
+		PBA_lucifer_obh(shit, bone_id, flags)
 		game_num = gameplay["type"] or game_num
 		damage = shit.power * ( 1 - player_protection ) * difficulty_multiplier[game_num] * 0.90
 		local m_data = alife_storage_manager.get_state()
@@ -923,6 +933,7 @@ function actor_on_before_hit(shit,bone_id, flags)
 		if (rad_trigger == 1 and tg > rad_grace_delay and tg < rad_grace_cancel) then
 			game_num = gameplay["type"] or game_num
 			shit.power = shit.power * difficulty_multiplier[game_num]
+			PBA_lucifer_obh(shit, bone_id, flags)
 			return
 		else
 			shit.power = 0
@@ -983,7 +994,10 @@ function actor_on_before_hit(shit,bone_id, flags)
 
 			wpn = level.object_by_id(shit.weapon_id)
 
-			if wpn == nil then return end
+			if wpn == nil then
+				PBA_lucifer_obh(shit, bone_id, flags)
+				return
+			end
 
 			local sec = wpn:section()
 			local wpn_id = wpn:id()
@@ -1072,6 +1086,10 @@ function actor_on_before_hit(shit,bone_id, flags)
 			 psi_damage(shit.draftsman:section(), shit, bone_id, flags)
 			 flags.ret_value = false
 		end
+	end
+	-- wound_2 and other native-only hit types never enter shit_booster.
+	if damage ~= 1 or shit.type == hit.wound_2 then
+		PBA_lucifer_obh(shit, bone_id, flags)
 	end
 end
 

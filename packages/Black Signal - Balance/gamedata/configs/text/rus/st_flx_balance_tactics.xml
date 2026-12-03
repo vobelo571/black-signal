@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+ <string id="ui_mcm_menu_flx_balance_tactics"><text>Black Signal: тактика NPC</text></string>
+ <string id="ui_mcm_flx_balance_tactics_title"><text>Укрытия и поиск последней известной позиции</text></string>
+ <string id="ui_mcm_flx_balance_tactics_enabled"><text>Тактическое перемещение</text></string>
+ <string id="ui_mcm_flx_balance_tactics_enabled_desc"><text>Обычные сталкеры ищут укрытие или последнюю видимую/услышанную позицию. Общая память для старых исправленных схем остаётся активной при выключении этого перемещения. Точность и дальность штатного обнаружения не меняются. Спутники и специальные сюжетные задания исключены. Эксперимент: игровая проверка ещё не выполнена.</text></string>
+</string_table>

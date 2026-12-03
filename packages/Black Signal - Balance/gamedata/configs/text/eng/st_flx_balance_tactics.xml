@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<string_table>
+ <string id="ui_mcm_menu_flx_balance_tactics"><text>Black Signal: NPC tactics</text></string>
+ <string id="ui_mcm_flx_balance_tactics_title"><text>Bounded cover and last-known-position search</text></string>
+ <string id="ui_mcm_flx_balance_tactics_enabled"><text>Enable tactical movement</text></string>
+ <string id="ui_mcm_flx_balance_tactics_enabled_desc"><text>Generic stalkers briefly seek cover or search a last-seen/heard position. Shared memory for patched legacy schemes stays active when this movement toggle is off. Accuracy and native detection ranges are unchanged. Excludes companions and special scripted jobs. Experimental: in-game validation pending.</text></string>
+</string_table>
