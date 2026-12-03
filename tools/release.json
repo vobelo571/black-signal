@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "date": "2026-12-02",
+  "version": "0.3.0",
+  "date": "2026-12-04",
   "repository": "https://github.com/vobelo571/black-signal",
   "packages": [
     {
@@ -8,28 +8,37 @@
       "name": "Black Signal - Core and Fixes",
       "path": "packages/Black Signal - Core and Fixes",
       "description": "Исправления механик, артефактов, урона, BHS и анимаций.",
-      "archive": "BLACK-SIGNAL-core-0.2.0.zip"
+      "archive": "BLACK-SIGNAL-core-0.3.0.zip"
     },
     {
       "id": "gameplay",
       "name": "Black Signal - Gameplay",
       "path": "packages/Black Signal - Gameplay",
       "description": "Торговцы, проводник, тайники, навыки и ожидание без затемнения.",
-      "archive": "BLACK-SIGNAL-gameplay-0.2.0.zip"
+      "archive": "BLACK-SIGNAL-gameplay-0.3.0.zip"
     },
     {
       "id": "equipment-world",
       "name": "Black Signal - Equipment and World",
       "path": "packages/Black Signal - Equipment and World",
       "description": "Снаряжение, шлемы, арсенал NPC и погода.",
-      "archive": "BLACK-SIGNAL-equipment-world-0.2.0.zip"
+      "archive": "BLACK-SIGNAL-equipment-world-0.3.0.zip"
     },
     {
       "id": "interface",
       "name": "Black Signal - Interface",
       "path": "packages/Black Signal - Interface",
       "description": "КПК, SOTA UI, HD-иконки, GRIP, радио и управление сохранениями.",
-      "archive": "BLACK-SIGNAL-interface-0.2.0.zip"
+      "archive": "BLACK-SIGNAL-interface-0.3.0.zip"
+    },
+    {
+      "id": "balance",
+      "name": "Black Signal - Balance",
+      "path": "packages/Black Signal - Balance",
+      "description": "Перебаланс брони и артефактов, билды без артефактов, тактика и память контактов NPC.",
+      "archive": "BLACK-SIGNAL-balance-0.4.0-alpha.zip",
+      "optional": true,
+      "notes": "Экспериментальная версия 0.4.0-alpha. Требует Core и базовые AI Rework, AlifeTactics, Stealth Overhaul из текущей GAMMA. Игровая проверка ещё не завершена."
     }
   ],
   "addons": [

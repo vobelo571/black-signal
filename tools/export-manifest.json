@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "source": "Active G.A.M.M.A profile; four Black Signal packages, unshadowed runtime files; eight existing release addons unchanged",
+  "date": "2026-12-04",
+  "source": "Black Signal 0.3.0: four main packages, optional Balance 0.4, eight unchanged addons",
   "exclusions": {
     "personal_radio_playlists": 304,
     "cache": "__pycache__ and *.pyc"
@@ -238,8 +238,8 @@
     },
     {
       "path": "packages/Black Signal - Core and Fixes/gamedata/scripts/grok_actor_damage_balancer.script",
-      "sha256": "3bc1d6202275e24e60a18982d12a213fb08eacb33d1920a488844a864e14bfd1",
-      "bytes": 33566
+      "sha256": "55fbce70e2c2c0b62cfebb27f6a542cf4ab992a8169a8cbbb750cc94c61d84fa",
+      "bytes": 34275
     },
     {
       "path": "packages/Black Signal - Core and Fixes/gamedata/scripts/grok_loot_claim.script",
@@ -278,8 +278,8 @@
     },
     {
       "path": "packages/Black Signal - Core and Fixes/gamedata/scripts/perk_based_artefacts.script",
-      "sha256": "19fd8cfabf05b62fc6abf72178bee281e70e0d2f8bcc566a40515412059ca858",
-      "bytes": 159750
+      "sha256": "a1ce9e987cb32a85b39a9b07bb4a730bc830223b62be5b4c42e8d9216e5bd21f",
+      "bytes": 160425
     },
     {
       "path": "packages/Black Signal - Core and Fixes/gamedata/scripts/zzzzz_flx_exo_holster.script",
@@ -4414,9 +4414,7 @@
     {
       "path": "packages/Black Signal - Interface/gamedata/scripts/ui_pda_radio_tab.script",
       "sha256": "0263e01cafe51846e92a21edf6ba58e856ce86ea796e88e74454c389212ace7d",
-      "bytes": 41348,
-      "source_sha256": "e9ffb07b5b4b5bf37e81867f8fd0c79a1a72a06047bd05fb90d403e16c7aef47",
-      "adaptation": "Reuse v0.1.0 OGG filter and empty-playlist label; no personal tracks bundled."
+      "bytes": 41348
     },
     {
       "path": "packages/Black Signal - Interface/gamedata/scripts/ui_pda_relations_tab.script",
@@ -9706,26 +9704,107 @@
     {
       "path": "packages/Black Signal - Core and Fixes/RELEASE.txt",
       "sha256": "57f7a2e51058d9fbe18e4e8881f8e8d5c67647cf55b9171bdd104658380283ef",
-      "bytes": 1026,
-      "origin": "Release installation note"
+      "bytes": 1026
     },
     {
       "path": "packages/Black Signal - Gameplay/RELEASE.txt",
       "sha256": "1d3df657f78249356577574d8dabbc4edf956107e7d3da1ca4d1f0d36a8a785f",
-      "bytes": 1038,
-      "origin": "Release installation note"
+      "bytes": 1038
     },
     {
       "path": "packages/Black Signal - Equipment and World/RELEASE.txt",
       "sha256": "8c8e28ba14389cdfb46ac56c8e96034abdadb7adcc614d8ec28870abe63be073",
-      "bytes": 1003,
-      "origin": "Release installation note"
+      "bytes": 1003
     },
     {
       "path": "packages/Black Signal - Interface/RELEASE.txt",
       "sha256": "086a05cbfc60b33a4f299c310f7b91e54f156041f76bb1f8fa1cc8b74b4f5caf",
-      "bytes": 1024,
-      "origin": "Release installation note"
+      "bytes": 1024
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/configs/items/settings/mod_outfit_speed_zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_black_signal_balance.ltx",
+      "sha256": "8575ad0c64e71fb7b24cf616346e4663a74373ac2ba9b207a74601b99b993f0e",
+      "bytes": 3140
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/configs/mod_system_zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_black_signal_balance_armor.ltx",
+      "sha256": "3d0b557169e35500debc92f4dd6bfafd3472583cfde383e956400c84fef7bbd9",
+      "bytes": 72488
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/configs/mod_system_zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_black_signal_balance_artefacts.ltx",
+      "sha256": "56778fcd8f0e371aff2b8d9afcec2413bcedc911cebd2cc4ebf805aa77900ed2",
+      "bytes": 3047
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/configs/mod_system_zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_black_signal_balance_belt.ltx",
+      "sha256": "32a46230dffa6b0dadf4d7ad1229c87424580f1cf86c753aeccb7131d0b42cc2",
+      "bytes": 2451
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/configs/text/eng/st_flx_balance_tactics.xml",
+      "sha256": "ac857d5178566423b8971cfaab3d1c0a54d76df840ca498fa0b15c44517844a8",
+      "bytes": 760
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/configs/text/rus/st_flx_balance_tactics.xml",
+      "sha256": "4d74d7a1e23c6f6bc87023e5b185e6f83246b0c16cf33cba6199b70a67d72afc",
+      "bytes": 775
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/at_danger.script",
+      "sha256": "3db7ea5072a6c431a4fa5369272ae18623fd985cfb6b7a3971d5ff78fd73de1a",
+      "bytes": 41789
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/at_sound.script",
+      "sha256": "b46aa05e187e489c71b8ebeeaad6dc0e7ec3f96e76351cd86a3bc7ee5b7872b5",
+      "bytes": 11282
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/axr_fight_from_cover.script",
+      "sha256": "0ff6c8172c6f8fd67aa7c5a3b9826aaa850382cf057290a3094d35917a0025e5",
+      "bytes": 12163
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/flx_balance_perception.script",
+      "sha256": "a9fdba7da347d2598324edc453f022790bbb890e9918370ba47e91277571e7ec",
+      "bytes": 7333
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/flx_balance_tactics.script",
+      "sha256": "d6c096b3c9ed32ba8beb90f286460903ef654ebc3c6e56f23ceee7200b9b5014",
+      "bytes": 12375
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/flx_balance_tactics_mcm.script",
+      "sha256": "26f3a7866de13666d9655f03369cd10f332d47c6d811eb858283674b45971e44",
+      "bytes": 277
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/rx_ff.script",
+      "sha256": "09f3cf58ea751861845f558143a1aada4d37bf932dd538efc16dafac37a90fb3",
+      "bytes": 8351
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/schemes_ai_gamma.script",
+      "sha256": "cc2e70c02dac094d61d008289be2529150ff73ce3b159437fd640d43249a12cd",
+      "bytes": 7945
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/xr_combat_camper.script",
+      "sha256": "00ce0499cca1a97b42c9918dead390b705a1320aff314dfa7339905bc3370dfe",
+      "bytes": 6783
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/xr_combat_ignore.script",
+      "sha256": "f7fd2c4ea5d6fb3a54c274cdea11fd8c761b4fd693b7743eee9da692983930af",
+      "bytes": 14988
+    },
+    {
+      "path": "packages/Black Signal - Balance/gamedata/scripts/xr_combat_monolith.script",
+      "sha256": "eb15da8b7ba41738506d6ae31f9dee28ec1269fd6f3eec818e3353c1dd018941",
+      "bytes": 11520
     }
   ]
 }

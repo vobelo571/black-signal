@@ -1,9 +1,9 @@
-"""Build the four Black Signal packages and optional legacy addons."""
+"""Build Black Signal packages and optional Balance/addons."""
 from pathlib import Path
 from xml.etree import ElementTree as ET
 import argparse, hashlib, json, zipfile
 ROOT = Path(__file__).resolve().parents[1]
-STAMP = (2026, 12, 2, 0, 0, 0)
+STAMP = (2026, 12, 4, 0, 0, 0)
 def load():
     return json.loads((ROOT / 'tools/release.json').read_text(encoding='utf-8'))
 def digest(path):
@@ -21,6 +21,7 @@ def fomod(pack):
     # Install each package's runtime and documentation separately to avoid root collisions.
     for child in list(required): required.remove(child)
     for component in pack['packages']:
+        if component.get('optional'): continue
         for rel in tree(ROOT / component['path']):
             destination = rel if rel.startswith('gamedata/') or rel == 'FLX Radio Importer.py' else 'BLACK-SIGNAL/' + component['id'] + '/' + rel
             ET.SubElement(required, 'file', source=component['path'] + '/' + rel, destination=destination, priority='10')
@@ -32,7 +33,7 @@ def fomod(pack):
     groups = ET.SubElement(step, 'optionalFileGroups', order='Explicit')
     group = ET.SubElement(groups, 'group', name='По желанию', type='SelectAny')
     plugins = ET.SubElement(group, 'plugins', order='Explicit')
-    for component in pack['addons']:
+    for component in [c for c in pack['packages'] if c.get('optional')] + pack['addons']:
         plugin = ET.SubElement(plugins, 'plugin', name=component['name'])
         ET.SubElement(plugin, 'description').text = component['description'] + '\n\n' + component['notes']
         files = ET.SubElement(plugin, 'files')
