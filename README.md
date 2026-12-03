@@ -12,7 +12,7 @@
 | **Gameplay** | Торговцы, проводник, тайники, навыки и ожидание без затемнения. | [ZIP](https://github.com/vobelo571/black-signal/releases/download/v0.3.0/BLACK-SIGNAL-gameplay-0.3.0.zip) |
 | **Equipment and World** | Снаряжение, шлемы, арсенал NPC и погода. | [ZIP](https://github.com/vobelo571/black-signal/releases/download/v0.3.0/BLACK-SIGNAL-equipment-world-0.3.0.zip) |
 | **Interface** | КПК, SOTA UI, HD-иконки, GRIP, радио и управление сохранениями. | [ZIP](https://github.com/vobelo571/black-signal/releases/download/v0.3.0/BLACK-SIGNAL-interface-0.3.0.zip) |
-| **Balance 0.4 — опционально** | Броня, артефакты, билды без артефактов; укрытия и поиск NPC по последнему контакту. | [ZIP](https://github.com/vobelo571/black-signal/releases/download/v0.3.0/BLACK-SIGNAL-balance-0.4.0-alpha.zip) |
+| **Balance ** | Ребаланс всей игры в целом, брони, статусов и т.д. | [ZIP](https://github.com/vobelo571/black-signal/releases/download/v0.3.0/BLACK-SIGNAL-balance-0.4.0-alpha.zip) |
 
 В общем архиве устанавливаются все четыре пакета. Balance и дополнения выбираются в установщике MO2. Модели, текстуры, HD-библиотеки и патчи включены; личной музыки нет.
 
