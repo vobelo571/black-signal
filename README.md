@@ -2,7 +2,7 @@
 
 # BLACK SIGNAL
 
-Мод-пак для **S.T.A.L.K.E.R. G.A.M.M.A.** Четыре основных пакета, опциональный **Balance** и восемь дополнений.
+Мод-пак для **S.T.A.L.K.E.R. G.A.M.M.A.** 
 
 **[Скачать весь комплект 0.3.0](https://github.com/vobelo571/black-signal/releases/download/v0.3.0/BLACK-SIGNAL-0.3.0-MO2.zip)** · [Установка](INSTALL.md) · [Полный состав](CATALOG.md) · [Изменения](CHANGELOG.md)
 
